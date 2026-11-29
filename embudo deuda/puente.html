@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu diagnóstico de deudas empieza aquí | Finanzas con Diego</title>
+    <meta name="description" content="Descarga tu formato y descubre cómo Proyecto Libertad puede ayudarte a salir del ciclo de deudas.">
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://www.finanzascondiego.co/embudo-deuda/puente">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- GSAP & ScrollTrigger Core -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                                        colors: {
+                        brand: {
+                            marca: '#0A0A0A',
+                            fondo: '#FFFFFF',
+                            blanco: '#FFFFFF',
+                            azul: '#286EDD',
+                            azulHover: '#1E5CBF',
+                            azulDark: '#164694',
+                            azulLight: '#EBF2FC',
+                            amarillo: '#FFCF1F',
+                            amarilloHover: '#E5B80B',
+                            amarilloDark: '#B88E00',
+                            amarilloLight: '#FEF9E7',
+                            senal: '#286EDD',
+                            acento: '#FFCF1F',
+                            mute: '#64748B',
+                            borde: '#E2E8F0'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ["Roboto", "sans-serif"],
+                        heading: ["Montserrat", "sans-serif"],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Antigravity Design Variables & Easing */
+        :root {
+            --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+            --ease-elastic: cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        /* Glassmorphism Panels */
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+            box-shadow: 0 20px 45px -15px rgba(40, 110, 221, 0.08), 0 0 0 1px rgba(255, 255, 255, 0.8) inset;
+        }
+
+        .glass-panel-dark {
+            background: rgba(10, 10, 10, 0.82);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+        }
+
+        /* Antigravity Floating Loops */
+        .float-subtle {
+            animation: floatSubtle 4.2s ease-in-out infinite;
+            will-change: transform;
+        }
+
+        .float-delayed {
+            animation: floatSubtle 4.8s ease-in-out infinite;
+            animation-delay: 1.8s;
+            will-change: transform;
+        }
+
+        @keyframes floatSubtle {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+
+        /* 3D Perspective & Tilt */
+        .perspective-container {
+            perspective: 1200px;
+        }
+
+        .tilt-card {
+            transition: transform 0.4s var(--ease-out-expo), box-shadow 0.4s var(--ease-out-expo), border-color 0.3s ease;
+            transform-style: preserve-3d;
+            will-change: transform;
+        }
+
+        /* Ambient Radial Glow Orbs */
+        .glow-orb-blue {
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(40, 110, 221, 0.22) 0%, rgba(40, 110, 221, 0) 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            filter: blur(50px);
+        }
+
+        .glow-orb-yellow {
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255, 207, 31, 0.12) 0%, rgba(255, 207, 31, 0) 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            filter: blur(50px);
+        }
+
+        /* a11y accessibility */
+        @media (prefers-reduced-motion: reduce) {
+            .float-subtle, .float-delayed {
+                animation: none !important;
+            }
+            .tilt-card, .card-hover {
+                transition: none !important;
+                transform: none !important;
+            }
+        }
+        body {
+            background-color: #FAFAFA !important;
+            color: #0A0A0A !important;
+        }
+        html { scroll-behavior: smooth; }
+        .btn-shadow { box-shadow: 0 4px 0 #B88E00; transition: transform 0.25s var(--ease-out-expo), box-shadow 0.25s var(--ease-out-expo), filter 0.25s ease; }
+        .btn-shadow:hover { transform: translateY(2px); box-shadow: 0 2px 0 #B88E00; }
+        .btn-shadow:active { transform: translateY(4px); box-shadow: 0 0 0 #B88E00; }
+        .card-hover { transition: transform 0.35s var(--ease-out-expo), box-shadow 0.35s var(--ease-out-expo), border-color 0.3s ease; transform-style: preserve-3d; will-change: transform; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.04); }
+        .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.35s ease, padding 0.35s ease; }
+        .faq-answer.open { max-height: 400px; }
+        .faq-icon { transition: transform 0.3s ease; }
+        .faq-icon.open { transform: rotate(45deg); }
+    </style>
+</head>
+<body class="bg-brand-fondo text-brand-marca antialiased font-sans">
+
+    <!-- Master Wrapper for GoHighLevel styling isolation -->
+    <div class="bg-brand-fondo text-brand-marca antialiased font-sans w-full min-h-screen">
+
+    <!-- 1. ENTREGA DEL FORMATO -->
+    <header class="bg-brand-marca text-brand-fondo pt-16 pb-20 px-4 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: url('https://www.transparenttextures.com/patterns/cubes.png');"></div>
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <span class="inline-block bg-brand-acento/20 border border-brand-acento/40 text-brand-acento px-4 py-1.5 rounded-full text-xs font-bold mb-6 tracking-widest uppercase font-heading">
+                <i class="fas fa-check-circle mr-1"></i> ¡REGISTRO EXITOSO!
+            </span>
+            <h1 class="text-3xl md:text-5xl font-extrabold leading-tight mb-6 font-heading">
+                Tu formato va en camino a tu correo electrónico
+            </h1>
+            <p class="text-lg text-gray-300 leading-relaxed mb-8 max-w-2xl mx-auto">
+                Te acabamos de enviar el enlace para descargarlo. Por favor, revisa tu bandeja de entrada en los próximos minutos <strong>(y no olvides revisar la carpeta de Spam o Promociones por si acaso)</strong>.
+            </p>
+
+            <div class="mt-8 bg-white/5 border border-white/10 rounded-2xl p-6 md:p-8 max-w-3xl mx-auto text-left md:text-center">
+                <p class="text-brand-acento font-bold text-lg md:text-xl font-heading leading-relaxed mb-2">
+                    Mientras esperas a que llegue el correo...
+                </p>
+                <p class="text-white text-lg md:text-xl font-heading leading-relaxed">
+                    Quiero que tengas algo claro: el formato te muestra los números, pero si tus deudas ya se volvieron un ciclo, necesitas más que una tabla.
+                </p>
+            </div>
+            
+            <div class="mt-8">
+                <a href="#siguiente" class="text-brand-mute hover:text-white transition-colors flex flex-col items-center gap-2 text-sm uppercase tracking-widest font-bold">
+                    <span>Sigue leyendo hacia abajo</span>
+                    <i class="fas fa-chevron-down animate-bounce text-brand-senal mt-1 text-lg"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. HERO PUENTE HACIA PROYECTO LIBERTAD -->
+    <section id="siguiente" class="py-24 bg-brand-fondo border-b border-brand-borde">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-brand-marca font-heading leading-tight mb-6">
+                Si tus deudas se volvieron un ciclo, no necesitas otro intento improvisado
+            </h2>
+            <p class="text-xl text-brand-mute font-bold mb-8">
+                Proyecto Libertad es una mentoría que te acompaña durante 6 meses para ordenar tus finanzas con estructura, seguimiento y acompañamiento real.
+            </p>
+            <p class="text-lg text-brand-mute leading-relaxed mb-10 border-l-4 border-brand-senal pl-6 text-left max-w-3xl mx-auto bg-white p-6 rounded-r-xl shadow-sm">
+                Si ya has intentado organizarte, si pagas y sientes que no avanzas, si vuelves a usar crédito o si no sabes qué decisión tomar con tu dinero, el problema probablemente no es solo la deuda.<br><br>
+                <strong>El problema es que estás intentando resolverlo sin una ruta clara.</strong>
+            </p>
+            
+            <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+                <a href="#oferta" class="bg-brand-acento text-brand-marca font-black text-base px-8 py-4 rounded-xl btn-shadow w-full md:w-auto text-center hover:brightness-110 transition uppercase">
+                    Quiero aplicar a Proyecto Libertad
+                </a>
+                <a href="#como-funciona" class="font-bold text-brand-marca hover:text-brand-senal px-4 py-4 flex items-center justify-center gap-2 transition-colors w-full md:w-auto text-center uppercase text-sm tracking-wider">
+                    Ver cómo funciona <i class="fas fa-arrow-down text-sm"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. BONDADES RÁPIDAS -->
+    <section class="py-12 bg-white border-b border-brand-borde">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-xs font-bold text-brand-mute uppercase tracking-widest mb-8 font-heading">NO ES SOLO UN FORMATO. ES MÉTODO Y ACOMPAÑAMIENTO.</p>
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16">
+                <div class="text-center">
+                    <div class="text-3xl font-black font-heading tracking-tighter text-brand-senal">6 meses</div>
+                    <div class="text-xs font-bold text-brand-mute mt-1 uppercase tracking-widest">De acompañamiento</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-black font-heading tracking-tighter text-brand-senal">2 sesiones</div>
+                    <div class="text-xs font-bold text-brand-mute mt-1 uppercase tracking-widest">En vivo cada mes</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-black font-heading tracking-tighter text-brand-marca">Comunidad</div>
+                    <div class="text-xs font-bold text-brand-mute mt-1 uppercase tracking-widest">Privada de apoyo</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-black font-heading tracking-tighter text-brand-marca">24/7</div>
+                    <div class="text-xs font-bold text-brand-mute mt-1 uppercase tracking-widest">Acceso a plataforma</div>
+                </div>
+            </div>
+            <div class="mt-12 text-center">
+                <a href="#oferta" class="inline-block bg-brand-acento text-brand-marca font-black text-base px-8 py-4 rounded-xl btn-shadow hover:brightness-110 transition uppercase tracking-wide">SÍ, QUIERO ESTE ACOMPAÑAMIENTO</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PROBLEMA REAL -->
+    <section class="py-24 bg-brand-fondo border-b border-brand-borde">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="text-brand-senal font-bold tracking-widest text-sm uppercase mb-3 block font-heading">EL PROBLEMA REAL</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-brand-marca font-heading leading-tight mb-8">
+                    El problema no es solo cuánto debes. Es que no tienes un sistema para salir del ciclo.
+                </h2>
+                <div class="text-left space-y-6 bg-white p-8 rounded-3xl shadow-sm border border-brand-borde">
+                    <p class="text-lg text-brand-mute leading-relaxed border-l-4 border-transparent pl-4">
+                        Probablemente ya has intentado organizarte.
+                    </p>
+                    <p class="text-lg text-brand-mute leading-relaxed pl-4 border-l-4 border-brand-senal">
+                        Has hecho cuentas, has prometido no volver a endeudarte, has pagado cuotas, has pensado en refinanciar o en unificar.
+                    </p>
+                    <p class="text-lg text-brand-mute leading-relaxed pl-4 border-l-4 border-transparent">
+                        Pero si no tienes estructura, seguimiento y decisiones claras, <strong>cualquier imprevisto te devuelve al mismo punto.</strong>
+                    </p>
+                </div>
+                <div class="mt-12 bg-brand-senal rounded-2xl p-6 shadow-lg mb-8">
+                    <p class="text-xl font-extrabold text-white font-heading">
+                        Proyecto Libertad existe para ayudarte a pasar de mirar tus deudas con angustia a trabajarlas con una ruta.
+                    </p>
+                </div>
+                <div class="text-center">
+                    <a href="#oferta" class="inline-block bg-brand-acento text-brand-marca font-black text-base px-8 py-4 rounded-xl btn-shadow hover:brightness-110 transition uppercase tracking-wide">
+                        Quiero salir de este ciclo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. LA BRECHA / SÍNTOMAS -->
+    <section class="py-24 bg-white border-b border-brand-borde">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16 max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-brand-marca font-heading mb-6 leading-tight">
+                    No estás estancado por falta de ganas. Estás estancado porque no tienes un sistema que sostenga tus decisiones.
+                </h2>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+                <div class="bg-brand-fondo border border-brand-borde rounded-2xl p-8 card-hover">
+                    <div class="text-brand-senal text-3xl mb-4"><i class="fas fa-sync"></i></div>
+                    <h3 class="text-lg font-extrabold text-brand-marca font-heading mb-3">Pagas, pero no avanzas</h3>
+                    <p class="text-brand-mute text-sm leading-relaxed">Pagas deudas mes a mes, pero sientes que el saldo no baja y no hay avance real.</p>
+                </div>
+                <div class="bg-brand-fondo border border-brand-borde rounded-2xl p-8 card-hover">
+                    <div class="text-brand-senal text-3xl mb-4"><i class="fas fa-calendar-times"></i></div>
+                    <h3 class="text-lg font-extrabold text-brand-marca font-heading mb-3">Abandono constante</h3>
+                    <p class="text-brand-mute text-sm leading-relaxed">Te organizas una semana llena de motivación y luego abandonas al primer imprevisto.</p>
+                </div>
+                <div class="bg-brand-fondo border border-brand-borde rounded-2xl p-8 card-hover">
+                    <div class="text-brand-senal text-3xl mb-4"><i class="fas fa-question-circle"></i></div>
+                    <h3 class="text-lg font-extrabold text-brand-marca font-heading mb-3">Parálisis por análisis</h3>
+                    <p class="text-brand-mute text-sm leading-relaxed">Tienes varias deudas y no sabes por dónde empezar ni cuál atacar primero.</p>
+                </div>
+                <div class="bg-brand-fondo border border-brand-borde rounded-2xl p-8 card-hover">
+                    <div class="text-brand-senal text-3xl mb-4"><i class="fas fa-eye-slash"></i></div>
+                    <h3 class="text-lg font-extrabold text-brand-marca font-heading mb-3">Miedo a la realidad</h3>
+                    <p class="text-brand-mute text-sm leading-relaxed">Te da miedo mirar tus números reales y prefieres ignorarlos esperando que se resuelvan solos.</p>
+                </div>
+                <div class="bg-brand-fondo border border-brand-borde rounded-2xl p-8 card-hover">
+                    <div class="text-brand-senal text-3xl mb-4"><i class="fas fa-chart-line"></i></div>
+                    <h3 class="text-lg font-extrabold text-brand-marca font-heading mb-3">Base desordenada</h3>
+                    <p class="text-brand-mute text-sm leading-relaxed">Piensas en invertir para ganar más, pero tu base está desordenada y llena de fugas.</p>
+                </div>
+                <div class="bg-brand-fondo border border-brand-borde rounded-2xl p-8 card-hover">
+                    <div class="text-brand-senal text-3xl mb-4"><i class="fas fa-file-invoice-dollar"></i></div>
+                    <h3 class="text-lg font-extrabold text-brand-marca font-heading mb-3">Refinanciar sin estrategia</h3>
+                    <p class="text-brand-mute text-sm leading-relaxed">Refinancias, compras cartera o reorganizas pagos, pero al tiempo sigues igual de ahogado.</p>
+                </div>
+            </div>
+            <div class="mt-12 text-center">
+                <a href="#oferta" class="inline-block bg-brand-acento text-brand-marca font-black text-base px-8 py-4 rounded-xl btn-shadow hover:brightness-110 transition uppercase tracking-wide">
+                    Quiero construir mi sistema
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. QUÉ ES PROYECTO LIBERTAD -->
+    <section id="como-funciona" class="py-24 bg-brand-marca relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5" style="background-image: url('https://www.transparenttextures.com/patterns/stardust.png');"></div>
+        <div class="max-w-4xl mx-auto px-4 relative z-10 text-center">
+            <span class="text-brand-senal font-bold tracking-widest text-sm uppercase mb-3 block font-heading">QUÉ ES</span>
+            <h2 class="text-3xl md:text-5xl font-extrabold text-white font-heading mb-6 leading-tight">
+                Un proceso guiado para ordenar tu dinero y dejar de avanzar a punta de impulsos.
+            </h2>
+            <p class="text-gray-300 leading-relaxed mb-8 text-lg">
+                Proyecto Libertad es una mentoría grupal con 6 meses de acceso y soporte con Diego, diseñada para ayudarte a ordenar tus finanzas personales, enfrentar tus deudas, construir una base de ahorro y prepararte para tomar mejores decisiones con tu dinero.
+            </p>
+            <div class="inline-block bg-brand-acento text-brand-marca px-8 py-4 rounded-xl shadow-lg transform -rotate-1 mb-8">
+                <p class="text-xl font-extrabold font-heading uppercase tracking-wide">No es solo aprender. Es ejecutar acompañado.</p>
+            </div>
+            <div class="mt-8">
+                <a href="#oferta" class="inline-block bg-brand-acento text-brand-marca font-black text-base px-8 py-4 rounded-xl btn-shadow hover:brightness-110 transition uppercase tracking-wide">
+                    Quiero unirme a la mentoría
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. PARA QUIÉN SÍ / NO -->
+    <section class="py-24 bg-brand-fondo border-b border-brand-borde">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-brand-marca font-heading">
+                    Filtramos porque el grupo necesita compromiso real para avanzar.
+                </h2>
+            </div>
+            <div class="flex flex-col gap-8">
+                <!-- SÍ -->
+                <div class="bg-brand-senal/5 border border-brand-senal/20 rounded-3xl p-8 w-full shadow-sm">
+                    <div class="flex items-center gap-3 mb-8">
+                        <div class="w-12 h-12 bg-brand-senal rounded-xl flex items-center justify-center">
+                            <i class="fas fa-check text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-brand-marca font-heading uppercase tracking-wide">Sí es para ti si:</h3>
+                    </div>
+                    <ul class="grid md:grid-cols-2 gap-4">
+                        <li class="flex items-start gap-3"><i class="fas fa-check-circle text-brand-senal mt-0.5 flex-shrink-0"></i><span class="text-brand-marca font-medium text-sm">Tienes varias deudas y no sabes por dónde empezar.</span></li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check-circle text-brand-senal mt-0.5 flex-shrink-0"></i><span class="text-brand-marca font-medium text-sm">Sientes que pagas, pero no avanzas.</span></li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check-circle text-brand-senal mt-0.5 flex-shrink-0"></i><span class="text-brand-marca font-medium text-sm">Ya intentaste organizarte y volviste al mismo punto.</span></li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check-circle text-brand-senal mt-0.5 flex-shrink-0"></i><span class="text-brand-marca font-medium text-sm">Ganas dinero, pero no ves progreso.</span></li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check-circle text-brand-senal mt-0.5 flex-shrink-0"></i><span class="text-brand-marca font-medium text-sm">Te cuesta ejecutar solo.</span></li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check-circle text-brand-senal mt-0.5 flex-shrink-0"></i><span class="text-brand-marca font-medium text-sm">Quieres acompañamiento, no solo información.</span></li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check-circle text-brand-senal mt-0.5 flex-shrink-0"></i><span class="text-brand-marca font-medium text-sm">Estás dispuesto a mirar tus números con honestidad.</span></li>
+                    </ul>
+                </div>
+                <!-- NO -->
+                <div class="bg-red-50 border border-red-100 rounded-3xl p-8 w-full shadow-sm">
+                    <div class="flex items-center gap-3 mb-8">
+                        <div class="w-12 h-12 bg-red-400 rounded-xl flex items-center justify-center">
+                            <i class="fas fa-times text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-brand-marca font-heading uppercase tracking-wide">No es para ti si:</h3>
+                    </div>
+                    <ul class="grid md:grid-cols-2 gap-4">
+                        <li class="flex items-start gap-3"><i class="fas fa-times-circle text-red-400 mt-0.5 flex-shrink-0"></i><span class="text-brand-mute text-sm">Buscas una solución mágica.</span></li>
+                        <li class="flex items-start gap-3"><i class="fas fa-times-circle text-red-400 mt-0.5 flex-shrink-0"></i><span class="text-brand-mute text-sm">Quieres que alguien pague o decida por ti.</span></li>
+                        <li class="flex items-start gap-3"><i class="fas fa-times-circle text-red-400 mt-0.5 flex-shrink-0"></i><span class="text-brand-mute text-sm">No estás dispuesto a revisar ingresos, gastos y deudas.</span></li>
+                        <li class="flex items-start gap-3"><i class="fas fa-times-circle text-red-400 mt-0.5 flex-shrink-0"></i><span class="text-brand-mute text-sm">Solo quieres consumir contenido.</span></li>
+                        <li class="flex items-start gap-3"><i class="fas fa-times-circle text-red-400 mt-0.5 flex-shrink-0"></i><span class="text-brand-mute text-sm">No quieres participar ni hacer seguimiento.</span></li>
+                        <li class="flex items-start gap-3"><i class="fas fa-times-circle text-red-400 mt-0.5 flex-shrink-0"></i><span class="text-brand-mute text-sm">Buscas señales de inversión, trading o criptos.</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-12 text-center">
+                <a href="#oferta" class="inline-block bg-brand-acento text-brand-marca font-black text-base px-8 py-4 rounded-xl btn-shadow hover:brightness-110 transition uppercase tracking-wide">ESTOY LISTO PARA ORDENAR MIS FINANZAS</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. QUÉ VAS A TRABAJAR -->
+    <section class="py-24 bg-white border-b border-brand-borde">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-brand-senal font-bold tracking-widest text-sm uppercase mb-3 block font-heading">QUÉ VAS A TRABAJAR</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-brand-marca font-heading leading-tight">
+                    El enfoque para salir del ciclo
+                </h2>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-brand-fondo rounded-3xl p-8 border border-brand-borde card-hover">
+                    <div class="text-brand-senal text-2xl mb-4"><i class="fas fa-search-dollar"></i></div>
+                    <h3 class="text-lg font-bold text-brand-marca font-heading mb-3">Radiografía financiera real</h3>
+                    <p class="text-brand-mute text-sm leading-relaxed">Ver cuánto entra, cuánto sale, cuánto debes y dónde se fuga el dinero.</p>
+                </div>
+                <div class="bg-brand-fondo rounded-3xl p-8 border border-brand-borde card-hover">
+                    <div class="text-brand-senal text-2xl mb-4"><i class="fas fa-bullseye"></i></div>
+                    <h3 class="text-lg font-bold text-brand-marca font-heading mb-3">Plan frente a deudas</h3>
+                    <p class="text-brand-mute text-sm leading-relaxed">Organizar obligaciones, priorizar pagos y dejar de improvisar.</p>
+                </div>
+                <div class="bg-brand-fondo rounded-3xl p-8 border border-brand-borde card-hover">
+                    <div class="text-brand-senal text-2xl mb-4"><i class="fas fa-calendar-check"></i></div>
+                    <h3 class="text-lg font-bold text-brand-marca font-heading mb-3">Sistema de control mensual</h3>
+                    <p class="text-brand-mute text-sm leading-relaxed">Crear reglas y revisiones para que el dinero no dependa de la motivación.</p>
+                </div>
+                <div class="bg-brand-fondo rounded-3xl p-8 border border-brand-borde card-hover">
+                    <div class="text-brand-senal text-2xl mb-4"><i class="fas fa-shield-alt"></i></div>
+                    <h3 class="text-lg font-bold text-brand-marca font-heading mb-3">Base de ahorro y protección</h3>
+                    <p class="text-brand-mute text-sm leading-relaxed">Evitar que cualquier imprevisto te devuelva a endeudarte.</p>
+                </div>
+                <div class="bg-brand-fondo rounded-3xl p-8 border border-brand-borde card-hover">
+                    <div class="text-brand-senal text-2xl mb-4"><i class="fas fa-seedling"></i></div>
+                    <h3 class="text-lg font-bold text-brand-marca font-heading mb-3">Primeras inversiones con criterio</h3>
+                    <p class="text-brand-mute text-sm leading-relaxed">Entender cuándo tiene sentido invertir y cuándo primero hay que ordenar la base.</p>
+                </div>
+                <div class="bg-brand-fondo rounded-3xl p-8 border border-brand-borde card-hover">
+                    <div class="text-brand-senal text-2xl mb-4"><i class="fas fa-brain"></i></div>
+                    <h3 class="text-lg font-bold text-brand-marca font-heading mb-3">Mejor relación con el dinero</h3>
+                    <p class="text-brand-mute text-sm leading-relaxed">Tomar decisiones con menos culpa, menos miedo y más claridad.</p>
+                </div>
+            </div>
+            <div class="mt-12 text-center">
+                <a href="#oferta" class="inline-block bg-brand-acento text-brand-marca font-black text-base px-8 py-4 rounded-xl btn-shadow hover:brightness-110 transition uppercase tracking-wide">
+                    Quiero trabajar en mis finanzas
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. QUÉ INCLUYE -->
+    <section class="py-24 bg-brand-fondo border-b border-brand-borde">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-brand-senal font-bold tracking-widest text-sm uppercase mb-3 block font-heading">QUÉ INCLUYE</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-brand-marca font-heading leading-tight">
+                    No entras solo a una plataforma. Entras a un proceso acompañado.
+                </h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 bg-white p-10 rounded-3xl shadow-sm border border-brand-borde">
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <div class="w-8 h-8 bg-brand-senal text-white rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check"></i></div>
+                        <div><h3 class="text-lg font-bold text-brand-marca font-heading">Curso De Cero a tu Primera Inversión completo</h3></div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-8 h-8 bg-brand-senal text-white rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check"></i></div>
+                        <div><h3 class="text-lg font-bold text-brand-marca font-heading">Sesiones en vivo dos veces al mes</h3></div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-8 h-8 bg-brand-senal text-white rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check"></i></div>
+                        <div><h3 class="text-lg font-bold text-brand-marca font-heading">Comunidad privada</h3></div>
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <div class="w-8 h-8 bg-brand-senal text-white rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check"></i></div>
+                        <div><h3 class="text-lg font-bold text-brand-marca font-heading">Soporte durante el proceso</h3></div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-8 h-8 bg-brand-senal text-white rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check"></i></div>
+                        <div><h3 class="text-lg font-bold text-brand-marca font-heading">Análisis de casos</h3></div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-8 h-8 bg-brand-senal text-white rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check"></i></div>
+                        <div><h3 class="text-lg font-bold text-brand-marca font-heading">Acompañamiento durante 6 meses</h3></div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 text-center">
+                <a href="#oferta" class="inline-block bg-brand-acento text-brand-marca font-black text-base px-8 py-4 rounded-xl btn-shadow hover:brightness-110 transition uppercase tracking-wide">
+                    Quiero este acompañamiento
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. RITMO MENSUAL -->
+    <section class="py-24 bg-brand-marca relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5" style="background-image: url('https://www.transparenttextures.com/patterns/stardust.png');"></div>
+        <div class="max-w-5xl mx-auto px-4 relative z-10">
+            <div class="text-center mb-16">
+                <span class="text-brand-acento font-bold tracking-widest text-sm uppercase mb-3 block font-heading">EL RITMO</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-white font-heading mb-6 leading-tight">
+                    Nos vemos cuando el dinero realmente se mueve: a mitad y final de mes.
+                </h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white/5 border border-white/10 rounded-3xl p-8 text-center">
+                    <div class="text-brand-acento text-5xl font-black font-heading mb-4">Día 14</div>
+                    <h3 class="text-2xl font-bold text-white font-heading mb-2">Sesión de trabajo</h3>
+                    <p class="text-gray-400">Trabajamos un tema central para aplicarlo al momento.</p>
+                </div>
+                <div class="bg-white/5 border border-white/10 rounded-3xl p-8 text-center">
+                    <div class="text-brand-acento text-5xl font-black font-heading mb-4">Día 29</div>
+                    <h3 class="text-2xl font-bold text-white font-heading mb-2">Revisión y ajuste</h3>
+                    <p class="text-gray-400">Resolvemos dudas y ajustamos decisiones para cerrar el mes.</p>
+                </div>
+            </div>
+            <div class="mt-12 text-center relative z-10">
+                <a href="#oferta" class="inline-block bg-brand-acento text-brand-marca font-black text-base px-8 py-4 rounded-xl btn-shadow hover:brightness-110 transition uppercase tracking-wide">QUIERO EMPEZAR MI PROCESO</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. RUTA 6 MESES -->
+    <section class="py-24 bg-white border-b border-brand-borde relative">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-brand-senal font-bold tracking-widest text-sm uppercase mb-3 block font-heading">LA RUTA</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-brand-marca font-heading leading-tight">
+                    Tu ruta de acompañamiento
+                </h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-brand-fondo p-6 rounded-2xl border border-brand-borde shadow-sm flex items-center gap-6">
+                    <div class="w-12 h-12 bg-brand-senal rounded-full flex items-center justify-center text-white font-bold text-xl flex-shrink-0">1</div>
+                    <div><h3 class="text-lg font-bold text-brand-marca font-heading">Radiografía financiera</h3></div>
+                </div>
+                <div class="bg-brand-fondo p-6 rounded-2xl border border-brand-borde shadow-sm flex items-center gap-6">
+                    <div class="w-12 h-12 bg-brand-senal rounded-full flex items-center justify-center text-white font-bold text-xl flex-shrink-0">2</div>
+                    <div><h3 class="text-lg font-bold text-brand-marca font-heading">Plan anti-deuda</h3></div>
+                </div>
+                <div class="bg-brand-fondo p-6 rounded-2xl border border-brand-borde shadow-sm flex items-center gap-6">
+                    <div class="w-12 h-12 bg-brand-senal rounded-full flex items-center justify-center text-white font-bold text-xl flex-shrink-0">3</div>
+                    <div><h3 class="text-lg font-bold text-brand-marca font-heading">Sistema de control mensual</h3></div>
+                </div>
+                <div class="bg-brand-fondo p-6 rounded-2xl border border-brand-borde shadow-sm flex items-center gap-6">
+                    <div class="w-12 h-12 bg-brand-senal rounded-full flex items-center justify-center text-white font-bold text-xl flex-shrink-0">4</div>
+                    <div><h3 class="text-lg font-bold text-brand-marca font-heading">Ahorro y protección</h3></div>
+                </div>
+                <div class="bg-brand-fondo p-6 rounded-2xl border border-brand-borde shadow-sm flex items-center gap-6">
+                    <div class="w-12 h-12 bg-brand-senal rounded-full flex items-center justify-center text-white font-bold text-xl flex-shrink-0">5</div>
+                    <div><h3 class="text-lg font-bold text-brand-marca font-heading">Primeras inversiones con criterio</h3></div>
+                </div>
+                <div class="bg-brand-fondo p-6 rounded-2xl border border-brand-borde shadow-sm flex items-center gap-6">
+                    <div class="w-12 h-12 bg-brand-senal rounded-full flex items-center justify-center text-white font-bold text-xl flex-shrink-0">6</div>
+                    <div><h3 class="text-lg font-bold text-brand-marca font-heading">Sostenimiento y crecimiento</h3></div>
+                </div>
+            </div>
+            <div class="mt-12 text-center">
+                <a href="#oferta" class="inline-block bg-brand-acento text-brand-marca font-black text-base px-8 py-4 rounded-xl btn-shadow hover:brightness-110 transition uppercase tracking-wide">
+                    Quiero empezar mi ruta
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. POR QUÉ DIEGO -->
+    <section class="py-24 bg-brand-fondo border-b border-brand-borde">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-extrabold text-brand-marca font-heading mb-6">Por qué Diego Tobón</h2>
+            <p class="text-xl text-brand-marca font-bold mb-6 italic">"No vas a ser acompañado por alguien que solo leyó sobre dinero."</p>
+            <p class="text-lg text-brand-mute leading-relaxed max-w-2xl mx-auto bg-white p-8 rounded-3xl shadow-sm border border-brand-borde">
+                Diego también estuvo endeudado, desordenado y tuvo que reconstruir su vida financiera con estructura. Enfrentó más de 450 millones en deudas y hoy opera negocios reales y acompaña a miles de personas a hacer lo mismo.
+            </p>
+            <div class="mt-10">
+                <a href="#oferta" class="inline-block bg-brand-acento text-brand-marca font-black text-base px-8 py-4 rounded-xl btn-shadow hover:brightness-110 transition uppercase tracking-wide">ÚNETE A PROYECTO LIBERTAD</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14. TESTIMONIOS / PRUEBA SOCIAL -->
+    <section class="py-24 px-4 bg-white overflow-hidden border-b border-brand-borde">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-brand-senal font-bold tracking-widest text-sm uppercase mb-3 block font-heading">PERSONAS REALES. PROCESOS REALES.</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-brand-marca font-heading mb-4">
+                    Personas que dejaron de improvisar con su dinero.
+                </h2>
+                <p class="text-lg text-brand-mute max-w-2xl mx-auto">
+                    Estos son algunos mensajes de personas que llegaron buscando claridad, orden y una forma más realista de manejar sus finanzas.
+                </p>
+            </div>
+            <div class="relative group">
+                <div class="w-full overflow-hidden" id="slider-container">
+                    <div id="slider-track" class="w-full flex transition-transform duration-500 ease-out">
+                        <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497deadab24ce3f25c33.webp" alt="Testimonio" class="w-full rounded-xl shadow-lg border border-brand-borde"></div>
+                        <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497d2c710869dffb20cb.webp" alt="Testimonio" class="w-full rounded-xl shadow-lg border border-brand-borde"></div>
+                        <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497dedb8a27ce4dea423.webp" alt="Testimonio" class="w-full rounded-xl shadow-lg border border-brand-borde"></div>
+                        <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497d0e50f270e18dbb07.webp" alt="Testimonio" class="w-full rounded-xl shadow-lg border border-brand-borde"></div>
+                        <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497deadab257a0f25c35.webp" alt="Testimonio" class="w-full rounded-xl shadow-lg border border-brand-borde"></div>
+                        <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497d035c3aae6ceaadf8.webp" alt="Testimonio" class="w-full rounded-xl shadow-lg border border-brand-borde"></div>
+                    </div>
+                </div>
+                <button id="prevBtn" class="absolute top-1/2 left-0 md:left-0 ml-2 md:ml-[-10px] -translate-y-1/2 bg-brand-marca text-white p-3 rounded-full shadow-lg hover:bg-brand-mute focus:outline-none z-10 transition">
+                    <i class="fas fa-chevron-left text-xl"></i>
+                </button>
+                <button id="nextBtn" class="absolute top-1/2 right-0 md:right-0 mr-2 md:mr-[-10px] -translate-y-1/2 bg-brand-marca text-white p-3 rounded-full shadow-lg hover:bg-brand-mute focus:outline-none z-10 transition">
+                    <i class="fas fa-chevron-right text-xl"></i>
+                </button>
+            </div>
+        </div>
+        <div class="mt-16 text-center">
+            <a href="#oferta" class="inline-block bg-brand-acento text-brand-marca font-black text-base px-8 py-4 rounded-xl btn-shadow hover:brightness-110 transition uppercase tracking-wide">QUIERO SER EL PRÓXIMO CASO DE ÉXITO</a>
+        </div>
+    </section>
+
+    <!-- 13. OFERTA -->
+    <section id="oferta" class="py-24 bg-white border-b border-brand-borde">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-extrabold text-brand-marca font-heading mb-12">Tu proceso de transformación empieza aquí</h2>
+            
+            <div class="bg-white border-2 border-brand-acento rounded-3xl p-8 md:p-10 max-w-lg mx-auto shadow-2xl relative overflow-hidden mb-8 text-left">
+                <div class="absolute top-0 inset-x-0 h-2 bg-brand-acento"></div>
+                
+                <h3 class="text-2xl font-bold text-brand-marca font-heading text-center mb-6">Proyecto Libertad</h3>
+                
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-start gap-3"><i class="fas fa-check text-brand-senal mt-1"></i> <span class="text-brand-marca font-medium">Acceso al curso De Cero a tu Primera Inversión</span></li>
+                    <li class="flex items-start gap-3"><i class="fas fa-check text-brand-senal mt-1"></i> <span class="text-brand-marca font-medium">2 sesiones de mentoría en vivo cada mes</span></li>
+                    <li class="flex items-start gap-3"><i class="fas fa-check text-brand-senal mt-1"></i> <span class="text-brand-marca font-medium">Acompañamiento y seguimiento por 6 meses</span></li>
+                    <li class="flex items-start gap-3"><i class="fas fa-check text-brand-senal mt-1"></i> <span class="text-brand-marca font-medium">Acceso a la comunidad privada</span></li>
+                    <li class="flex items-start gap-3"><i class="fas fa-check text-brand-senal mt-1"></i> <span class="text-brand-marca font-medium">Análisis de casos prácticos y soporte diario</span></li>
+                </ul>
+                
+                <div class="border-t border-brand-borde pt-8 text-center">
+                    <p class="text-brand-mute line-through text-lg mb-1 font-medium">Valor regular: $1.500.000 COP</p>
+                    <h3 class="text-xs font-bold text-brand-senal uppercase tracking-widest font-heading mb-2">Precio Especial</h3>
+                    <div class="text-5xl font-black text-brand-marca font-heading mb-6">
+                        <span class="text-2xl align-top">$</span>947.000<span class="text-xl ml-1">COP</span>
+                    </div>
+
+                    <!-- Contador de Urgencia -->
+                    <div class="mb-6 bg-brand-marca text-white rounded-2xl p-4 flex flex-col items-center justify-center border border-brand-mute/20 shadow-inner">
+                        <div class="text-[10px] uppercase tracking-widest text-brand-acento font-black font-heading mb-2 flex items-center gap-1.5 animate-pulse">
+                            <span class="w-1.5 h-1.5 rounded-full bg-brand-acento"></span>
+                            La oferta especial expira en:
+                        </div>
+                        <div class="flex items-center gap-4 text-center">
+                            <div class="flex flex-col">
+                                <span id="countdown-hours" class="text-3xl font-black font-heading text-brand-acento tracking-tight">24</span>
+                                <span class="text-[9px] uppercase tracking-wider text-brand-mute font-bold">Horas</span>
+                            </div>
+                            <span class="text-2xl font-black font-heading text-brand-mute/40 -mt-3">:</span>
+                            <div class="flex flex-col">
+                                <span id="countdown-minutes" class="text-3xl font-black font-heading text-white tracking-tight">00</span>
+                                <span class="text-[9px] uppercase tracking-wider text-brand-mute font-bold">Minutos</span>
+                            </div>
+                            <span class="text-2xl font-black font-heading text-brand-mute/40 -mt-3">:</span>
+                            <div class="flex flex-col">
+                                <span id="countdown-seconds" class="text-3xl font-black font-heading text-white tracking-tight">00</span>
+                                <span class="text-[9px] uppercase tracking-wider text-brand-mute font-bold">Segundos</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/573217559449?text=Quiero%20hacer%20parte%20del%20proyecto%20libertad" target="_blank" class="block w-full bg-brand-acento text-brand-marca font-black text-lg px-8 py-4 rounded-xl btn-shadow hover:brightness-110 transition uppercase tracking-wide text-center">
+                        Aplicar a Proyecto Libertad
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 16. CTA FINAL -->
+    <section class="py-24 bg-brand-marca text-center">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-white font-heading mb-8">
+                El formato te ayuda a ver tus deudas. Proyecto Libertad te ayuda a construir el sistema para dejar de volver al mismo punto.
+            </h2>
+            <a href="#oferta" class="inline-block bg-brand-acento text-brand-marca font-black text-xl px-12 py-5 rounded-xl btn-shadow hover:brightness-110 transition uppercase tracking-wide">
+                Aplicar a Proyecto Libertad
+            </a>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Slider de testimonios
+            const sliderTrack = document.getElementById('slider-track');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            if (sliderTrack && prevBtn && nextBtn) {
+                let currentIndex = 0;
+                const totalItems = 6;
+                function getItemsToShow() { return window.innerWidth >= 768 ? 3 : 1; }
+                function updateSlider() {
+                    const itemsToShow = getItemsToShow();
+                    const itemWidth = 100 / itemsToShow;
+                    sliderTrack.style.transform = `translateX(-${currentIndex * itemWidth}%)`;
+                }
+                nextBtn.addEventListener('click', () => {
+                    const itemsToShow = getItemsToShow();
+                    if (currentIndex < totalItems - itemsToShow) { currentIndex++; } else { currentIndex = 0; }
+                    updateSlider();
+                });
+                prevBtn.addEventListener('click', () => {
+                    const itemsToShow = getItemsToShow();
+                    if (currentIndex > 0) { currentIndex--; } else { currentIndex = totalItems - itemsToShow; }
+                    updateSlider();
+                });
+                window.addEventListener('resize', () => {
+                    const itemsToShow = getItemsToShow();
+                    if (currentIndex > totalItems - itemsToShow) { currentIndex = Math.max(0, totalItems - itemsToShow); }
+                    updateSlider();
+                });
+            }
+
+            // --- Lógica del Contador de 24 Horas ---
+            const targetKey = 'proyecto_libertad_countdown_target';
+            let targetTime = localStorage.getItem(targetKey);
+            
+            if (!targetTime) {
+                targetTime = Date.now() + 24 * 60 * 60 * 1000; // 24 horas desde ahora
+                localStorage.setItem(targetKey, targetTime);
+            } else {
+                targetTime = parseInt(targetTime, 10);
+                // Si la fecha guardada ya pasó, la reiniciamos para mantener viva la sensación de urgencia
+                if (targetTime < Date.now()) {
+                    targetTime = Date.now() + 24 * 60 * 60 * 1000;
+                    localStorage.setItem(targetKey, targetTime);
+                }
+            }
+
+            const hrsEl = document.getElementById('countdown-hours');
+            const minsEl = document.getElementById('countdown-minutes');
+            const secsEl = document.getElementById('countdown-seconds');
+
+            function updateCountdown() {
+                const now = Date.now();
+                let diff = targetTime - now;
+
+                if (diff <= 0) {
+                    targetTime = Date.now() + 24 * 60 * 60 * 1000;
+                    localStorage.setItem(targetKey, targetTime);
+                    diff = 24 * 60 * 60 * 1000;
+                }
+
+                const hrs = Math.floor(diff / (1000 * 60 * 60));
+                const mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                const secs = Math.floor((diff % (1000 * 60)) / 1000);
+
+                if (hrsEl) hrsEl.textContent = String(hrs).padStart(2, '0');
+                if (minsEl) minsEl.textContent = String(mins).padStart(2, '0');
+                if (secsEl) secsEl.textContent = String(secs).padStart(2, '0');
+            }
+
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+        });
+    </script>
+    </div>
+
+    <!-- Antigravity Motion & Spatial Engine -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (typeof gsap !== 'undefined') {
+                gsap.registerPlugin(ScrollTrigger);
+
+                const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+                if (!prefersReducedMotion) {
+                    // 1. Hero Cinematic Entrance
+                    const heroHeader = document.querySelector("header");
+                    if (heroHeader) {
+                        const heroTl = gsap.timeline({ defaults: { ease: "power3.out" } });
+                        const badge = heroHeader.querySelector("span.inline-block");
+                        const h1 = heroHeader.querySelector("h1");
+                        const ps = heroHeader.querySelectorAll("p");
+                        const btns = heroHeader.querySelectorAll("a, button");
+                        const img = heroHeader.querySelector("img");
+
+                        if (badge) heroTl.from(badge, { y: 22, opacity: 0, duration: 0.65, delay: 0.15 });
+                        if (h1) heroTl.from(h1, { y: 32, opacity: 0, duration: 0.85 }, "-=0.45");
+                        if (ps && ps.length > 0) heroTl.from(ps, { y: 22, opacity: 0, duration: 0.65, stagger: 0.1 }, "-=0.55");
+                        if (btns && btns.length > 0) heroTl.from(btns, { y: 20, opacity: 0, duration: 0.55, stagger: 0.08 }, "-=0.35");
+                        if (img) {
+                            heroTl.from(img, { scale: 0.94, opacity: 0, y: 30, duration: 1.0, ease: "power2.out" }, "-=0.75");
+                            
+                            // Parallax on Hero Image
+                            gsap.to(img, {
+                                yPercent: 7,
+                                ease: "none",
+                                scrollTrigger: {
+                                    trigger: heroHeader,
+                                    start: "top top",
+                                    end: "bottom top",
+                                    scrub: 1.2
+                                }
+                            });
+                        }
+                    }
+
+                    // 2. Staggered Sections Revelation
+                    const sections = document.querySelectorAll("section");
+                    sections.forEach(sec => {
+                        const headings = sec.querySelectorAll("h2, h3, .section-header");
+                        const cards = sec.querySelectorAll(".card-hover, .tilt-card, .glass-panel, .glass-panel-dark");
+
+                        if (headings.length > 0) {
+                            gsap.from(headings, {
+                                scrollTrigger: {
+                                    trigger: sec,
+                                    start: "top 82%",
+                                    toggleActions: "play none none none"
+                                },
+                                y: 28,
+                                opacity: 0,
+                                duration: 0.8,
+                                stagger: 0.1,
+                                ease: "power3.out"
+                            });
+                        }
+
+                        if (cards.length > 0) {
+                            gsap.from(cards, {
+                                scrollTrigger: {
+                                    trigger: cards[0],
+                                    start: "top 85%",
+                                    toggleActions: "play none none none"
+                                },
+                                y: 34,
+                                opacity: 0,
+                                duration: 0.75,
+                                stagger: 0.1,
+                                ease: "power2.out"
+                            });
+                        }
+                    });
+
+                    // 3. Interactive 3D Card Tilt for Desktop
+                    if (window.matchMedia("(min-width: 1024px)").matches) {
+                        const tiltElements = document.querySelectorAll(".card-hover, .tilt-card");
+                        tiltElements.forEach(card => {
+                            const xTo = gsap.quickTo(card, "rotateY", { duration: 0.35, ease: "power2.out" });
+                            const yTo = gsap.quickTo(card, "rotateX", { duration: 0.35, ease: "power2.out" });
+
+                            card.addEventListener("mousemove", (e) => {
+                                const rect = card.getBoundingClientRect();
+                                const x = e.clientX - rect.left - rect.width / 2;
+                                const y = e.clientY - rect.top - rect.height / 2;
+                                
+                                const rotX = -(y / (rect.height / 2)) * 4.5;
+                                const rotY = (x / (rect.width / 2)) * 4.5;
+                                
+                                yTo(rotX);
+                                xTo(rotY);
+                            });
+
+                            card.addEventListener("mouseleave", () => {
+                                yTo(0);
+                                xTo(0);
+                            });
+                        });
+                    }
+                }
+            }
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Restricción de páginas puente y de agradecimiento internas
+Disallow: /embudo-deuda/puente
+Disallow: /lead-magnet/puente
+
+# Hoja de ruta oficial de rastreo para Googlebot
+Sitemap: https://www.finanzascondiego.co/sitemap.xml

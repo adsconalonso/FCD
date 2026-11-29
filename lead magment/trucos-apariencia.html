@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tres Trucos para Dejar de Compararte | Finanzas con Diego</title>
+    <meta name="description" content="Tres trucos simples para dejar de compararte y no gastar más para aparentar.">
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://www.finanzascondiego.co/articulo/trampa-comparacion">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                                        colors: {
+                        brand: {
+                            marca: '#0A0A0A',
+                            fondo: '#FFFFFF',
+                            blanco: '#FFFFFF',
+                            azul: '#286EDD',
+                            azulHover: '#1E5CBF',
+                            azulDark: '#164694',
+                            azulLight: '#EBF2FC',
+                            amarillo: '#FFCF1F',
+                            amarilloHover: '#E5B80B',
+                            amarilloDark: '#B88E00',
+                            amarilloLight: '#FEF9E7',
+                            senal: '#286EDD',
+                            acento: '#FFCF1F',
+                            mute: '#64748B',
+                            borde: '#E2E8F0'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Roboto', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .btn-shadow { box-shadow: 0 4px 0 #B88E00; transition: all 0.2s ease; }
+        .btn-shadow:hover { transform: translateY(2px); box-shadow: 0 2px 0 #B88E00; }
+        .btn-shadow:active { transform: translateY(4px); box-shadow: 0 0 0 #B88E00; }
+
+        body { background-color: #FAFAFA; color: #0A0A0A; font-family: 'Roboto', sans-serif; line-height: 1.8; }
+        h1, h2, h3, h4, .font-heading { font-family: 'Montserrat', sans-serif; }
+        .bg-grid-pattern {
+            background-size: 50px 50px;
+            background-image: 
+                linear-gradient(to right, rgba(10, 10, 10, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(10, 10, 10, 0.03) 1px, transparent 1px);
+        }
+        .fade-overlay {
+            background: linear-gradient(to bottom, transparent, #FAFAFA 85%);
+            position: absolute; bottom: 0; left: 0; width: 100%; height: 350px; z-index: 10;
+        }
+        .form-input {
+            width: 100%; padding: 16px; border: 1px solid #E5E5E5; border-radius: 4px; margin-bottom: 20px;
+            transition: all 0.3s ease; font-size: 16px; background-color: #fff;
+        }
+        .form-input:focus { outline: none; border-color: #0A0A0A; box-shadow: 0 0 0 3px rgba(10, 10, 10, 0.05); }
+        .iti { width: 100%; margin-bottom: 20px; }
+        .btn-submit {
+            background-color: #FFCF1F; color: #0A0A0A; padding: 20px; font-weight: 900;
+            width: 100%; text-transform: uppercase; letter-spacing: 0.1em; cursor: pointer;
+            border-radius: 8px; font-family: 'Montserrat', sans-serif;
+        }
+        .dropcap {
+            float: left; font-size: 80px; line-height: 1; font-weight: 900;
+            margin-right: 12px; color: #FFCF1F; font-family: 'Montserrat', sans-serif;
+        }
+        .gs-field label { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; color: #737373; margin-bottom: 6px; display: block; }
+        article p { margin-bottom: 2rem; font-size: 1.2rem; }
+        .concept-box { background: white; border: 1px solid #E5E5E5; border-left: 6px solid #FFCF1F; padding: 2rem; border-radius: 4px; margin: 3rem 0; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); }
+        .pull-quote { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 1.8rem; line-height: 1.2; color: #0A0A0A; margin: 3rem 0; border-top: 2px solid #E5E5E5; border-bottom: 2px solid #E5E5E5; padding: 2rem 0; text-transform: uppercase; }
+        .highlight-text { color: #0A0A0A; font-weight: 700; border-bottom: 3px solid rgba(255, 207, 31, 0.4); }
+        .error-card { background: #fef2f2; border-left: 4px solid #ef4444; padding: 2rem; border-radius: 4px; margin: 2rem 0; }
+        .error-card h4 { color: #991b1b; }
+        @media (max-width: 768px) {
+            .pull-quote { font-size: 1.3rem; }
+            article p { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body class="antialiased bg-grid-pattern">
+
+    <nav class="py-10 px-6 max-w-4xl mx-auto flex justify-between items-center">
+        <div class="logo font-heading font-black text-xl md:text-2xl tracking-tighter text-brand-marca uppercase">
+            FINANZAS CON <span class="text-brand-senal">DIEGO.</span>
+        </div>
+    </nav>
+
+    <main class="max-w-3xl mx-auto px-6 pt-8 pb-32">
+        
+        <!-- HEADER -->
+        <header class="mb-20">
+            <h1 class="text-3xl md:text-5xl font-black leading-[1.05] text-brand-marca mb-6 uppercase tracking-tighter">
+                <span class="text-brand-acento">Tres trucos simples para dejar de compararte</span> <span class="text-brand-senal">y no gastar más para aparentar</span>
+            </h1>
+            <p class="text-lg text-brand-mute font-bold uppercase tracking-widest mb-10">Porque verte bien no sirve de nada si por dentro estás preocupado, endeudado y esperando la próxima quincena</p>
+            <div class="py-6 border-y border-brand-borde">
+                <img src="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/69555cac9e7c137c864175a2.png" alt="Diego Tobón - Finanzas Con Diego" class="h-14 w-auto object-contain">
+            </div>
+        </header>
+
+        <article>
+            <!-- SECCIÓN 1: VISIBLE SIEMPRE -->
+            <div id="visible-content">
+                <p><span class="dropcap">C</span>ompararte no siempre nace de la envidia.</p>
+
+                <p>Muchas veces nace de no tener claro qué estás construyendo con tu plata.</p>
+
+                <p>Ves a alguien viajando, comprando ropa, cambiando de celular, saliendo a restaurantes o mostrando una vida que parece mejor que la tuya… y tu cabeza empieza con la película:</p>
+
+                <div class="pull-quote text-center">
+                    “Yo también debería estar así.”
+                </div>
+
+                <p>El problema es que tú no sabes si esa persona vive mejor o simplemente se ve mejor.</p>
+
+                <p>No sabes si está tranquila o endeudada.</p>
+                <p>No sabes si pagó ese viaje con ahorro o con tarjeta.</p>
+                <p>No sabes si ese carro es progreso o una cuota que le está comiendo medio sueldo.</p>
+
+                <p>Y mientras tú intentas alcanzar una vida que solo ves por fuera, tus finanzas pueden estarse yendo al carajo por dentro.</p>
+
+                <p class="text-xl font-bold text-brand-marca">Aquí tienes tres trucos simples para empezar a cortar ese patrón.</p>
+            </div>
+
+
+
+            <!-- SECCIÓN 2+3+OFERTA: CONTINUACIÓN -->
+            <div id="locked-content">
+
+                <div class="my-16 h-px bg-brand-borde"></div>
+
+                <h2 class="text-2xl font-black text-brand-marca uppercase mt-12 mb-6">1. Antes de comprar, pregúntate esto</h2>
+                <p class="text-xl font-bold text-brand-senal pl-4 border-l-4 border-brand-acento">¿Lo quiero de verdad o quiero que me vean con eso?</p>
+                <p>Esta pregunta es incómoda, pero sirve.</p>
+                <p>Porque muchas compras no nacen de una necesidad real. Nacen de querer demostrar que estás bien, que no te quedaste atrás o que también puedes darte “ese nivel de vida”.</p>
+                <p>Si no lo comprarías sin subirlo, sin mostrarlo o sin que nadie lo note, probablemente no estás comprando el producto.</p>
+                <p class="highlight-text inline-block">Estás comprando validación.</p>
+                <p class="text-xl font-bold text-brand-marca mt-4">Y la validación pagada a cuotas sale muy cara.</p>
+
+                <h2 class="text-2xl font-black text-brand-marca uppercase mt-12 mb-6">2. Cambia comparación por dirección</h2>
+                <p>Cuando no tienes metas claras, cualquier vida ajena parece mejor que la tuya.</p>
+                <p>Por eso necesitas dejar de mirar tanto hacia los lados y empezar a mirar tu propio mapa financiero.</p>
+                <p>Pregúntate:</p>
+                <p class="text-xl font-bold text-brand-senal pl-4 border-l-4 border-brand-acento">¿Qué estoy construyendo con mi plata este año?</p>
+                
+                <div class="concept-box my-8">
+                    <ul class="list-none space-y-2 text-lg font-bold text-brand-marca">
+                        <li>✅ ¿Salir de deudas?</li>
+                        <li>✅ ¿Crear un fondo de emergencia?</li>
+                        <li>✅ ¿Empezar a invertir?</li>
+                        <li>✅ ¿Dejar de vivir esperando la quincena?</li>
+                    </ul>
+                </div>
+
+                <p>Cuando tienes una dirección clara, no todo plan, compra o gasto entra en tu vida.</p>
+                <p>Y eso no te vuelve tacaño.</p>
+                <p class="text-xl font-bold text-brand-marca">Te vuelve una persona con criterio.</p>
+
+                <h2 class="text-2xl font-black text-brand-marca uppercase mt-12 mb-6">3. Ponle cifras a la apariencia</h2>
+                <p>La apariencia deja de verse tan bonita cuando haces cuentas.</p>
+                <p>Anota los últimos gastos que hiciste por impulso, presión o comparación:</p>
+
+                <div class="concept-box my-8">
+                    <ul class="list-none space-y-2 text-lg text-brand-marca font-bold">
+                        <li>❌ La salida que no querías pagar.</li>
+                        <li>❌ La ropa que compraste porque viste a alguien más.</li>
+                        <li>❌ El celular que sacaste a cuotas.</li>
+                        <li>❌ El restaurante que no estaba en tu presupuesto.</li>
+                        <li>❌ El viaje que todavía estás pagando.</li>
+                    </ul>
+                </div>
+
+                <p>Ahora suma todo.</p>
+                <p>Ese número te va a mostrar algo importante: no era “un gustico”. Era un desagüe de dinero.</p>
+                <p>Y muchas veces ahí está el ahorro que no construiste, la deuda que no bajaste o la inversión que nunca empezaste.</p>
+
+                <h2 class="text-2xl font-black text-brand-marca uppercase mt-12 mb-6">Y no, NO tienes que dejar de disfrutar</h2>
+                <p>Dejar de compararte no significa encerrarte, no salir, no comprar nada o vivir contando monedas.</p>
+                <p>Significa dejar de gastar para demostrar.</p>
+                
+                <p>Puedes darte gustos.<br>Puedes salir.<br>Puedes viajar.<br>Puedes comprarte cosas buenas.</p>
+                
+                <p class="text-xl font-bold text-brand-marca">Pero con orden.</p>
+                
+                <p>No desde la ansiedad.<br>No desde la presión.<br>No desde la deuda pendeja.<br>No desde el miedo a sentirte menos.</p>
+                
+                <p>Porque si cada gusto te deja más endeudado, más apretado o más ansioso, no era un gusto.</p>
+                <div class="pull-quote text-center">
+                    Era una trampa bonita.
+                </div>
+
+                <!-- TRANSICIÓN OFERTA -->
+                <div class="my-20 h-px bg-brand-borde"></div>
+
+                <!-- OFERTA FINAL -->
+                <section class="bg-brand-marca text-white p-10 md:p-16 rounded-2xl relative overflow-hidden" id="oferta">
+                    
+                    <h3 class="text-3xl md:text-4xl font-black mb-12 leading-tight">Si esto te pasa cada mes, <span class="text-brand-acento">necesitas orden.</span></h3>
+
+                    <p class="text-lg text-white/70 mb-6">Estos tres trucos te ayudan a empezar:</p>
+                    <ul class="list-decimal pl-6 mb-8 text-lg text-white/70 space-y-2 font-bold">
+                        <li>Pregúntate si lo quieres o solo quieres que te vean con eso.</li>
+                        <li>Cambia comparación por dirección.</li>
+                        <li>Ponle cifras a los gastos que haces por aparentar.</li>
+                    </ul>
+
+                    <p class="text-lg text-white/70 mb-10">Pero si cada mes sientes que ganas, gastas, te comparas, te endeudas y vuelves a empezar desde cero, el problema no se resuelve solo con fuerza de voluntad.</p>
+
+                    <div class="border-t border-white/10 pt-8 mb-8">
+                        <p class="text-lg text-white font-bold mb-6">Necesitas un sistema.</p>
+                        <ul class="list-none text-lg text-white/70 space-y-3 font-bold mb-4">
+                            <li>✅ Un presupuesto claro.</li>
+                            <li>✅ Un plan para tus deudas.</li>
+                            <li>✅ Un fondo de emergencia.</li>
+                            <li>✅ Una estrategia para dejar de improvisar.</li>
+                        </ul>
+                    </div>
+
+                    <div class="border-t border-white/10 pt-8 mb-12">
+                        <p class="text-lg text-white/70 mb-4">Y eso es justamente lo que trabajamos en la Asesoría Personalizada conmigo.</p>
+                        <p class="text-lg text-white font-bold mb-4">Revisamos tu situación real, detectamos por dónde se está yendo tu plata y construimos un plan aterrizado para que empieces a tomar decisiones con orden.</p>
+                        <p class="text-lg text-white font-black mt-6">Puedes aplicar aquí:</p>
+                    </div>
+
+                    <a href="https://api.whatsapp.com/send?phone=573217559449&text=%F0%9F%91%89%20QUIERO%20MI%20ASESOR%C3%8DA%20PERSONALIZADA" target="_blank" class="bg-brand-acento text-brand-marca font-black px-12 py-7 rounded-2xl text-lg btn-shadow inline-flex items-center gap-4 w-full justify-center uppercase tracking-tighter">
+                        👉 AGENDAR MÍ ASESORÍA PERSONALIZADA
+                    </a>
+
+                    <p class="text-center text-brand-mute text-sm mt-10">No necesitas aparentar que vas bien. Necesitas empezar a estar bien de verdad.</p>
+                    <p class="text-center text-white font-black text-lg mt-6">Diego Tobón</p>
+                    <p class="text-center text-brand-acento text-xs font-bold uppercase tracking-widest">Finanzas Con Diego</p>
+
+                </section>
+            </div>
+        </article>
+    </main>
+
+    <footer class="py-16 text-center border-t border-brand-borde bg-white">
+        <p class="text-[10px] font-black uppercase tracking-[0.4em] text-brand-mute">FINANZAS CON DIEGO &copy; 2026</p>
+    </footer>
+
+</body>
+</html>

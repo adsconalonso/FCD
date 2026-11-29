@@ -1,1302 +1,919 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finanzas Con Diego | Ordena tu plata, tus deudas y tu primera inversión</title>
+    <meta name="description" content="Más de 500 asesorías 1:1. Te enseño con números reales a ordenar tus ingresos, tus deudas, tu ahorro y tus primeras inversiones. Sin humo.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="Diego Tobón">
+    <link rel="canonical" href="https://www.finanzascondiego.co/">
 
-    <!-- Etiquetas SEO y Open Graph Optimizadas -->
-    <title>Del Caos Financiero a Tu Primera Inversión | Diego Tobón</title>
-    <meta name="description"
-        content="El sistema paso a paso para organizar tu dinero, liquidar deudas y dar tu primer paso en inversiones. Sin humo, con estructura.">
-
-    <!-- Open Graph para compartir en WhatsApp/Redes -->
-    <meta property="og:title" content="Del Caos Financiero a Tu Primera Inversión">
-    <meta property="og:description"
-        content="Deja de improvisar con tu dinero. Instala un sistema financiero real y estructurado.">
-    <meta property="og:image"
-        content="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/69b89e483e6072835d4f62be.png">
+    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <link rel="icon" type="image/png" href="URL_DE_TU_LOGO_AQUI.png">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:site_name" content="Finanzas con Diego">
+    <meta property="og:url" content="https://www.finanzascondiego.co/">
+    <meta property="og:title" content="Finanzas Con Diego | Ordena tu plata, tus deudas y tu primera inversión">
+    <meta property="og:description" content="Más de 500 asesorías 1:1. Te enseño con números reales a ordenar tus ingresos, tus deudas, tu ahorro y tus primeras inversiones. Sin humo.">
+    <meta property="og:image" content="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/6a5b9b80baf5f6da4074233a.png">
+    <meta property="og:image:alt" content="Diego Tobón — Fundador de Finanzas con Diego">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
-    <!-- Scripts y Estilos -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap"
-        rel="stylesheet">
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Finanzas Con Diego | Ordena tu plata, tus deudas y tu primera inversión">
+    <meta name="twitter:description" content="Más de 500 asesorías 1:1. Te enseño con números reales a ordenar tus ingresos, tus deudas, tu ahorro y tus primeras inversiones. Sin humo.">
+    <meta name="twitter:image" content="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/6a5b9b80baf5f6da4074233a.png">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://www.finanzascondiego.co/#website",
+          "url": "https://www.finanzascondiego.co/",
+          "name": "Finanzas con Diego",
+          "description": "Educación y criterio financiero real sin humo ni falsas promesas.",
+          "inLanguage": "es-CO",
+          "publisher": {
+            "@id": "https://www.finanzascondiego.co/#organization"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://www.finanzascondiego.co/#organization",
+          "name": "Finanzas con Diego",
+          "url": "https://www.finanzascondiego.co/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/6a5b9b80baf5f6da4074233a.png",
+            "width": 1200,
+            "height": 630
+          },
+          "founder": {
+            "@id": "https://www.finanzascondiego.co/#diego-tobon"
+          },
+          "sameAs": [
+            "https://www.instagram.com/finanzascondiego/",
+            "https://www.facebook.com/finanzascondiego/",
+            "https://www.tiktok.com/@finanzascondiegotk",
+            "https://www.youtube.com/@finanzascondiego"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://www.finanzascondiego.co/#diego-tobon",
+          "name": "Diego Tobón",
+          "jobTitle": "Fundador & Educador Financiero",
+          "description": "Más de 500 asesorías 1:1. Te enseño con números reales a ordenar tus ingresos, tus deudas, tu ahorro y tus primeras inversiones. Sin humo.",
+          "url": "https://www.finanzascondiego.co/sobremi",
+          "image": "https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/6a5b9b80baf5f6da4074233a.png",
+          "sameAs": [
+            "https://www.instagram.com/finanzascondiego/",
+            "https://www.facebook.com/finanzascondiego/",
+            "https://www.tiktok.com/@finanzascondiegotk",
+            "https://www.youtube.com/@finanzascondiego"
+          ],
+          "knowsAbout": [
+            "Finanzas personales",
+            "Gestión y liquidación de deudas",
+            "Estructuración de presupuestos",
+            "Primeros pasos en inversión",
+            "Operación de negocios reales"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://www.finanzascondiego.co/#webpage",
+          "url": "https://www.finanzascondiego.co/",
+          "name": "Finanzas Con Diego | Ordena tu plata, tus deudas y tu primera inversión",
+          "isPartOf": {
+            "@id": "https://www.finanzascondiego.co/#website"
+          },
+          "about": {
+            "@id": "https://www.finanzascondiego.co/#diego-tobon"
+          },
+          "description": "Más de 500 asesorías 1:1. Te enseño con números reales a ordenar tus ingresos, tus deudas, tu ahorro y tus primeras inversiones. Sin humo.",
+          "inLanguage": "es-CO"
+        }
+      ]
+    }
+    </script>
+    
+    <!-- Google Fonts: Inter + Plus Jakarta Sans + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- GSAP & ScrollTrigger Core -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
                         brand: {
-                            blue: '#0f3c7a',
-                            darkBlue: '#0a254a',
-                            yellow: '#fbbf24',
-                            darkYellow: '#f59e0b',
-                            light: '#f3f4f6',
-                            green: '#22c55e',
-                            red: '#ef4444'
+                            marca: '#0A0A0A',
+                            fondo: '#FFFFFF',
+                            blanco: '#FFFFFF',
+                            azul: '#286EDD',
+                            azulHover: '#1E5CBF',
+                            azulDark: '#164694',
+                            azulLight: '#EBF2FC',
+                            amarillo: '#FFCF1F',
+                            amarilloHover: '#E5B80B',
+                            amarilloDark: '#B88E00',
+                            amarilloLight: '#FEF9E7',
+                            senal: '#286EDD',
+                            acento: '#FFCF1F',
+                            mute: '#64748B',
+                            borde: '#E2E8F0',
+                            surface: '#F8FAFC',
+                            surfaceDark: '#111114'
                         }
                     },
                     fontFamily: {
-                        sans: ['Roboto', 'sans-serif'],
-                        heading: ['Montserrat', 'sans-serif'],
+                        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
                     }
                 }
             }
         }
     </script>
-
+    
     <style>
-        html {
-            scroll-behavior: smooth;
+        html { scroll-behavior: smooth; }
+        
+        :root {
+            --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+            --ease-snappy: cubic-bezier(0.23, 1, 0.32, 1);
         }
 
-        /* Sombras y efectos de botones */
+        .tabular-nums {
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Anti-Slop Tactile Button Primitives */
+        .btn-primary-action {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            background-color: #FFCF1F;
+            color: #0A0A0A;
+            border: 1px solid #E5B80B;
+            border-radius: 12px;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+            transition: background-color 140ms var(--ease-snappy), transform 80ms var(--ease-snappy), box-shadow 140ms var(--ease-snappy), border-color 140ms var(--ease-snappy);
+            cursor: pointer;
+            user-select: none;
+        }
+        .btn-primary-action:hover {
+            background-color: #ffd633;
+            border-color: #d4a500;
+            box-shadow: 0 6px 16px -2px rgba(255, 207, 31, 0.35), 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+        .btn-primary-action:active {
+            transform: scale(0.97);
+            background-color: #e5b80b;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+        }
+        .btn-primary-action:focus-visible {
+            outline: 2px solid #286EDD;
+            outline-offset: 2px;
+        }
+
+        .btn-secondary-dark {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 600;
+            background: rgba(255, 255, 255, 0.06);
+            color: #F4F4F5;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 12px;
+            transition: background-color 140ms var(--ease-snappy), transform 80ms var(--ease-snappy), border-color 140ms var(--ease-snappy);
+            cursor: pointer;
+        }
+        .btn-secondary-dark:hover {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: rgba(255, 255, 255, 0.28);
+            color: #FFFFFF;
+        }
+        .btn-secondary-dark:active {
+            transform: scale(0.97);
+        }
+        .btn-secondary-dark:focus-visible {
+            outline: 2px solid #286EDD;
+            outline-offset: 2px;
+        }
+
+        .btn-outline-brand {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            background: transparent;
+            color: #0A0A0A;
+            border: 2px solid #0A0A0A;
+            border-radius: 12px;
+            transition: all 140ms var(--ease-snappy);
+            cursor: pointer;
+        }
+        .btn-outline-brand:hover {
+            background: #0A0A0A;
+            color: #FFFFFF;
+        }
+        .btn-outline-brand:active {
+            transform: scale(0.97);
+        }
+        .btn-outline-brand:focus-visible {
+            outline: 2px solid #286EDD;
+            outline-offset: 2px;
+        }
+
+        /* Legacy Button Fallback compatibility */
         .btn-shadow {
-            box-shadow: 0 4px 0 #b45309;
-            transition: all 0.2s ease;
+            transition: all 140ms var(--ease-snappy);
         }
-
         .btn-shadow:hover {
-            transform: translateY(2px);
-            box-shadow: 0 2px 0 #b45309;
+            box-shadow: 0 6px 16px -2px rgba(255, 207, 31, 0.35);
         }
-
         .btn-shadow:active {
-            transform: translateY(4px);
-            box-shadow: 0 0 0 #b45309;
+            transform: scale(0.97);
         }
 
-        /* Acordeón */
-        .accordion-content {
-            transition: max-height 0.4s ease-in-out, opacity 0.3s ease-in-out;
-            max-height: 0;
-            opacity: 0;
-            overflow: hidden;
+        /* Clean Engineered Surfaces */
+        .surface-card {
+            background: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            border-radius: 16px;
+            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03), 0 4px 10px -2px rgba(15, 23, 42, 0.03);
+            transition: border-color 200ms ease, box-shadow 200ms ease, transform 200ms ease;
+        }
+        .surface-card:hover {
+            border-color: #CBD5E1;
+            box-shadow: 0 8px 24px -4px rgba(15, 23, 42, 0.08);
+            transform: translateY(-2px);
         }
 
-        .accordion-content.active {
-            max-height: 1000px;
-            opacity: 1;
+        .surface-card-dark {
+            background: #111114;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+            transition: border-color 200ms ease, transform 200ms ease;
+        }
+        .surface-card-dark:hover {
+            border-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
         }
 
-        .rotate-icon {
-            transition: transform 0.3s ease;
+        /* Subtle Floating Badge */
+        .float-subtle {
+            animation: floatSubtle 4.5s ease-in-out infinite;
+            will-change: transform;
+        }
+        .float-delayed {
+            animation: floatSubtle 5.2s ease-in-out infinite;
+            animation-delay: 2s;
+            will-change: transform;
+        }
+        @keyframes floatSubtle {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
         }
 
-        .rotate-icon.active {
-            transform: rotate(180deg);
+        /* Máscara de desvanecimiento suave para el retrato hero */
+        .hero-portrait-fade {
+            -webkit-mask-image: linear-gradient(to bottom, 
+                rgba(0, 0, 0, 1) 0%, 
+                rgba(0, 0, 0, 1) 48%, 
+                rgba(0, 0, 0, 0.75) 68%, 
+                rgba(0, 0, 0, 0.25) 84%, 
+                rgba(0, 0, 0, 0) 95%, 
+                rgba(0, 0, 0, 0) 100%
+            );
+            mask-image: linear-gradient(to bottom, 
+                rgba(0, 0, 0, 1) 0%, 
+                rgba(0, 0, 0, 1) 48%, 
+                rgba(0, 0, 0, 0.75) 68%, 
+                rgba(0, 0, 0, 0.25) 84%, 
+                rgba(0, 0, 0, 0) 95%, 
+                rgba(0, 0, 0, 0) 100%
+            );
         }
 
-        /* Efecto Hover Tarjetas */
-        .card-hover {
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .card-hover:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-        }
-
-        /* Animación Flotante */
-        @keyframes float {
-            0% {
-                transform: translateY(0px);
+        @media (prefers-reduced-motion: reduce) {
+            .float-subtle, .float-delayed {
+                animation: none !important;
             }
-
-            50% {
-                transform: translateY(-10px);
-            }
-
-            100% {
-                transform: translateY(0px);
-            }
-        }
-
-        .icon-animate {
-            display: inline-block !important;
-            animation: float 3s ease-in-out infinite !important;
-        }
-
-        /* EFECTO VSL EXPANDIDO (MÓVIL Y PC) */
-        .video-expanded {
-            box-shadow: 0 40px 80px -15px rgba(0, 0, 0, 0.9) !important;
-            z-index: 50 !important;
-            position: relative;
-        }
-
-        @media (max-width: 767px) {
-            .video-expanded {
-                transform: scale(1.12) translateY(-15px);
-            }
-        }
-
-        @media (min-width: 768px) {
-            .video-expanded {
-                /* Crece un 25% y se mueve a la izquierda para superponerse al texto elegantemente */
-                transform: scale(1.25) translateX(-8%);
+            .surface-card, .surface-card-dark {
+                transition: none !important;
+                transform: none !important;
             }
         }
     </style>
 </head>
+<body class="bg-brand-fondo text-brand-marca antialiased font-sans">
 
-<body class="bg-gray-50 text-gray-800 antialiased font-sans">
-
-    <!-- 1. SECCIÓN HERO -->
-    <header class="bg-brand-darkBlue text-white pb-20 pt-16 px-4 overflow-hidden relative">
-        <div class="absolute inset-0 opacity-10"
-            style="background-image: url('https://www.transparenttextures.com/patterns/cubes.png');"></div>
-        <div
-            class="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-blue rounded-full filter blur-[120px] opacity-40 translate-x-1/2 -translate-y-1/4">
-        </div>
-
-        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-6 md:gap-16 items-center relative z-10">
-
-            <!-- Texto izquierdo -->
-            <div class="text-center md:text-left">
-                <span
-                    class="inline-block bg-brand-yellow text-brand-darkBlue font-extrabold px-4 py-1.5 rounded-full text-xs md:text-sm mb-6 tracking-wide shadow-sm uppercase">
-                    SISTEMA MAESTRO: ORDEN + CONTROL + PRIMERA INVERSIÓN
-                </span>
-
-                <h1 class="text-3xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-6 font-heading">
-                    Del caos financiero al control… y tu primera inversión <br>
-                    <span class="text-brand-yellow text-2xl md:text-4xl">(sin humo)</span>
+    <!-- ==============================
+         HERO DE AUTORIDAD (EDITORIAL / CLEAN OBSIDIAN)
+    ============================== -->
+    <header class="bg-[#09090B] text-brand-fondo pt-16 pb-20 lg:pb-28 px-4 overflow-hidden relative border-b border-white/10">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-12 gap-12 items-center relative z-10">
+            <div class="md:col-span-7 text-center md:text-left pt-6 md:pt-0">
+                
+                <!-- Eyebrow Badge -->
+                <div id="hero-badge" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.06] border border-white/15 text-xs font-semibold text-slate-300 font-mono tracking-wide mb-6">
+                    <span class="w-1.5 h-1.5 rounded-full bg-brand-azul"></span>
+                    FINANZAS CON DIEGO · +500 ASESORÍAS 1:1
+                </div>
+                
+                <!-- Headline -->
+                <h1 id="hero-title" class="text-4xl sm:text-5xl lg:text-[58px] font-extrabold tracking-tight leading-[1.12] mb-6 font-heading text-white">
+                    Trabajas, ganas y pagas.<br class="hidden sm:inline">
+                    <span class="text-brand-azul">Pero no construyes.</span>
                 </h1>
-
-                <p class="text-lg md:text-xl text-blue-100 mb-4 leading-relaxed font-medium">
-                    Este curso te enseña a ver tu realidad financiera, dejar de improvisar con tu dinero, construir una
-                    estrategia frente a tus deudas y dar tu primer paso de inversión con criterio.
+                
+                <!-- Narrative Paragraph -->
+                <p id="hero-desc" class="text-base sm:text-lg text-slate-300 mb-8 leading-relaxed font-normal max-w-2xl mx-auto md:mx-0">
+                    Soy Diego Tobón. He revisado los números de más de 500 personas en asesorías 1:1 y opero mis propios negocios.<br><br>
+                    Te enseño a ordenar tu plata, tus deudas, tu ahorro y tus primeras inversiones. Con números, no con frases bonitas.
                 </p>
-                <p class="text-base text-gray-300 mb-6 font-medium leading-relaxed">
-                    No con promesas raras.<br>
-                    No con fórmulas mágicas.<br>
-                    <strong class="text-white">Con estructura, claridad y ejecución.</strong>
-                </p>
-
-                <!-- NUEVO BOTÓN EXCLUSIVO MÓVIL (ANTES DEL VIDEO) -->
-                <a href="#oferta"
-                    class="btn-text flex md:hidden justify-center items-center bg-brand-yellow text-brand-darkBlue font-black text-lg px-6 py-4 rounded-xl btn-shadow transition-all w-full text-center mb-8 hover:bg-yellow-400 group">
-                    [ SÍ, QUIERO PONER ORDEN EN MI DINERO HOY ]
-                </a>
-
-                <!-- VIDEO (VERSIÓN MÓVIL) -->
-                <div class="relative flex md:hidden justify-center items-center w-full mb-8 z-30">
-                    <div
-                        class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-blue-800 opacity-30 blur-3xl rounded-full -z-10">
-                    </div>
-                    <div class="relative z-10 flex items-center justify-center w-full">
-                        <div
-                            class="relative w-full aspect-video video-wrapper rounded-2xl shadow-2xl border-4 border-white/20 bg-brand-darkBlue overflow-hidden transition-all duration-500 ease-out origin-center">
-                            <!-- POSTER CSS PERSONALIZADO (EFECTO BORROSO / GLASSMORPHISM) -->
-                            <div
-                                class="custom-video-poster absolute inset-0 bg-brand-darkBlue/40 backdrop-blur-md flex flex-col items-center justify-center cursor-pointer z-20 transition-opacity duration-300">
-                                <div
-                                    class="bg-brand-yellow text-brand-darkBlue w-16 h-16 rounded-full flex items-center justify-center text-2xl mb-3 shadow-[0_0_20px_rgba(251,191,36,0.6)] animate-pulse">
-                                    <i class="fas fa-play ml-1"></i>
-                                </div>
-                                <span
-                                    class="text-white font-black text-lg font-heading tracking-wide uppercase text-center px-4 leading-tight drop-shadow-md">
-                                    Descubre el sistema<br><span class="text-brand-yellow text-xs">(Dale Play)</span>
-                                </span>
-                            </div>
-                            <!-- VIDEO (Enlace viejo con #t=0.1 para forzar primer frame como fondo) -->
-                            <video
-                                src="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/69b892dc4e75902a9c7b35a8.mov#t=0.1"
-                                preload="auto" controls playsinline
-                                class="vsl-video w-full h-full object-cover"></video>
-                        </div>
-                    </div>
+                
+                <!-- Proof Telemetry Tags -->
+                <div id="hero-proof-tags" class="flex flex-wrap gap-2.5 justify-center md:justify-start mb-8 text-xs font-mono text-slate-300">
+                    <span class="bg-white/[0.04] border border-white/10 px-3.5 py-1.5 rounded-lg">+500 asesorías 1:1</span>
+                    <span class="bg-white/[0.04] border border-white/10 px-3.5 py-1.5 rounded-lg">+1.000 en talleres en vivo</span>
+                    <span class="bg-white/[0.04] border border-white/10 px-3.5 py-1.5 rounded-lg">+580.000 en redes</span>
+                    <span class="bg-white/[0.04] border border-white/10 px-3.5 py-1.5 rounded-lg">3 tiendas de café</span>
+                    <span class="bg-white/[0.04] border border-white/10 px-3.5 py-1.5 rounded-lg">1 firma de consultoría</span>
                 </div>
-
-                <!-- MINI TESTIMONIOS SUPERPUESTOS -->
-                <div class="flex items-center justify-center md:justify-start gap-3 mb-6 group cursor-default">
-                    <div class="flex -space-x-3">
-                        <img src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497deadab24ce3f25c33.webp"
-                            alt="Caso de éxito 1"
-                            class="w-11 h-11 md:w-12 md:h-12 rounded-lg border-2 border-[#0a254a] object-cover shadow-lg transform -rotate-6 hover:rotate-0 hover:scale-[1.8] hover:z-50 transition-all duration-300 relative z-10">
-                        <img src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497d2c710869dffb20cb.webp"
-                            alt="Caso de éxito 2"
-                            class="w-11 h-11 md:w-12 md:h-12 rounded-lg border-2 border-[#0a254a] object-cover shadow-lg hover:scale-[1.8] hover:z-50 transition-all duration-300 relative z-20">
-                        <img src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497dedb8a27ce4dea423.webp"
-                            alt="Caso de éxito 3"
-                            class="w-11 h-11 md:w-12 md:h-12 rounded-lg border-2 border-[#0a254a] object-cover shadow-lg transform rotate-6 hover:rotate-0 hover:scale-[1.8] hover:z-50 transition-all duration-300 relative z-30">
-                    </div>
-                    <div class="text-left flex flex-col justify-center">
-                        <div
-                            class="flex text-brand-yellow text-[10px] md:text-xs gap-0.5 group-hover:scale-105 transition-transform origin-left">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
-                                class="fas fa-star"></i><i class="fas fa-star"></i>
-                        </div>
-                        <p class="text-xs md:text-sm text-blue-200 font-medium leading-tight mt-0.5">Resultados reales
-                            de estudiantes en LATAM. <br class="hidden md:block"><span class="font-bold text-white">No
-                                es suerte. Es sistema + ejecución.</span></p>
-                    </div>
-                </div>
-
-                <!-- CTA PRINCIPAL (ESCRITORIO Y PIE DE PÁRRAFOS) -->
-                <a href="#oferta"
-                    class="btn-text hidden md:inline-block bg-brand-yellow text-brand-darkBlue font-black text-lg md:text-xl px-8 py-5 rounded-xl btn-shadow transition-all w-full md:w-auto text-center mb-4 hover:bg-yellow-400 group">
-                    [ SÍ, QUIERO PONER ORDEN EN MI DINERO HOY ] <i
-                        class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
-                </a>
-
-                <!-- LÍNEA DE CONFIANZA CORREGIDA -->
-                <div class="flex flex-col items-center md:items-start gap-3 mt-2">
-                    <p class="text-sm text-blue-200 font-medium">
-                        🔒 Pago 100% seguro • ✅ Garantía de 365 días
-                    </p>
-                    <div class="flex justify-center md:justify-start items-center flex-wrap gap-2 text-blue-100 mt-1">
-                        <div
-                            class="h-6 bg-white flex items-center px-2 rounded-sm select-none text-brand-darkBlue shadow-sm">
-                            <i class="far fa-credit-card text-[14px] mr-1.5"></i>
-                            <span class="font-bold text-[12px] tracking-tight font-sans">Tarjetas</span>
-                        </div>
-                        <div class="h-6 bg-white flex items-center px-1.5 rounded-sm select-none shadow-sm">
-                            <span class="text-[#0082c6] font-black text-[13px] italic tracking-wider">PSE</span>
-                        </div>
-                        <div class="h-6 bg-white flex items-center px-1.5 rounded-sm select-none shadow-sm">
-                            <span class="text-black font-bold text-[14px] tracking-tight font-sans">nequi</span><span
-                                class="text-[#e20bc0] text-[24px] leading-[0] mb-2.5 font-black">.</span>
-                        </div>
-                    </div>
+                
+                <!-- High-Impact CTAs -->
+                <div id="hero-ctas" class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center md:justify-start gap-4 w-full">
+                    <a href="#caminos" class="btn-primary-action px-8 py-4 text-base">
+                        Ver por dónde empezar
+                    </a>
+                    <a href="https://www.finanzascondiego.co/sobremi" class="btn-secondary-dark px-6 py-4 text-base gap-2 group">
+                        <span>Conocer mi historia</span>
+                        <i class="fas fa-arrow-right text-xs transition-transform duration-200 group-hover:translate-x-1 text-brand-acento"></i>
+                    </a>
                 </div>
             </div>
-
-            <!-- Video derecha (VSL) DESKTOP -->
-            <div class="relative hidden md:flex justify-center items-center h-full mt-12 md:mt-0 z-30">
-                <div
-                    class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-blue-800 opacity-30 blur-3xl rounded-full -z-10">
-                </div>
-                <div class="relative z-10 flex items-center justify-center w-full">
-                    <div
-                        class="relative w-full max-w-[600px] aspect-video video-wrapper rounded-2xl shadow-2xl border-4 border-white/20 bg-brand-darkBlue overflow-hidden transition-all duration-500 ease-out origin-center">
-                        <!-- POSTER CSS PERSONALIZADO (EFECTO BORROSO / GLASSMORPHISM) -->
-                        <div
-                            class="custom-video-poster absolute inset-0 bg-brand-darkBlue/40 backdrop-blur-md flex flex-col items-center justify-center cursor-pointer z-20 transition-opacity duration-300 group">
-                            <div
-                                class="bg-brand-yellow text-brand-darkBlue w-20 h-20 rounded-full flex items-center justify-center text-3xl mb-4 shadow-[0_0_30px_rgba(251,191,36,0.5)] group-hover:scale-110 transition-transform animate-pulse">
-                                <i class="fas fa-play ml-2"></i>
-                            </div>
-                            <span
-                                class="text-white font-black text-2xl font-heading tracking-wide uppercase text-center px-4 leading-tight drop-shadow-md">
-                                Descubre el sistema<br><span class="text-brand-yellow text-sm">(Haz clic para
-                                    ver)</span>
-                            </span>
-                        </div>
-                        <!-- VIDEO (Enlace viejo con #t=0.1 para forzar primer frame como fondo) -->
-                        <video
-                            src="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/69b892dc4e75902a9c7b35a8.mov#t=0.1"
-                            preload="auto" controls playsinline class="vsl-video w-full h-full object-cover"></video>
+            
+            <div id="hero-portrait-wrap" class="md:col-span-5 relative flex justify-center items-end mt-8 md:mt-0">
+                <!-- Floating Metric 1 -->
+                <div class="hero-float-badge absolute top-6 -left-2 md:-left-6 z-20 bg-zinc-900/90 border border-white/15 px-4 py-2.5 rounded-xl shadow-xl hidden sm:flex items-center gap-3 backdrop-blur-md">
+                    <div class="w-2.5 h-2.5 rounded-full bg-brand-azul"></div>
+                    <div>
+                        <div class="text-xs font-bold text-white font-heading">+500 asesorías</div>
+                        <div class="text-[11px] text-slate-400">Casos revisados 1:1</div>
                     </div>
                 </div>
+
+                <!-- Floating Metric 2 -->
+                <div class="hero-float-badge absolute bottom-12 -right-2 md:-right-4 z-20 bg-zinc-900/90 border border-white/15 px-4 py-2.5 rounded-xl shadow-xl hidden sm:flex items-center gap-3 backdrop-blur-md">
+                    <div class="w-7 h-7 rounded-lg bg-amber-400/15 border border-amber-400/30 flex items-center justify-center text-amber-400 text-xs">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs font-bold text-white font-heading">Sin humo</div>
+                        <div class="text-[11px] text-slate-400">Estructura y control</div>
+                    </div>
+                </div>
+
+                <!-- Sombra de cobertura total y máscara continua sin cortes -->
+                <div class="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-[#09090B] via-[#09090B]/90 via-50% to-transparent z-10 pointer-events-none"></div>
+                <img id="hero-portrait" src="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/6a5b9b80baf5f6da4074233a.png" alt="Diego Tobón — Finanzas con Diego" width="430" height="573" fetchpriority="high" decoding="async" class="h-auto w-full max-w-[430px] object-cover drop-shadow-xl relative z-0 hero-portrait-fade will-change-transform" style="object-position: top; transform-origin: bottom;">
             </div>
         </div>
     </header>
 
-    <!-- 2. SECCIÓN PROBLEMA -->
-    <section class="py-20 px-4 bg-gray-50 border-y border-gray-200 relative">
-        <div class="max-w-5xl mx-auto text-center">
-            <h2
-                class="text-2xl md:text-3xl font-extrabold text-brand-darkBlue mb-4 font-heading uppercase leading-tight">
-                SI TU DINERO SIGUE SIENDO UN DESORDEN, NO NECESITAS MÁS CONSEJOS. NECESITAS UN SISTEMA.
-            </h2>
-            <p class="text-xl text-gray-600 mb-16 font-medium max-w-3xl mx-auto">
-                El problema no es solo que gastes mal. <br>
-                <strong class="text-brand-darkBlue">El problema es que hoy tu dinero sigue sin estructura, sin dirección
-                    y sin control real.</strong>
-            </p>
-
-            <div class="grid md:grid-cols-3 gap-10 mb-12">
-                <div
-                    class="bg-white border border-gray-200 rounded-3xl p-8 text-center shadow-lg hover:-translate-y-1 transition-transform duration-300 card-hover border-t-4 border-brand-red">
-                    <div class="text-brand-red text-5xl mb-6"><i class="fas fa-wallet icon-animate"></i></div>
-                    <h3 class="font-bold text-xl mb-4 text-brand-darkBlue font-heading">Trabajas… pero la plata igual
-                        desaparece</h3>
-                    <p class="text-gray-600 leading-relaxed text-sm md:text-base">Ganas dinero, pero no sabes con
-                        claridad por qué nunca te rinde como debería. Entre fugas, gastos impulsivos y mala estructura,
-                        sigues sintiendo que corres pero no avanzas.</p>
+    <!-- ==============================
+         BARRA DE PRUEBA RÁPIDA (TELEMETRY STRIP)
+    ============================== -->
+    <section id="prueba-social" class="py-12 bg-white border-b border-brand-borde relative z-20">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-8 font-mono">LOS NÚMEROS DETRÁS DE LO QUE ENSEÑO</p>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 lg:gap-8 items-center justify-center">
+                <div class="text-center stat-item p-4 rounded-xl hover:bg-slate-50 transition-colors">
+                    <div class="text-3xl lg:text-4xl font-extrabold font-mono tabular-nums text-brand-marca tracking-tight">+500</div>
+                    <div class="text-xs font-medium text-brand-mute mt-1">Asesorías 1:1</div>
                 </div>
-                <div
-                    class="bg-white border border-gray-200 rounded-3xl p-8 text-center shadow-lg hover:-translate-y-1 transition-transform duration-300 card-hover border-t-4 border-brand-blue">
-                    <div class="text-brand-blue text-5xl mb-6"><i class="fas fa-link icon-animate"
-                            style="animation-delay: 0.3s;"></i></div>
-                    <h3 class="font-bold text-xl mb-4 text-brand-darkBlue font-heading">Las deudas te tienen
-                        reaccionando, no construyendo</h3>
-                    <p class="text-gray-600 leading-relaxed text-sm md:text-base">Pagas, resuelves, cubres huecos… pero
-                        no tienes una estrategia real para salir de ahí y dejar de sentir que tu esfuerzo se lo lleva
-                        todo menos tu futuro.</p>
+                <div class="text-center stat-item p-4 rounded-xl hover:bg-slate-50 transition-colors">
+                    <div class="text-3xl lg:text-4xl font-extrabold font-mono tabular-nums text-brand-azul tracking-tight">+1.000</div>
+                    <div class="text-xs font-medium text-brand-mute mt-1">Personas en talleres en vivo</div>
                 </div>
-                <div
-                    class="bg-white border border-gray-200 rounded-3xl p-8 text-center shadow-lg hover:-translate-y-1 transition-transform duration-300 card-hover border-t-4 border-brand-blue">
-                    <div class="text-brand-blue text-5xl mb-6"><i class="fas fa-chart-bar icon-animate"
-                            style="animation-delay: 0.6s;"></i></div>
-                    <h3 class="font-bold text-xl mb-4 text-brand-darkBlue font-heading">Quieres invertir, pero tu base
-                        todavía no inspira confianza</h3>
-                    <p class="text-gray-600 leading-relaxed text-sm md:text-base">Te interesa crecer, sí. Pero si tu
-                        estructura sigue rota, invertir no te va a salvar. Primero necesitas orden, control y criterio.
-                    </p>
+                <div class="text-center stat-item p-4 rounded-xl hover:bg-slate-50 transition-colors">
+                    <div class="text-3xl lg:text-4xl font-extrabold font-mono tabular-nums text-brand-marca tracking-tight">+580.000</div>
+                    <div class="text-xs font-medium text-brand-mute mt-1">Seguidores en redes</div>
                 </div>
-            </div>
-
-            <a href="#oferta"
-                class="btn-text inline-block bg-brand-darkBlue text-brand-yellow font-black text-lg md:text-xl px-10 py-5 rounded-xl btn-shadow transition-all w-full md:w-auto text-center hover:bg-brand-blue group">
-                [ SÍ, ASÍ ESTOY. QUIERO PONER ORDEN ] <i
-                    class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
-            </a>
-        </div>
-    </section>
-
-    <!-- 3. SECCIÓN METODOLOGÍA -->
-    <section class="py-20 px-4 bg-brand-darkBlue text-white relative overflow-hidden">
-        <div class="absolute inset-0 opacity-5"
-            style="background-image: url('https://www.transparenttextures.com/patterns/cubes.png');"></div>
-        <div class="max-w-4xl mx-auto text-center relative z-10">
-
-            <div class="flex justify-center mb-6">
-                <div class="relative inline-block max-w-fit">
-                    <h2
-                        class="text-2xl md:text-4xl font-extrabold text-white font-heading relative z-10 uppercase leading-tight">
-                        AQUÍ NO VAS A CONSUMIR CONTENIDO. <br><span class="text-brand-yellow">VAS A INSTALAR UN
-                            SISTEMA.</span>
-                    </h2>
-
-                    <!-- CINTICA DIAGONAL -->
-                    <div
-                        class="absolute -top-5 -right-2 md:-right-8 bg-brand-yellow border-2 border-brand-darkBlue shadow-md transform rotate-3 px-3 py-1.5 flex items-center gap-2 rounded-lg z-0 scale-[0.80] md:scale-100 origin-bottom-right pointer-events-none whitespace-nowrap">
-                        <i class="fas fa-comments text-brand-darkBlue text-[14px] md:text-[16px]"></i>
-                        <span
-                            class="text-brand-darkBlue font-black text-[10px] md:text-[12px] tracking-tight uppercase">Incluye
-                            sección de preguntas y respuestas</span>
-                    </div>
+                <div class="text-center stat-item p-4 rounded-xl hover:bg-slate-50 transition-colors">
+                    <div class="text-3xl lg:text-4xl font-extrabold font-mono tabular-nums text-brand-azul tracking-tight">3</div>
+                    <div class="text-xs font-medium text-brand-mute mt-1">Tiendas de café</div>
                 </div>
-            </div>
-
-            <p class="text-lg md:text-xl text-blue-100 mb-12 max-w-3xl mx-auto leading-relaxed">
-                Porque ver videos no cambia nada. <br>
-                <strong class="text-brand-yellow">Lo que cambia tu vida financiera es tener una estructura que te diga
-                    qué hacer, en qué orden y cómo sostenerlo.</strong>
-            </p>
-
-            <div class="grid md:grid-cols-3 gap-6 text-left mb-12">
-                <div
-                    class="bg-white/10 backdrop-blur-sm p-6 rounded-2xl border border-white/20 h-full hover:bg-white/15 transition-colors">
-                    <i class="fas fa-search-dollar text-brand-yellow text-4xl mb-4"></i>
-                    <h4 class="font-bold text-xl text-white mb-2 font-heading">Ves tu realidad sin maquillaje</h4>
-                    <p class="text-sm text-blue-100 leading-snug">Ingresos, gastos, deudas, fugas y compromisos. Lo que
-                        hoy no ves con claridad es exactamente lo que te sigue frenando.</p>
+                <div class="col-span-2 sm:col-span-1 text-center stat-item p-4 rounded-xl hover:bg-slate-50 transition-colors">
+                    <div class="text-3xl lg:text-4xl font-extrabold font-mono tabular-nums text-brand-marca tracking-tight">1</div>
+                    <div class="text-xs font-medium text-brand-mute mt-1">Firma de consultoría</div>
                 </div>
-                <div
-                    class="bg-white/10 backdrop-blur-sm p-6 rounded-2xl border border-white/20 h-full hover:bg-white/15 transition-colors">
-                    <i class="fas fa-ruler-combined text-brand-yellow text-4xl mb-4"></i>
-                    <h4 class="font-bold text-xl text-white mb-2 font-heading">Le pones reglas a tu dinero</h4>
-                    <p class="text-sm text-blue-100 leading-snug">Tu plata deja de depender de impulsos, sustos, memoria
-                        o ganas. Empieza a obedecer estructura.</p>
-                </div>
-                <div
-                    class="bg-white/10 backdrop-blur-sm p-6 rounded-2xl border border-white/20 h-full hover:bg-white/15 transition-colors">
-                    <i class="fas fa-layer-group text-brand-yellow text-4xl mb-4"></i>
-                    <h4 class="font-bold text-xl text-white mb-2 font-heading">Construyes base para crecer</h4>
-                    <p class="text-sm text-blue-100 leading-snug">Primero ordenas. Después proteges. Luego das tu primer
-                        paso de inversión y empiezas a mejorar ingresos con más criterio.</p>
-                </div>
-            </div>
-
-            <a href="#oferta"
-                class="btn-text inline-block bg-brand-yellow text-brand-darkBlue font-black text-lg md:text-xl px-10 py-5 rounded-xl btn-shadow transition-all w-full md:w-auto hover:bg-yellow-400 group">
-                [ QUIERO INSTALAR EL SISTEMA ] <i
-                    class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
-            </a>
-        </div>
-    </section>
-
-    <!-- 4. SECCIÓN TEMARIO -->
-    <section class="py-20 px-4 bg-white">
-        <div class="max-w-3xl mx-auto">
-
-            <div class="text-center mb-12 flex justify-center">
-                <div class="relative inline-block max-w-fit">
-                    <h2
-                        class="text-3xl md:text-4xl font-extrabold text-brand-darkBlue font-heading relative z-10 uppercase">
-                        ESTO ES LO QUE VAS A INSTALAR (MÓDULO POR MÓDULO)
-                    </h2>
-                    <!-- CINTICA DIAGONAL -->
-                    <div
-                        class="absolute -top-5 -right-2 md:-right-8 bg-brand-yellow border-2 border-brand-darkBlue shadow-md transform rotate-3 px-3 py-1.5 flex items-center gap-2 rounded-lg z-0 scale-[0.80] md:scale-100 origin-bottom-right pointer-events-none whitespace-nowrap">
-                        <i class="fas fa-comments text-brand-darkBlue text-[14px] md:text-[16px]"></i>
-                        <span
-                            class="text-brand-darkBlue font-black text-[10px] md:text-[12px] tracking-tight uppercase">Incluye
-                            sección de preguntas y respuestas</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="space-y-4 font-heading mb-12">
-                <!-- Módulos -->
-                <div
-                    class="border border-brand-blue rounded-lg overflow-hidden shadow-md transition-shadow hover:shadow-lg">
-                    <button
-                        class="accordion-header active w-full flex justify-between items-center bg-brand-blue p-5 md:p-6 text-left font-bold text-white transition-colors">
-                        <span class="text-lg md:text-xl flex items-center">
-                            <span
-                                class="bg-white/20 w-8 h-8 flex items-center justify-center rounded-full mr-3 text-sm shrink-0">1</span>
-                            Módulo 1: Tu Radiografía Financiera
-                        </span>
-                        <i class="fas fa-chevron-down rotate-icon active text-white shrink-0"></i>
-                    </button>
-                    <div class="accordion-content active bg-gray-50" style="max-height: 500px; opacity: 1;">
-                        <div
-                            class="p-6 md:p-8 text-gray-700 text-base leading-relaxed border-t border-gray-100 font-sans">
-                            Vas a ver tu situación como realmente está: ingresos, gastos, compromisos y deudas. Aquí
-                            dejas de adivinar y empiezas a entender.
-                        </div>
-                    </div>
-                </div>
-
-                <div
-                    class="border border-gray-200 rounded-lg overflow-hidden shadow-sm transition-shadow hover:shadow-md">
-                    <button
-                        class="accordion-header w-full flex justify-between items-center bg-white p-5 md:p-6 text-left font-bold text-brand-darkBlue hover:bg-gray-50 transition-colors">
-                        <span class="text-lg md:text-xl flex items-center">
-                            <span
-                                class="bg-gray-100 text-gray-500 w-8 h-8 flex items-center justify-center rounded-full mr-3 text-sm shrink-0">2</span>
-                            Módulo 2: Mentalidad y decisiones financieras
-                        </span>
-                        <i class="fas fa-chevron-down rotate-icon text-gray-400 shrink-0"></i>
-                    </button>
-                    <div class="accordion-content bg-gray-50">
-                        <div
-                            class="p-6 md:p-8 text-gray-700 text-base leading-relaxed border-t border-gray-100 font-sans">
-                            Vas a trabajar identidad financiera, creencias y hábitos que hoy siguen frenando tu avance.
-                            Objetivos reales, cero fantasías.
-                        </div>
-                    </div>
-                </div>
-
-                <div
-                    class="border border-gray-200 rounded-lg overflow-hidden shadow-sm transition-shadow hover:shadow-md">
-                    <button
-                        class="accordion-header w-full flex justify-between items-center bg-white p-5 md:p-6 text-left font-bold text-brand-darkBlue hover:bg-gray-50 transition-colors">
-                        <span class="text-lg md:text-xl flex items-center">
-                            <span
-                                class="bg-gray-100 text-gray-500 w-8 h-8 flex items-center justify-center rounded-full mr-3 text-sm shrink-0">3</span>
-                            Módulo 3: El Plan Anti-Deuda
-                        </span>
-                        <i class="fas fa-chevron-down rotate-icon text-gray-400 shrink-0"></i>
-                    </button>
-                    <div class="accordion-content bg-gray-50">
-                        <div
-                            class="p-6 md:p-8 text-gray-700 text-base leading-relaxed border-t border-gray-100 font-sans">
-                            Construyes una estrategia clara para ordenar, priorizar y atacar tus deudas sin seguir
-                            apagando incendios.
-                        </div>
-                    </div>
-                </div>
-
-                <div
-                    class="border border-gray-200 rounded-lg overflow-hidden shadow-sm transition-shadow hover:shadow-md">
-                    <button
-                        class="accordion-header w-full flex justify-between items-center bg-white p-5 md:p-6 text-left font-bold text-brand-darkBlue hover:bg-gray-50 transition-colors">
-                        <span class="text-lg md:text-xl flex items-center">
-                            <span
-                                class="bg-gray-100 text-gray-500 w-8 h-8 flex items-center justify-center rounded-full mr-3 text-sm shrink-0">4</span>
-                            Módulo 4: Tu Sistema Financiero
-                        </span>
-                        <i class="fas fa-chevron-down rotate-icon text-gray-400 shrink-0"></i>
-                    </button>
-                    <div class="accordion-content bg-gray-50">
-                        <div
-                            class="p-6 md:p-8 text-gray-700 text-base leading-relaxed border-t border-gray-100 font-sans">
-                            Instalas estructura, reglas, control y protección para que tu dinero deje de depender del
-                            momento, la memoria o el desorden.
-                        </div>
-                    </div>
-                </div>
-
-                <div
-                    class="border border-gray-200 rounded-lg overflow-hidden shadow-sm transition-shadow hover:shadow-md">
-                    <button
-                        class="accordion-header w-full flex justify-between items-center bg-white p-5 md:p-6 text-left font-bold text-brand-darkBlue hover:bg-gray-50 transition-colors">
-                        <span class="text-lg md:text-xl flex items-center">
-                            <span
-                                class="bg-gray-100 text-gray-500 w-8 h-8 flex items-center justify-center rounded-full mr-3 text-sm shrink-0">5</span>
-                            Módulo 5: Tus Primeras Inversiones
-                        </span>
-                        <i class="fas fa-chevron-down rotate-icon text-gray-400 shrink-0"></i>
-                    </button>
-                    <div class="accordion-content bg-gray-50">
-                        <div
-                            class="p-6 md:p-8 text-gray-700 text-base leading-relaxed border-t border-gray-100 font-sans">
-                            Aprendes cuándo sí estás listo para invertir, cómo entender el riesgo real y cómo dar tu
-                            primer paso en opciones como cuentas de alto rendimiento, CDTs, fiducuentas, bolsa y cripto
-                            sin entrar a ciegas.
-                        </div>
-                    </div>
-                </div>
-
-                <div
-                    class="border border-gray-200 rounded-lg overflow-hidden shadow-sm transition-shadow hover:shadow-md">
-                    <button
-                        class="accordion-header w-full flex justify-between items-center bg-white p-5 md:p-6 text-left font-bold text-brand-darkBlue hover:bg-gray-50 transition-colors">
-                        <span class="text-lg md:text-xl flex items-center">
-                            <span
-                                class="bg-gray-100 text-gray-500 w-8 h-8 flex items-center justify-center rounded-full mr-3 text-sm shrink-0">6</span>
-                            Módulo 6: Aumenta tus Ingresos
-                        </span>
-                        <i class="fas fa-chevron-down rotate-icon text-gray-400 shrink-0"></i>
-                    </button>
-                    <div class="accordion-content bg-gray-50">
-                        <div
-                            class="p-6 md:p-8 text-gray-700 text-base leading-relaxed border-t border-gray-100 font-sans">
-                            Aprendes rutas realistas para mejorar tus ingresos en LATAM y dejar de depender solo de
-                            apretar el presupuesto para respirar.
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Acompañamiento -->
-                <div
-                    class="border-2 border-brand-yellow rounded-xl overflow-hidden shadow-lg transition-shadow hover:shadow-xl relative mt-4">
-                    <div
-                        class="absolute top-0 right-0 bg-brand-yellow text-brand-darkBlue text-[10px] md:text-xs font-bold px-3 py-1 rounded-bl-lg z-10 uppercase tracking-wider shadow-sm">
-                        Soporte Directo</div>
-                    <button
-                        class="accordion-header w-full flex justify-between items-center bg-yellow-50/50 p-5 md:p-6 text-left font-bold text-brand-darkBlue hover:bg-yellow-100 transition-colors relative z-20">
-                        <span class="text-lg md:text-xl flex items-center mt-2 md:mt-0">
-                            <i class="fas fa-comments text-brand-darkYellow mr-3 text-2xl"></i>
-                            Sección de Preguntas y Respuestas conmigo
-                        </span>
-                        <i class="fas fa-chevron-down rotate-icon text-brand-darkYellow shrink-0"></i>
-                    </button>
-                    <div class="accordion-content bg-white">
-                        <div
-                            class="p-6 md:p-8 text-gray-700 text-base leading-relaxed border-t border-yellow-200 font-sans">
-                            Tendrás una sección de preguntas y respuestas dentro de la plataforma, atendida directamente
-                            por mí, para resolver dudas puntuales mientras avanzas.
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="text-center mt-12">
-                <a href="#oferta"
-                    class="btn-text inline-block bg-brand-darkBlue text-brand-yellow font-black text-lg px-10 py-5 rounded-xl shadow-lg transition-all w-full md:w-auto hover:bg-brand-blue group">
-                    [ ENTRAR AL CURSO (ACCESO INMEDIATO) ] <i
-                        class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
-                </a>
             </div>
         </div>
     </section>
 
-    <!-- 5. SECCIÓN CUALIFICACIÓN -->
-    <section class="py-20 px-4 bg-gray-50 border-y border-gray-200">
-        <div class="max-w-6xl mx-auto">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-extrabold text-brand-darkBlue font-heading uppercase">
-                    ESTE CURSO NO ES PARA TODO EL MUNDO
+    <!-- ==============================
+         LA HISTORIA QUE NO SE PUEDE COPIAR
+    ============================== -->
+    <section id="historia" class="py-20 lg:py-24 bg-brand-surface border-b border-brand-borde reveal-section">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-14 section-header">
+                <span class="text-brand-azul font-bold tracking-wider text-xs uppercase mb-3 block font-mono">LA HISTORIA QUE NO SE PUEDE COPIAR</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-brand-marca font-heading leading-tight tracking-tight">
+                    De recoger café a tocar fondo en 2019.<br>
+                    <span class="text-brand-azul">Y de ahí a construir negocios reales.</span>
                 </h2>
             </div>
 
-            <div class="grid md:grid-cols-2 gap-8 md:gap-12">
-
-                <!-- Para quién SÍ es -->
-                <div
-                    class="bg-white rounded-3xl p-8 md:p-10 shadow-lg border-t-8 border-brand-green relative hover:shadow-xl transition-shadow">
-                    <div
-                        class="absolute top-0 right-8 transform -translate-y-1/2 bg-brand-green text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-md">
-                        <i class="fas fa-check"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-brand-darkBlue font-heading mb-6">SÍ ES PARA TI SI...</h3>
-                    <ul class="space-y-5 text-gray-700 font-medium">
-                        <li class="flex items-start group">
-                            <i
-                                class="fas fa-check-circle text-brand-green mt-1 mr-3 text-xl shrink-0 group-hover:scale-110 transition-transform"></i>
-                            <span>estás cansado de improvisar con tu dinero</span>
-                        </li>
-                        <li class="flex items-start group">
-                            <i
-                                class="fas fa-check-circle text-brand-green mt-1 mr-3 text-xl shrink-0 group-hover:scale-110 transition-transform"></i>
-                            <span>te duele ver que trabajas y aun así no construyes</span>
-                        </li>
-                        <li class="flex items-start group">
-                            <i
-                                class="fas fa-check-circle text-brand-green mt-1 mr-3 text-xl shrink-0 group-hover:scale-110 transition-transform"></i>
-                            <span>quieres una ruta clara, no más consejos sueltos</span>
-                        </li>
-                        <li class="flex items-start group">
-                            <i
-                                class="fas fa-check-circle text-brand-green mt-1 mr-3 text-xl shrink-0 group-hover:scale-110 transition-transform"></i>
-                            <span>estás listo para revisar tu realidad sin excusas</span>
-                        </li>
-                        <li class="flex items-start group">
-                            <i
-                                class="fas fa-check-circle text-brand-green mt-1 mr-3 text-xl shrink-0 group-hover:scale-110 transition-transform"></i>
-                            <span>entiendes que seguir igual te está costando demasiado</span>
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- Para quién NO es -->
-                <div
-                    class="bg-white rounded-3xl p-8 md:p-10 shadow-lg border-t-8 border-brand-red relative hover:shadow-xl transition-shadow">
-                    <div
-                        class="absolute top-0 right-8 transform -translate-y-1/2 bg-brand-red text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-md">
-                        <i class="fas fa-times"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-brand-darkBlue font-heading mb-6">NO ES PARA TI SI...</h3>
-                    <ul class="space-y-5 text-gray-700 font-medium">
-                        <li class="flex items-start group">
-                            <i
-                                class="fas fa-times-circle text-brand-red mt-1 mr-3 text-xl shrink-0 group-hover:scale-110 transition-transform"></i>
-                            <span>buscas una fórmula mágica</span>
-                        </li>
-                        <li class="flex items-start group">
-                            <i
-                                class="fas fa-times-circle text-brand-red mt-1 mr-3 text-xl shrink-0 group-hover:scale-110 transition-transform"></i>
-                            <span>no quieres mirar tus números reales</span>
-                        </li>
-                        <li class="flex items-start group">
-                            <i
-                                class="fas fa-times-circle text-brand-red mt-1 mr-3 text-xl shrink-0 group-hover:scale-110 transition-transform"></i>
-                            <span>quieres invertir sin construir base primero</span>
-                        </li>
-                        <li class="flex items-start group">
-                            <i
-                                class="fas fa-times-circle text-brand-red mt-1 mr-3 text-xl shrink-0 group-hover:scale-110 transition-transform"></i>
-                            <span>solo quieres motivación vacía</span>
-                        </li>
-                        <li class="flex items-start group">
-                            <i
-                                class="fas fa-times-circle text-brand-red mt-1 mr-3 text-xl shrink-0 group-hover:scale-110 transition-transform"></i>
-                            <span>no estás dispuesto a ejecutar</span>
-                        </li>
-                    </ul>
-                </div>
-
-            </div>
-
-            <!-- BOTÓN CTA -->
-            <div class="text-center mt-12">
-                <a href="#oferta"
-                    class="btn-text inline-block bg-brand-darkBlue text-brand-yellow font-black text-lg md:text-xl px-10 py-5 rounded-xl shadow-lg transition-all w-full md:w-auto hover:bg-brand-blue group">
-                    [ CUMPLO EL PERFIL. QUIERO ENTRAR ] <i
-                        class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- 6. SECCIÓN AUTORIDAD -->
-    <section class="bg-white py-20 px-4 border-b border-gray-200">
-        <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-12">
-            <div class="md:w-1/3 relative">
-                <div class="absolute inset-0 bg-brand-yellow transform translate-x-3 translate-y-3 rounded-xl -z-0">
-                </div>
-                <img src="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/69b89e483e6072835d4f62be.png"
-                    alt="Diego Tobón"
-                    class="relative z-10 rounded-xl shadow-2xl w-full border-4 border-white object-cover grayscale-[30%]">
-            </div>
-            <div class="md:w-2/3 font-medium text-center md:text-left">
-                <h4 class="text-brand-blue font-bold uppercase tracking-widest mb-3 text-sm font-heading">Tu Instructor
-                </h4>
-                <h2
-                    class="text-3xl md:text-4xl font-extrabold mb-6 font-heading text-brand-darkBlue uppercase leading-tight">
-                    SOY DIEGO TOBÓN. Y ESTE CURSO EXISTE PORQUE SÉ LO QUE PASA CUANDO EL DINERO NO TIENE SISTEMA.</h2>
-                <p class="text-gray-600 mb-4 leading-relaxed text-lg">
-                    No construí este programa para entretenerte ni para hacerte sentir bien cinco minutos. Lo construí
-                    para darte una estructura que te ayude a dejar el desorden, tomar control y empezar a construir con
-                    lógica.
-                </p>
-                <p class="text-gray-600 mb-6 leading-relaxed text-lg">
-                    Está pensado para personas de LATAM que están cansadas de vivir reaccionando y necesitan algo más
-                    útil que frases bonitas: un sistema aplicable para ordenar, enfrentar deudas y empezar a invertir
-                    con criterio.
-                </p>
-                <div class="border-l-4 border-brand-yellow pl-4 mb-8 bg-gray-50 py-3 pr-3 rounded-r-lg">
-                    <p class="text-brand-darkBlue font-bold leading-relaxed text-lg italic">
-                        "Mi trabajo no es endulzarte la realidad. Es ayudarte a dejar de improvisar con tu dinero."
-                    </p>
-                </div>
-                <a href="#oferta"
-                    class="btn-text inline-block bg-brand-darkBlue text-brand-yellow font-black text-lg px-8 py-4 rounded-xl btn-shadow transition-all hover:bg-brand-blue group">
-                    [ QUIERO APRENDER CON ESTE SISTEMA ] <i
-                        class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- 7. SECCIÓN TESTIMONIOS (SLIDER) -->
-    <section class="py-20 px-4 bg-gray-50 overflow-hidden">
-        <div class="max-w-6xl mx-auto relative group">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-extrabold text-brand-darkBlue font-heading uppercase">RESULTADOS DE
-                    PERSONAS QUE DEJARON DE IMPROVISAR</h2>
-                <p class="text-xl text-gray-600 mt-4 font-medium">Aquí no hay humo. Hay personas reales que decidieron
-                    ordenar su vida financiera y empezar a construir mejor.</p>
-            </div>
-
-            <!-- Contenedor con w-full para evitar desplazamiento a la derecha -->
-            <div class="w-full overflow-hidden" id="slider-container">
-                <div id="slider-track" class="w-full flex transition-transform duration-500 ease-out">
-                    <!-- Testimonios -->
-                    <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img
-                            src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497deadab24ce3f25c33.webp"
-                            class="w-full rounded-xl shadow-lg hover:shadow-2xl transition"></div>
-                    <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img
-                            src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497d2c710869dffb20cb.webp"
-                            class="w-full rounded-xl shadow-lg hover:shadow-2xl transition"></div>
-                    <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img
-                            src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497dedb8a27ce4dea423.webp"
-                            class="w-full rounded-xl shadow-lg hover:shadow-2xl transition"></div>
-                    <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img
-                            src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497d0e50f270e18dbb07.webp"
-                            class="w-full rounded-xl shadow-lg hover:shadow-2xl transition"></div>
-                    <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img
-                            src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497deadab257a0f25c35.webp"
-                            class="w-full rounded-xl shadow-lg hover:shadow-2xl transition"></div>
-                    <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img
-                            src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497d035c3aae6ceaadf8.webp"
-                            class="w-full rounded-xl shadow-lg hover:shadow-2xl transition"></div>
-                    <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img src="img/Testimonio 7.png"
-                            class="w-full rounded-xl shadow-lg hover:shadow-2xl transition"
-                            onerror="this.src='https://placehold.co/1060x1032/png?text=Testimonio+7'"></div>
-                    <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img
-                            src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497d9e7c1342491591f7.webp"
-                            class="w-full rounded-xl shadow-lg hover:shadow-2xl transition"></div>
-                    <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img
-                            src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/69544b06ec06c560b7b1e414.webp"
-                            class="w-full rounded-xl shadow-lg hover:shadow-2xl transition"></div>
-                    <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img
-                            src="https://placehold.co/1060x1032/png?text=Testimonio+10"
-                            class="w-full rounded-xl shadow-lg hover:shadow-2xl transition"></div>
-                </div>
-            </div>
-
-            <!-- Botones ajustados -->
-            <button id="prevBtn"
-                class="absolute top-1/2 left-0 md:left-0 ml-2 md:ml-[-10px] -translate-y-1/2 bg-brand-yellow text-brand-darkBlue p-3 rounded-full shadow-lg hover:bg-yellow-400 focus:outline-none z-10 transition-transform hover:scale-110">
-                <i class="fas fa-chevron-left text-xl"></i>
-            </button>
-            <button id="nextBtn"
-                class="absolute top-1/2 right-0 md:right-0 mr-2 md:mr-[-10px] -translate-y-1/2 bg-brand-yellow text-brand-darkBlue p-3 rounded-full shadow-lg hover:bg-yellow-400 focus:outline-none z-10 transition-transform hover:scale-110">
-                <i class="fas fa-chevron-right text-xl"></i>
-            </button>
-        </div>
-    </section>
-
-    <!-- 8. BONOS -->
-    <section class="bg-blue-600 py-20 px-4 text-white relative overflow-hidden">
-        <div
-            class="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10">
-        </div>
-        <div class="max-w-4xl mx-auto relative z-10 text-center md:text-left">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl font-extrabold font-heading mb-4">BONOS INCLUIDOS (SIN COSTO ADICIONAL)</h2>
-                <p class="text-xl text-blue-100 font-medium">Además del curso, recibes estos recursos para ejecutar más
-                    rápido y cometer menos errores.</p>
-            </div>
-
-            <div class="grid gap-6 mb-12">
-                <!-- Bono 1 -->
-                <div
-                    class="bg-blue-700/60 p-6 rounded-2xl flex flex-col md:flex-row items-center border border-blue-500/50 shadow-lg backdrop-blur-sm transition-transform hover:-translate-y-1">
-                    <div
-                        class="bg-brand-yellow text-brand-darkBlue p-4 rounded-full mb-4 md:mb-0 md:mr-6 shrink-0 shadow-lg">
-                        <i class="fas fa-file-invoice-dollar text-3xl icon-animate"></i>
-                    </div>
-                    <div class="flex-grow text-center md:text-left">
-                        <h4 class="font-bold text-xl text-brand-yellow mb-2 font-heading">BONO #1: Guía de Compra
-                            Inteligente</h4>
-                        <p class="text-blue-100 leading-relaxed">Para que dejes de tomar decisiones de consumo que
-                            parecen pequeñas, pero terminan reventando tu sistema financiero.</p>
-                    </div>
-                    <div
-                        class="text-center md:text-right shrink-0 mt-4 md:mt-0 md:ml-6 flex flex-col items-center md:items-end justify-center">
-                        <span
-                            class="text-red-300 font-bold text-sm md:text-base line-through decoration-red-400 decoration-2 mb-1 tracking-wide">Valor:
-                            $47.000 COP</span>
-                        <div class="font-extrabold text-brand-yellow text-xl md:text-2xl font-heading">INCLUIDO</div>
+            <div class="grid md:grid-cols-2 max-w-4xl mx-auto gap-6 lg:gap-8">
+                <!-- Bloque 1 -->
+                <div class="surface-card p-8 flex flex-col justify-between reveal-card">
+                    <div>
+                        <span class="font-mono text-brand-azul font-extrabold text-lg tracking-wider mb-3 block">01</span>
+                        <h3 class="text-xl font-bold text-brand-marca font-heading mb-4">Empecé desde abajo, no desde un escritorio.</h3>
+                        <p class="text-brand-mute leading-relaxed text-sm">
+                            Empecé a trabajar desde niño recogiendo café. A los 15 años me fui solo a Medellín buscando una oportunidad, con más ganas que herramientas y con una idea muy limitada de cómo funcionaba la plata. Durante años trabajé para pagar y me endeudé para sostenerme, creyendo que "el que no se endeuda no consigue nada".
+                        </p>
                     </div>
                 </div>
-                <!-- Bono 2 -->
-                <div
-                    class="bg-blue-700/60 p-6 rounded-2xl flex flex-col md:flex-row items-center border border-blue-500/50 shadow-lg backdrop-blur-sm transition-transform hover:-translate-y-1">
-                    <div
-                        class="bg-brand-yellow text-brand-darkBlue p-4 rounded-full mb-4 md:mb-0 md:mr-6 shrink-0 shadow-lg">
-                        <i class="fas fa-comments text-3xl icon-animate" style="animation-delay: 0.3s;"></i>
-                    </div>
-                    <div class="flex-grow text-center md:text-left">
-                        <h4 class="font-bold text-xl text-brand-yellow mb-2 font-heading">BONO #2: Sección de Preguntas
-                            y Respuestas con Diego</h4>
-                        <p class="text-blue-100 leading-relaxed">Un espacio directo en la plataforma para resolver dudas
-                            puntuales y ayudarte a aterrizar mejor el proceso.</p>
-                    </div>
-                    <div
-                        class="text-center md:text-right shrink-0 mt-4 md:mt-0 md:ml-6 flex flex-col items-center md:items-end justify-center">
-                        <span
-                            class="text-red-300 font-bold text-sm md:text-base line-through decoration-red-400 decoration-2 mb-1 tracking-wide">Valor:
-                            $97.000 COP</span>
-                        <div class="font-extrabold text-brand-yellow text-xl md:text-2xl font-heading">INCLUIDO</div>
+
+                <!-- Bloque 2 -->
+                <div class="surface-card p-8 flex flex-col justify-between reveal-card">
+                    <div>
+                        <span class="font-mono text-brand-azul font-extrabold text-lg tracking-wider mb-3 block">02</span>
+                        <h3 class="text-xl font-bold text-brand-marca font-heading mb-4">En 2019 la deuda me explotó en la cara.</h3>
+                        <p class="text-brand-mute leading-relaxed text-sm">
+                            Ese año debía más de 450 millones de pesos y mis activos no llegaban ni a 100 millones. No era mala suerte. Era el resultado de años decidiendo sin orden y sin saber manejar lo que entraba, lo que salía y lo que debía.
+                        </p>
                     </div>
                 </div>
-                <!-- Bono 3 -->
-                <div
-                    class="bg-blue-700/60 p-6 rounded-2xl flex flex-col md:flex-row items-center border border-blue-500/50 shadow-lg backdrop-blur-sm transition-transform hover:-translate-y-1">
-                    <div
-                        class="bg-brand-yellow text-brand-darkBlue p-4 rounded-full mb-4 md:mb-0 md:mr-6 shrink-0 shadow-lg">
-                        <i class="fas fa-rocket text-3xl icon-animate" style="animation-delay: 0.6s;"></i>
-                    </div>
-                    <div class="flex-grow text-center md:text-left">
-                        <h4 class="font-bold text-xl text-brand-yellow mb-2 font-heading">BONO #3: Protocolo "Ejecución
-                            Radical"</h4>
-                        <p class="text-blue-100 leading-relaxed">Porque saber qué hacer no sirve de nada si sigues
-                            aplazándolo. Aquí tienes una estructura para ejecutar.</p>
-                    </div>
-                    <div
-                        class="text-center md:text-right shrink-0 mt-4 md:mt-0 md:ml-6 flex flex-col items-center md:items-end justify-center">
-                        <span
-                            class="text-red-300 font-bold text-sm md:text-base line-through decoration-red-400 decoration-2 mb-1 tracking-wide">Valor:
-                            $57.000 COP</span>
-                        <div class="font-extrabold text-brand-yellow text-xl md:text-2xl font-heading">INCLUIDO</div>
-                    </div>
-                </div>
-            </div>
 
-            <div class="text-center mt-8">
-                <a href="#oferta"
-                    class="btn-text inline-block bg-brand-yellow text-brand-darkBlue font-black text-xl px-10 py-5 rounded-xl btn-shadow transition-all w-full md:w-auto hover:bg-yellow-400 group">
-                    [ QUIERO EL CURSO + LOS BONOS ] <i
-                        class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- 9. OFERTA -->
-    <section id="oferta" class="py-24 px-4 bg-gray-100 relative">
-        <div class="max-w-2xl mx-auto">
-            <div
-                class="bg-white rounded-3xl shadow-2xl border-4 border-blue-100 overflow-hidden relative transform transition-transform duration-300 hover:shadow-[0_20px_50px_rgba(15,60,122,0.15)]">
-                <div
-                    class="absolute top-0 right-0 bg-brand-green text-white text-sm md:text-base font-extrabold px-6 py-2 rounded-bl-2xl z-10 shadow-md font-heading">
-                    <i class="fas fa-unlock-alt mr-1"></i> ACCESO INMEDIATO
-                </div>
-
-                <div class="p-8 md:p-12 text-center">
-                    <div class="flex justify-center mb-4">
-                        <div class="relative inline-block max-w-fit">
-                            <h2
-                                class="text-xl md:text-2xl font-bold text-brand-darkBlue font-heading relative z-10 uppercase">
-                                INSCRIPCIÓN AL CURSO</h2>
-
-                            <!-- Cinta -->
-                            <div
-                                class="absolute -top-5 -right-10 md:-right-24 bg-brand-yellow border-2 border-brand-darkBlue shadow-md transform rotate-3 px-3 py-1.5 flex items-center gap-2 rounded-lg z-0 scale-[0.75] md:scale-100 origin-bottom-right pointer-events-none whitespace-nowrap">
-                                <i class="fas fa-comments text-brand-darkBlue text-[14px] md:text-[16px]"></i>
-                                <span
-                                    class="text-brand-darkBlue font-black text-[10px] md:text-[12px] tracking-tight uppercase">Incluye
-                                    sección de preguntas y respuestas</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Producto -->
-                    <h3 class="text-3xl md:text-4xl font-extrabold text-brand-blue mb-4 font-heading">"Del Caos
-                        Financiero a tu Primera Inversión"</h3>
-                    <p class="text-gray-500 font-medium mb-8">El sistema completo para ordenar tu dinero, dejar el
-                        desorden, crear una estrategia frente a tus deudas y dar tu primer paso de inversión con
-                        criterio.</p>
-
-                    <!-- Bullets -->
-                    <ul class="text-left space-y-4 mb-10 text-gray-700 max-w-md mx-auto font-medium">
-                        <li class="flex items-start group"><i
-                                class="fas fa-check-circle text-brand-green mt-1 mr-3 text-xl shrink-0 group-hover:scale-110 transition-transform"></i>
-                            <span>Acceso completo al curso (6 módulos en video).</span></li>
-                        <li
-                            class="flex items-start bg-yellow-50 p-3 rounded-lg -ml-3 group border border-yellow-100 shadow-sm">
-                            <i
-                                class="fas fa-check-circle text-brand-green mt-1 mr-3 text-xl shrink-0 group-hover:scale-110 transition-transform"></i>
-                            <span><strong>Sección de preguntas y respuestas atendida directamente por
-                                    mí.</strong></span></li>
-                        <li class="flex items-start group"><i
-                                class="fas fa-check-circle text-brand-green mt-1 mr-3 text-xl shrink-0 group-hover:scale-110 transition-transform"></i>
-                            <span>Plantillas y herramientas descargables.</span></li>
-                        <li class="flex items-start group"><i
-                                class="fas fa-check-circle text-brand-green mt-1 mr-3 text-xl shrink-0 group-hover:scale-110 transition-transform"></i>
-                            <span>Bono 1: Guía de Compra Inteligente.</span></li>
-                        <li class="flex items-start group"><i
-                                class="fas fa-check-circle text-brand-green mt-1 mr-3 text-xl shrink-0 group-hover:scale-110 transition-transform"></i>
-                            <span>Bono 2: Sección de Preguntas y Respuestas.</span></li>
-                        <li class="flex items-start group"><i
-                                class="fas fa-check-circle text-brand-green mt-1 mr-3 text-xl shrink-0 group-hover:scale-110 transition-transform"></i>
-                            <span>Bono 3: Protocolo Productividad.</span></li>
-                        <li class="flex items-start group"><i
-                                class="fas fa-check-circle text-brand-green mt-1 mr-3 text-xl shrink-0 group-hover:scale-110 transition-transform"></i>
-                            <span>Acceso y actualizaciones por 1 año.</span></li>
-                    </ul>
-
-                    <!-- BLOQUE DE OFERTA OPTIMIZADO -->
-                    <div class="mb-8 pb-8 border-b border-gray-200">
-                        <div class="flex flex-col items-center justify-center mb-3">
-                            <span
-                                class="text-xs md:text-sm font-bold text-gray-400 uppercase tracking-widest mb-1">Valor
-                                Total (Programa + Bonos + Q&A):</span>
-                            <span
-                                class="text-2xl md:text-3xl font-bold text-red-500 line-through decoration-red-500/70 decoration-3">
-                                $900.000 COP
-                            </span>
-                        </div>
-
-                        <div class="text-sm text-brand-green font-black uppercase tracking-widest mb-2 mt-2">Tu única
-                            inversión HOY:</div>
-                        <div
-                            class="text-5xl md:text-7xl font-extrabold text-brand-darkBlue font-heading leading-none relative inline-block">
-                            $397.000 <span class="text-2xl md:text-3xl font-bold text-gray-500">COP</span>
-                            <div
-                                class="absolute -top-4 -right-8 md:-right-10 bg-brand-green text-white text-[11px] md:text-xs font-black px-2 py-1 rounded-full transform rotate-12 shadow-sm animate-pulse">
-                                -56% OFF
-                            </div>
-                        </div>
-
-                        <div class="mt-5 inline-block bg-green-50 border border-green-200 rounded-lg px-4 py-2">
-                            <p class="text-sm text-brand-green font-bold uppercase tracking-wide">
-                                <i class="fas fa-check-circle mr-1"></i> Pago único • Acceso inmediato
+                <!-- Bloque 3: Tarjeta Destacada de Autoridad -->
+                <div class="md:col-span-2">
+                    <div class="surface-card-dark p-8 md:p-10 reveal-card">
+                        <span class="font-mono text-brand-acento font-extrabold text-lg tracking-wider mb-3 block">03</span>
+                        <h3 class="text-2xl font-bold text-white font-heading mb-4">Salí adelante cuando empecé a decidir con números.</h3>
+                        <div class="grid md:grid-cols-2 gap-6 text-sm text-slate-300 leading-relaxed">
+                            <p>
+                                Empecé a estudiar, ordenar mis números y enfrentar mis deudas. Cambié el único activo que tenía por un café pequeño que casi no facturaba. Para muchos era un retroceso. Para mí fue la semilla de todo.
+                            </p>
+                            <p class="text-slate-200 border-l border-white/15 pl-4 md:pl-6 font-medium">
+                                Ese café se convirtió en Kapeira, que hoy tiene tres tiendas de café. También opero una firma de consultoría.
                             </p>
                         </div>
                     </div>
-
-                    <a id="boton-checkout-wompi" href="https://checkout.wompi.co/l/wHeAmR"
-                        onclick="if(typeof fbq === 'function') { fbq('track', 'InitiateCheckout', {value: 397000, currency: 'COP'}); }"
-                        class="btn-text flex flex-col justify-center items-center gap-1 w-full bg-brand-yellow text-brand-darkBlue font-black py-4 md:py-5 rounded-xl btn-shadow transition-all mb-3 leading-tight hover:bg-yellow-400 group relative overflow-hidden">
-                        <span class="text-xl md:text-2xl relative z-10">[ SÍ, QUIERO ENTRAR AL CURSO HOY ]</span>
-                        <span class="text-xs md:text-sm font-bold opacity-80 relative z-10">Desbloquear mi acceso y
-                            bonos ⚡</span>
-                    </a>
-
-                    <p class="text-xs text-center text-gray-500 font-medium mb-6">
-                        <i class="fas fa-lock text-brand-green"></i> Serás redirigido de forma segura a <strong
-                            class="text-blue-700">Wompi (Respaldo Bancolombia)</strong>.
-                    </p>
-
-                    <div class="flex justify-center items-center flex-wrap gap-4 opacity-70 mt-6">
-                        <div
-                            class="h-8 bg-gray-50 border border-gray-200 flex items-center px-3 rounded-md select-none text-brand-darkBlue">
-                            <i class="far fa-credit-card text-lg mr-2"></i>
-                            <span class="font-bold text-sm tracking-tight font-sans">Tarjetas</span>
-                        </div>
-                        <div
-                            class="h-8 bg-gray-50 border border-gray-200 flex items-center px-3 rounded-md select-none">
-                            <span class="text-[#0082c6] font-black text-sm italic tracking-wider">PSE</span>
-                        </div>
-                        <div
-                            class="h-8 bg-gray-50 border border-gray-200 flex items-center px-3 rounded-md select-none">
-                            <span class="text-black font-bold text-base tracking-tight font-sans">nequi</span><span
-                                class="text-[#e20bc0] text-3xl leading-[0] mb-3 font-black">.</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 10. GARANTÍA Y FAQ (TEXTOS CORREGIDOS) -->
-    <section class="py-20 px-4 bg-white border-t border-gray-200">
-        <div class="max-w-3xl mx-auto">
-
-            <!-- Garantía -->
-            <div
-                class="flex flex-col md:flex-row items-center gap-8 mb-20 p-8 border-3 border-dashed border-gray-300 rounded-2xl bg-gray-50 text-center md:text-left shadow-sm hover:shadow-md transition-shadow">
-                <div class="shrink-0">
-                    <img src="https://cdn-icons-png.flaticon.com/512/411/411763.png" alt="Garantía de Satisfacción"
-                        class="w-32 h-32 object-contain drop-shadow-md">
-                </div>
-                <div>
-                    <h3 class="text-2xl font-extrabold text-brand-darkBlue mb-3 font-heading uppercase">ENTRA Y PRUÉBALO
-                        SIN MIEDO (GARANTÍA DE 365 DÍAS)</h3>
-                    <p class="text-base text-gray-700 leading-relaxed font-medium">
-                        Tienes <strong>365 días</strong> para entrar, ver las clases y aplicar el sistema con calma. Si
-                        demuestras que aplicaste todos los lineamientos paso a paso y aún así no lograste un cambio en
-                        tus finanzas, revisamos tu caso y te aplicamos la garantía de devolución. Cero riesgos para ti.
-                    </p>
                 </div>
             </div>
 
-            <!-- FAQ -->
-            <h2 class="text-3xl md:text-4xl font-extrabold text-center text-brand-darkBlue mb-12 font-heading">Preguntas
-                Frecuentes</h2>
-
-            <div class="space-y-4 font-heading mb-12">
-                <!-- Pregunta 1 -->
-                <div class="border border-gray-200 rounded-lg overflow-hidden shadow-sm">
-                    <button
-                        class="accordion-header w-full flex justify-between items-center p-6 text-left font-bold text-brand-darkBlue bg-white hover:bg-gray-50 transition-colors">
-                        <span class="text-lg">¿Cuándo inicia el curso?</span>
-                        <i class="fas fa-chevron-down rotate-icon text-gray-400"></i>
-                    </button>
-                    <div class="accordion-content bg-gray-50">
-                        <div class="p-6 text-gray-700 text-base leading-relaxed border-t border-gray-100 font-sans">
-                            Entras de inmediato. Recibes acceso por correo y avanzas a tu ritmo. La idea no es solo ver
-                            videos: es ejecutar el proceso paso a paso.
-                        </div>
-                    </div>
-                </div>
-                <!-- Pregunta 2 -->
-                <div class="border border-gray-200 rounded-lg overflow-hidden shadow-sm">
-                    <button
-                        class="accordion-header w-full flex justify-between items-center p-6 text-left font-bold text-brand-darkBlue bg-white hover:bg-gray-50 transition-colors">
-                        <span class="text-lg">¿Qué necesito para aprovecharlo?</span>
-                        <i class="fas fa-chevron-down rotate-icon text-gray-400"></i>
-                    </button>
-                    <div class="accordion-content bg-gray-50">
-                        <div class="p-6 text-gray-700 text-base leading-relaxed border-t border-gray-100 font-sans">
-                            Honestidad brutal, disposición para mirar tus números y compromiso real con aplicar el
-                            sistema.
-                        </div>
-                    </div>
-                </div>
-                <!-- Pregunta 3 -->
-                <div class="border border-gray-200 rounded-lg overflow-hidden shadow-sm">
-                    <button
-                        class="accordion-header w-full flex justify-between items-center p-6 text-left font-bold text-brand-darkBlue bg-white hover:bg-gray-50 transition-colors">
-                        <span class="text-lg">¿Necesito mucho dinero para empezar?</span>
-                        <i class="fas fa-chevron-down rotate-icon text-gray-400"></i>
-                    </button>
-                    <div class="accordion-content bg-gray-50">
-                        <div class="p-6 text-gray-700 text-base leading-relaxed border-t border-gray-100 font-sans">
-                            No. Justamente el curso te ayuda a ordenar tu realidad actual y a encontrar claridad antes
-                            de pensar en crecer.
-                        </div>
-                    </div>
-                </div>
-                <!-- Pregunta 4 -->
-                <div class="border border-gray-200 rounded-lg overflow-hidden shadow-sm">
-                    <button
-                        class="accordion-header w-full flex justify-between items-center p-6 text-left font-bold text-brand-darkBlue bg-white hover:bg-gray-50 transition-colors">
-                        <span class="text-lg">¿Sirve si estoy muy endeudado?</span>
-                        <i class="fas fa-chevron-down rotate-icon text-gray-400"></i>
-                    </button>
-                    <div class="accordion-content bg-gray-50">
-                        <div class="p-6 text-gray-700 text-base leading-relaxed border-t border-gray-100 font-sans">
-                            Sí. El módulo 3 está pensado para darte estructura y estrategia frente a las deudas.
-                        </div>
-                    </div>
-                </div>
-                <!-- Pregunta 5 -->
-                <div class="border border-brand-yellow rounded-lg overflow-hidden shadow-md mt-4">
-                    <button
-                        class="accordion-header w-full flex justify-between items-center p-6 text-left font-bold text-brand-darkBlue bg-yellow-50 hover:bg-yellow-100 transition-colors">
-                        <span class="text-lg flex items-center">
-                            <i class="fas fa-comments text-brand-darkYellow mr-3 text-xl"></i> ¿Tendré acompañamiento
-                            durante el curso?
-                        </span>
-                        <i class="fas fa-chevron-down rotate-icon text-brand-darkYellow"></i>
-                    </button>
-                    <div class="accordion-content bg-white">
-                        <div class="p-6 text-gray-700 text-base leading-relaxed border-t border-yellow-200 font-sans">
-                            Sí. Tendrás acceso a una sección de preguntas y respuestas dentro de la plataforma, atendida
-                            directamente por mí, para resolver dudas puntuales mientras avanzas.
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- CTA Final -->
             <div class="text-center mt-12">
-                <a href="https://checkout.wompi.co/l/wHeAmR"
-                    onclick="if(typeof fbq === 'function') { fbq('track', 'InitiateCheckout', {value: 397000, currency: 'COP'}); }"
-                    class="btn-text inline-block bg-brand-darkBlue text-white font-black text-xl md:text-2xl px-10 py-5 rounded-xl shadow-lg transition-all w-full md:w-auto hover:bg-brand-blue group">
-                    [ SÍ. QUIERO ORDEN, CONTROL Y MI PRIMERA INVERSIÓN ] <i
-                        class="fas fa-arrow-up ml-2 group-hover:-translate-y-1 transition-transform"></i>
+                <a href="https://www.finanzascondiego.co/sobremi" class="inline-flex items-center gap-2 font-bold text-brand-marca hover:text-brand-azul transition-colors group text-base">
+                    <span>Leer mi historia completa</span>
+                    <i class="fas fa-arrow-right text-sm transform group-hover:translate-x-1.5 transition-transform text-brand-azul"></i>
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- FOOTER MINIMALISTA SIN ENLACES -->
-    <footer class="bg-[#050f20] text-gray-400 py-12 text-center text-sm font-medium border-t-4 border-brand-yellow">
-        <p class="mb-4">&copy; 2026 Inversiones FCD S.A.S. Todos los derechos reservados.</p>
-        <p class="mb-6 max-w-md mx-auto opacity-70">Este sitio no es parte del sitio web de Facebook o Facebook Inc.
-            Además, este sitio NO está respaldado por Facebook de ninguna manera.</p>
-        <div class="space-x-6">
-            <a href="#" class="hover:text-white transition underline">Política de Privacidad</a>
-            <a href="#" class="hover:text-white transition underline">Términos y Condiciones</a>
+    <!-- ==============================
+         EL PROBLEMA (FUSIÓN LIMPIA)
+    ============================== -->
+    <section id="problema" class="py-20 lg:py-24 bg-white border-b border-brand-borde reveal-section">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-12 section-header">
+                <h2 class="text-3xl md:text-5xl font-extrabold text-brand-marca font-heading leading-tight tracking-tight mb-6">
+                    El problema no es que no trabajes.<br>
+                    <span class="text-brand-azul">Es que tu plata no tiene un orden.</span>
+                </h2>
+                <div class="text-base sm:text-lg text-brand-mute leading-relaxed space-y-4 text-left sm:text-center">
+                    <p>
+                        La mayoría de la gente que me escribe no tiene un problema de esfuerzo. Trabaja, se rebusca, hace horas extra, emprende, cumple… y aun así siente que no avanza.
+                    </p>
+                    <p>
+                        La plata entra, se mezcla con cuotas, gastos y compromisos, y sale sin que nadie la siga. Ganar más ayuda, pero no arregla eso: los mismos hábitos que se comen tres millones se pueden comer ocho.
+                    </p>
+                </div>
+            </div>
+
+            <div class="max-w-3xl mx-auto bg-brand-surface border border-brand-borde rounded-2xl p-6 sm:p-8 mb-10 shadow-sm reveal-card">
+                <p class="text-sm font-bold uppercase tracking-wider text-brand-azul font-mono mb-4">
+                    Si te ves en dos o más de estas, lo que sigue es para ti:
+                </p>
+                <div class="divide-y divide-brand-borde text-sm sm:text-base">
+                    <div class="py-3.5 flex items-start gap-3">
+                        <i class="fas fa-check text-brand-azul mt-1 text-sm"></i>
+                        <span class="text-zinc-900 font-medium">Ganas, pero no ves la plata.</span>
+                    </div>
+                    <div class="py-3.5 flex items-start gap-3">
+                        <i class="fas fa-check text-brand-azul mt-1 text-sm"></i>
+                        <span class="text-zinc-900 font-medium">Pagas deudas, pero no sientes avance.</span>
+                    </div>
+                    <div class="py-3.5 flex items-start gap-3">
+                        <i class="fas fa-check text-brand-azul mt-1 text-sm"></i>
+                        <span class="text-zinc-900 font-medium">Quieres ahorrar, pero siempre aparece algo.</span>
+                    </div>
+                    <div class="py-3.5 flex items-start gap-3">
+                        <i class="fas fa-check text-brand-azul mt-1 text-sm"></i>
+                        <span class="text-zinc-900 font-medium">Quieres invertir, pero no sabes si tus números aguantan.</span>
+                    </div>
+                    <div class="py-3.5 flex items-start gap-3">
+                        <i class="fas fa-check text-brand-azul mt-1 text-sm"></i>
+                        <span class="text-zinc-900 font-medium">Has intentado organizarte, pero vuelves al mismo punto.</span>
+                    </div>
+                    <div class="py-3.5 flex items-start gap-3">
+                        <i class="fas fa-check text-brand-azul mt-1 text-sm"></i>
+                        <span class="text-zinc-900 font-medium">Trabajas mucho, pero construyes poco.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <a href="#caminos" class="btn-primary-action px-8 py-4 text-base uppercase tracking-wide">
+                    Ver por dónde empezar <i class="fas fa-arrow-right text-xs ml-2"></i>
+                </a>
+            </div>
         </div>
-    </footer>
+    </section>
+
+    <!-- ==============================
+         EL MÉTODO FCD (ESTRUCTURA DE 3 FASES)
+    ============================== -->
+    <section id="metodo" class="py-20 lg:py-24 bg-brand-surface border-b border-brand-borde reveal-section">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-16 section-header">
+                <span class="text-brand-azul font-bold tracking-wider text-xs uppercase mb-3 block font-mono">EL MÉTODO FCD</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-brand-marca font-heading mb-5 tracking-tight">
+                    Lo que enseño no salió de un libro. Salió de ordenar mi propio caos.
+                </h2>
+                <p class="text-base sm:text-lg text-brand-mute leading-relaxed">
+                    Lo convertí en tres fases. No tienes que terminar una para empezar la siguiente: la tercera arranca desde el primer peso que ahorras.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                <!-- Fase 1 -->
+                <div class="surface-card p-8 flex flex-col justify-between reveal-card">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="font-mono text-xs font-bold text-brand-azul bg-brand-azul/10 px-2.5 py-1 rounded-md">FASE 01</span>
+                            <span class="text-xs text-brand-mute font-mono">01 / 03</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-marca font-heading mb-3">Orden</h3>
+                        <p class="text-brand-mute text-sm leading-relaxed mb-6">
+                            Ves tus números completos: ingresos, gastos, deudas, fugas y las decisiones que hoy te tienen corriendo sin avanzar.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-brand-borde">
+                        <span class="text-xs font-bold text-brand-marca block">Resultado: dejas de adivinar.</span>
+                    </div>
+                </div>
+
+                <!-- Fase 2 -->
+                <div class="surface-card p-8 flex flex-col justify-between reveal-card">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="font-mono text-xs font-bold text-brand-azul bg-brand-azul/10 px-2.5 py-1 rounded-md">FASE 02</span>
+                            <span class="text-xs text-brand-mute font-mono">02 / 03</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-marca font-heading mb-3">Control</h3>
+                        <p class="text-brand-mute text-sm leading-relaxed mb-6">
+                            Instalas reglas para tu plata: presupuesto, mapa de deudas, prioridades y una revisión cada mes.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-brand-borde">
+                        <span class="text-xs font-bold text-brand-marca block">Resultado: tu plata deja de depender del impulso.</span>
+                    </div>
+                </div>
+
+                <!-- Fase 3 -->
+                <div class="surface-card p-8 flex flex-col justify-between reveal-card">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="font-mono text-xs font-bold text-brand-azul bg-brand-azul/10 px-2.5 py-1 rounded-md">FASE 03</span>
+                            <span class="text-xs text-brand-mute font-mono">03 / 03</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-marca font-heading mb-3">Construcción</h3>
+                        <p class="text-brand-mute text-sm leading-relaxed mb-6">
+                            Desde el primer día que ahorras, una parte va a tu fondo de emergencia y otra a inversión, aunque sea poquito y aunque tengas deudas, mientras abonas a capital. Y buscas formas reales de generar más.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-brand-borde">
+                        <span class="text-xs font-bold text-brand-marca block">Resultado: empiezas a construir sin esperar a tenerlo todo perfecto.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="https://www.finanzascondiego.co/curso" class="btn-primary-action px-8 py-4 text-base">
+                    Ver el curso <i class="fas fa-arrow-right text-xs ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================
+         TESTIMONIOS / PRUEBA SOCIAL
+    ============================== -->
+    <section class="py-20 lg:py-24 px-4 bg-white overflow-hidden border-b border-brand-borde reveal-section">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-14 section-header">
+                <span class="text-brand-azul font-bold tracking-wider text-xs uppercase mb-3 block font-mono">PERSONAS REALES. PROCESOS REALES.</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-brand-marca font-heading mb-4 tracking-tight">
+                    Personas que dejaron de improvisar con su plata.
+                </h2>
+                <p class="text-base sm:text-lg text-brand-mute max-w-2xl mx-auto">
+                    Mensajes reales de personas que trabajaron sus finanzas conmigo.
+                </p>
+            </div>
+            
+            <div class="relative group">
+                <div class="w-full overflow-hidden" id="slider-container">
+                    <div id="slider-track" class="w-full flex transition-transform duration-500 ease-out">
+                        <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497deadab24ce3f25c33.webp" alt="Testimonio de finanzas personales" width="360" height="240" loading="lazy" decoding="async" class="w-full rounded-xl shadow-sm border border-brand-borde"></div>
+                        <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497d2c710869dffb20cb.webp" alt="Testimonio de finanzas personales" width="360" height="240" loading="lazy" decoding="async" class="w-full rounded-xl shadow-sm border border-brand-borde"></div>
+                        <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497dedb8a27ce4dea423.webp" alt="Testimonio de finanzas personales" width="360" height="240" loading="lazy" decoding="async" class="w-full rounded-xl shadow-sm border border-brand-borde"></div>
+                        <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497d0e50f270e18dbb07.webp" alt="Testimonio de finanzas personales" width="360" height="240" loading="lazy" decoding="async" class="w-full rounded-xl shadow-sm border border-brand-borde"></div>
+                        <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497deadab257a0f25c35.webp" alt="Testimonio de finanzas personales" width="360" height="240" loading="lazy" decoding="async" class="w-full rounded-xl shadow-sm border border-brand-borde"></div>
+                        <div class="w-full md:w-1/3 flex-shrink-0 p-3"><img src="https://storage.googleapis.com/msgsndr/gmqyL6r8fVPrn56nZ86W/media/6954497d035c3aae6ceaadf8.webp" alt="Testimonio de finanzas personales" width="360" height="240" loading="lazy" decoding="async" class="w-full rounded-xl shadow-sm border border-brand-borde"></div>
+                    </div>
+                </div>
+                <button id="prevBtn" aria-label="Ver testimonio anterior" class="absolute top-1/2 left-0 -translate-y-1/2 bg-white text-zinc-900 border border-slate-300 p-3 rounded-full shadow-md hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-brand-azul z-10 transition">
+                    <i class="fas fa-chevron-left text-base"></i>
+                </button>
+                <button id="nextBtn" aria-label="Ver testimonio siguiente" class="absolute top-1/2 right-0 -translate-y-1/2 bg-white text-zinc-900 border border-slate-300 p-3 rounded-full shadow-md hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-brand-azul z-10 transition">
+                    <i class="fas fa-chevron-right text-base"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================
+         DOS CAMINOS (#caminos)
+    ============================== -->
+    <section id="caminos" class="py-20 lg:py-24 bg-brand-surface border-b border-brand-borde reveal-section">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-16 section-header">
+                <span class="text-brand-azul font-bold tracking-wider text-xs uppercase mb-3 block font-mono">CÓMO PUEDO AYUDARTE</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-brand-marca font-heading mb-4 tracking-tight">
+                    Dos caminos. Elige según tu situación.
+                </h2>
+                <p class="text-base sm:text-lg text-brand-mute">
+                    Si puedes avanzar por tu cuenta cuando tienes una ruta clara, empieza con el curso. Si tienes varias deudas, ingresos variables o una decisión grande encima y necesitas que revise tus números, agenda la asesoría.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 max-w-4xl mx-auto gap-8 items-stretch">
+                
+                <!-- Card Curso -->
+                <div class="surface-card p-8 sm:p-10 flex flex-col justify-between order-2 md:order-1 reveal-card">
+                    <div>
+                        <a href="https://www.finanzascondiego.co/curso" class="block w-full mb-6 overflow-hidden rounded-xl border border-brand-borde bg-black hover:opacity-95 transition-opacity">
+                            <img src="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/6aee30fb6358eb35d8e579d0.png" alt="Curso De Cero a tu Primera Inversión" width="600" height="600" loading="lazy" decoding="async" class="w-full h-auto object-cover">
+                        </a>
+                        <div class="inline-block bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1 rounded-md uppercase tracking-wider mb-4 font-mono">
+                            SI QUIERES APRENDER EL PROCESO
+                        </div>
+                        <h3 class="text-2xl font-extrabold text-brand-marca font-heading mb-2">De Cero a tu Primera Inversión</h3>
+                        <p class="text-brand-azul font-semibold text-sm italic mb-4">“Quiero ordenar mi plata, empezar a ahorrar y hacer mi primera inversión con criterio.”</p>
+                        <p class="text-brand-mute mb-4 text-sm leading-relaxed">
+                            Seis módulos para ordenar tus números, organizar tus deudas, armar tu presupuesto y dar tu primer paso en inversión. Avanzas a tu ritmo.
+                        </p>
+                        <div class="mb-6 pt-4 border-t border-brand-borde">
+                            <ul class="space-y-2.5 text-sm text-brand-mute">
+                                <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-azul mt-1 text-xs"></i> <span>Seis módulos: radiografía, mentalidad, plan antideuda, presupuesto y control, primeras inversiones e ingresos.</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-azul mt-1 text-xs"></i> <span>Formato de presupuesto, mapa de deudas, calculadora de reparto del ahorro y checklist de inversión.</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-azul mt-1 text-xs"></i> <span>Masterclass de refuerzo en vivo el segundo jueves de cada mes.</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-azul mt-1 text-xs"></i> <span>Acceso inmediato.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-extrabold text-brand-marca font-heading tabular-nums mb-5">$197.000 <span class="text-sm font-medium text-brand-mute font-mono">Pago único</span></div>
+                        <a href="https://www.finanzascondiego.co/curso" class="btn-outline-brand w-full py-4 text-center text-sm uppercase tracking-wide">
+                            Quiero empezar el curso
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card Asesoría (Destacada) -->
+                <div class="surface-card-dark p-8 sm:p-10 flex flex-col justify-between order-1 md:order-2 reveal-card border-2 border-brand-acento/40 shadow-2xl relative">
+                    <div>
+                        <div class="inline-block bg-brand-acento text-brand-marca text-xs font-bold px-3 py-1 rounded-md uppercase tracking-wider mb-4 font-mono">
+                            SI NECESITAS QUE REVISE TU CASO
+                        </div>
+                        <h3 class="text-2xl font-extrabold text-white font-heading mb-2">Asesoría Personalizada 1 a 1</h3>
+                        <p class="text-brand-acento font-semibold text-sm italic mb-4">“Necesito saber qué hacer primero con mi plata.”</p>
+                        <p class="text-slate-300 mb-4 text-sm leading-relaxed">
+                            Una sesión privada de 60 minutos conmigo. Revisamos tus ingresos, gastos, deudas y ahorro, definimos prioridades y sales con un plan aterrizado a tus números.
+                        </p>
+                        <div class="mb-6 pt-4 border-t border-white/10">
+                            <ul class="space-y-2.5 text-sm text-slate-300">
+                                <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-acento mt-1 text-xs"></i> <span>Diagnóstico de tu situación.</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-acento mt-1 text-xs"></i> <span>Prioridades según tus números.</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-acento mt-1 text-xs"></i> <span>Plan de acción y memorias de la sesión.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-extrabold text-white font-heading tabular-nums mb-2">$297.000 <span class="text-sm font-medium text-slate-400 font-mono">Pago único</span></div>
+                        <div class="text-xs text-brand-acento font-mono mb-5">4 cupos por semana</div>
+                        <a href="https://www.finanzascondiego.co/asesorias" class="btn-primary-action w-full py-4 text-center text-sm uppercase tracking-wide">
+                            Quiero agendar mi asesoría
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================
+         CIERRE MANIFIESTO + CTA FINAL
+    ============================== -->
+    <section id="cta-final" class="py-20 lg:py-24 bg-[#09090B] text-white overflow-hidden reveal-section">
+        <div class="max-w-3xl mx-auto px-4 text-center">
+            
+            <div class="section-header">
+                <h2 class="text-2xl md:text-4xl font-extrabold text-white font-heading mb-6 tracking-tight">
+                    No vengo a prometerte riqueza rápida.
+                </h2>
+                
+                <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-10 max-w-2xl mx-auto font-normal">
+                    Vengo a enseñarte a dejar de improvisar con tu plata: entender tus números, enfrentar tus deudas y empezar a construir.
+                </p>
+
+                <!-- Divisor limpio -->
+                <div class="w-12 h-px bg-white/20 mx-auto mb-10"></div>
+
+                <!-- Gran Llamado a la Acción -->
+                <h3 class="text-3xl md:text-5xl font-extrabold text-white font-heading mb-4 tracking-tight">
+                    El primer paso es dejar de adivinar.
+                </h3>
+                
+                <p class="text-base sm:text-lg text-slate-300 mb-10 max-w-lg mx-auto">
+                    No tienes que tener todo claro hoy. Solo necesitas dar el primer paso correcto.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-stretch sm:items-center max-w-xl mx-auto">
+                    <a href="#caminos" class="btn-primary-action px-8 py-4 text-base uppercase tracking-wide">
+                        Ver por dónde empezar
+                    </a>
+                    <a href="https://wa.me/573217559449?text=Hola%20Diego%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20ordenar%20mi%20plata.%20%C2%BFPor%20d%C3%B3nde%20empiezo%3F" target="_blank" rel="noopener noreferrer"
+                        class="btn-secondary-dark px-6 py-4 text-base gap-2.5">
+                        <i class="fab fa-whatsapp text-lg text-emerald-400"></i>
+                        <span>Tengo una duda</span>
+                    </a>
+                </div>
+                
+                <p class="text-xs text-slate-400 mt-8 max-w-md mx-auto">
+                    ¿No sabes cuál elegir? Escríbenos por WhatsApp y te ayudamos a escoger entre el curso y la asesoría.
+                </p>
+            </div>
+
+        </div>
+    </section>
 
     <!-- Scripts -->
     <script>
-            (function () {
-                function initApp() {
-                    // --- LÓGICA DEL POSTER CSS PERSONALIZADO ---
-                    const videoWrappers = document.querySelectorAll('.video-wrapper');
-                    videoWrappers.forEach(wrapper => {
-                        const poster = wrapper.querySelector('.custom-video-poster');
-                        const video = wrapper.querySelector('video');
+        document.addEventListener('DOMContentLoaded', () => {
+            // Slider de testimonios
+            const sliderTrack = document.getElementById('slider-track');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            if (sliderTrack && prevBtn && nextBtn) {
+                let currentIndex = 0;
+                const totalItems = 6;
+                function getItemsToShow() { return window.innerWidth >= 768 ? 3 : 1; }
+                function updateSlider() {
+                    const itemsToShow = getItemsToShow();
+                    const itemWidth = 100 / itemsToShow;
+                    sliderTrack.style.transform = `translateX(-${currentIndex * itemWidth}%)`;
+                }
+                nextBtn.addEventListener('click', () => {
+                    const itemsToShow = getItemsToShow();
+                    if (currentIndex < totalItems - itemsToShow) { currentIndex++; } else { currentIndex = 0; }
+                    updateSlider();
+                });
+                prevBtn.addEventListener('click', () => {
+                    const itemsToShow = getItemsToShow();
+                    if (currentIndex > 0) { currentIndex--; } else { currentIndex = totalItems - itemsToShow; }
+                    updateSlider();
+                });
+                window.addEventListener('resize', () => {
+                    const itemsToShow = getItemsToShow();
+                    if (currentIndex > totalItems - itemsToShow) { currentIndex = Math.max(0, totalItems - itemsToShow); }
+                    updateSlider();
+                });
+            }
 
-                        if (poster && video) {
-                            // Ocultar poster y reproducir al hacer clic
-                            poster.addEventListener('click', () => {
-                                video.play(); // Ejecución inmediata para evitar bloqueos en iOS/Safari
-                                poster.style.opacity = '0';
-                                setTimeout(() => {
-                                    poster.style.display = 'none';
-                                }, 300); // 300ms es el tiempo que dura la transición de opacidad
-                            });
 
-                            // Si el usuario reproduce usando controles nativos (garantía de UX)
-                            video.addEventListener('play', () => {
-                                if (poster.style.display !== 'none') {
-                                    poster.style.opacity = '0';
-                                    setTimeout(() => poster.style.display = 'none', 300);
-                                }
-                            });
+            // ==========================================
+            // GSAP MOTION ENGINE (PURPOSEFUL & CLEAN)
+            // ==========================================
+            if (typeof gsap !== 'undefined') {
+                gsap.registerPlugin(ScrollTrigger);
+
+                const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+                if (!prefersReducedMotion) {
+                    // 1. Hero Cinematic Entrance Timeline
+                    const heroTl = gsap.timeline({ defaults: { ease: "power3.out" } });
+
+                    heroTl.from("#hero-badge", { y: 18, opacity: 0, duration: 0.55, delay: 0.1 })
+                          .from("#hero-title", { y: 28, opacity: 0, duration: 0.75 }, "-=0.35")
+                          .from("#hero-desc", { y: 20, opacity: 0, duration: 0.65 }, "-=0.45")
+                          .from("#hero-proof-tags > span", { y: 15, opacity: 0, duration: 0.45, stagger: 0.07 }, "-=0.35")
+                          .from("#hero-ctas", { y: 18, opacity: 0, duration: 0.55 }, "-=0.25")
+                          .from("#hero-portrait-wrap", { scale: 0.96, opacity: 0, y: 25, duration: 0.9, ease: "power2.out" }, "-=0.7")
+                          .from(".hero-float-badge", { scale: 0.85, opacity: 0, y: 12, duration: 0.6, stagger: 0.15, ease: "back.out(1.5)" }, "-=0.35");
+
+                    // 2. Parallax sutil unificado sobre el conjunto del retrato
+                    gsap.to("#hero-portrait-wrap", {
+                        y: 18,
+                        ease: "none",
+                        scrollTrigger: {
+                            trigger: "header",
+                            start: "top top",
+                            end: "bottom top",
+                            scrub: 1.2
                         }
                     });
 
-                    // --- EFECTO VIDEO VSL EN MÓVIL Y PC ---
-                    const vslVideos = document.querySelectorAll('.vsl-video');
-                    vslVideos.forEach(video => {
-                        // Seleccionamos el contenedor padre para que todo se expanda
-                        const wrapper = video.closest('.video-wrapper') || video;
-
-                        video.addEventListener('play', () => {
-                            wrapper.classList.add('video-expanded');
-                            // Pausar el otro video si se da play en uno
-                            vslVideos.forEach(otherVideo => {
-                                if (otherVideo !== video) otherVideo.pause();
-                            });
-                        });
-                        video.addEventListener('pause', () => {
-                            wrapper.classList.remove('video-expanded');
-                        });
-                        video.addEventListener('ended', () => {
-                            wrapper.classList.remove('video-expanded');
-                        });
+                    // 3. Stats Bar Revelación
+                    gsap.from(".stat-item", {
+                        scrollTrigger: {
+                            trigger: "#prueba-social",
+                            start: "top 88%",
+                            toggleActions: "play none none none"
+                        },
+                        y: 22,
+                        opacity: 0,
+                        duration: 0.65,
+                        stagger: 0.08,
+                        ease: "power2.out"
                     });
 
-                    // --- ACORDEÓN ---
-                    const accordions = document.querySelectorAll('.accordion-header');
-                    if (accordions.length > 0) {
-                        accordions.forEach(button => {
-                            // Clonar para evitar listeners duplicados
-                            const newButton = button.cloneNode(true);
-                            button.parentNode.replaceChild(newButton, button);
+                    // 4. Secciones Staggered
+                    const sections = document.querySelectorAll(".reveal-section");
+                    sections.forEach(sec => {
+                        const header = sec.querySelector(".section-header");
+                        const cards = sec.querySelectorAll(".reveal-card");
 
-                            newButton.addEventListener('click', () => {
-                                const content = newButton.nextElementSibling;
-                                const icon = newButton.querySelector('.rotate-icon');
-
-                                // Alternar actual
-                                newButton.classList.toggle('active');
-                                if (icon) icon.classList.toggle('active');
-                                if (content) content.classList.toggle('active');
-
-                                // Estilos
-                                if (newButton.classList.contains('active')) {
-                                    // Diferenciar si es el acordeón amarillo (soporte)
-                                    if (newButton.classList.contains('bg-white')) {
-                                        newButton.classList.remove('bg-white', 'text-brand-darkBlue', 'hover:bg-gray-50');
-                                        newButton.classList.add('bg-brand-blue', 'text-white');
-                                        if (icon) {
-                                            icon.classList.remove('text-gray-400');
-                                            icon.classList.add('text-white');
-                                        }
-                                        newButton.parentElement.classList.remove('border-gray-200', 'shadow-sm');
-                                        newButton.parentElement.classList.add('border-brand-blue', 'shadow-md');
-                                    }
-                                    if (content) {
-                                        content.style.maxHeight = content.scrollHeight + "px";
-                                        content.style.opacity = "1";
-                                    }
-                                } else {
-                                    if (newButton.classList.contains('bg-brand-blue')) {
-                                        newButton.classList.add('bg-white', 'text-brand-darkBlue', 'hover:bg-gray-50');
-                                        newButton.classList.remove('bg-brand-blue', 'text-white');
-                                        if (icon) {
-                                            icon.classList.add('text-gray-400');
-                                            icon.classList.remove('text-white');
-                                        }
-                                        newButton.parentElement.classList.add('border-gray-200', 'shadow-sm');
-                                        newButton.parentElement.classList.remove('border-brand-blue', 'shadow-md');
-                                    }
-                                    if (content) {
-                                        content.style.maxHeight = null;
-                                        content.style.opacity = "0";
-                                    }
-                                }
+                        if (header) {
+                            gsap.from(header, {
+                                scrollTrigger: {
+                                    trigger: sec,
+                                    start: "top 85%",
+                                    toggleActions: "play none none none"
+                                },
+                                y: 25,
+                                opacity: 0,
+                                duration: 0.7,
+                                ease: "power3.out"
                             });
-                        });
-                    }
-
-                    // --- SLIDER TESTIMONIOS ---
-                    const sliderTrack = document.getElementById('slider-track');
-                    const prevBtn = document.getElementById('prevBtn');
-                    const nextBtn = document.getElementById('nextBtn');
-
-                    if (sliderTrack && prevBtn && nextBtn) {
-                        // Clonar botones para limpiar eventos previos
-                        const newPrevBtn = prevBtn.cloneNode(true);
-                        const newNextBtn = nextBtn.cloneNode(true);
-                        prevBtn.parentNode.replaceChild(newPrevBtn, prevBtn);
-                        nextBtn.parentNode.replaceChild(newNextBtn, nextBtn);
-
-                        let currentIndex = 0;
-                        const totalItems = 10;
-
-                        function getItemsToShow() {
-                            return window.innerWidth >= 768 ? 3 : 1;
                         }
 
-                        function updateSlider() {
-                            const itemsToShow = getItemsToShow();
-                            const itemWidth = 100 / itemsToShow;
-                            sliderTrack.style.transform = `translateX(-${currentIndex * itemWidth}%)`;
+                        if (cards.length > 0) {
+                            gsap.from(cards, {
+                                scrollTrigger: {
+                                    trigger: cards[0],
+                                    start: "top 88%",
+                                    toggleActions: "play none none none"
+                                },
+                                y: 30,
+                                opacity: 0,
+                                duration: 0.65,
+                                stagger: 0.1,
+                                ease: "power2.out"
+                            });
                         }
-
-                        newNextBtn.addEventListener('click', () => {
-                            const itemsToShow = getItemsToShow();
-                            if (currentIndex < totalItems - itemsToShow) {
-                                currentIndex++;
-                            } else {
-                                currentIndex = 0;
-                            }
-                            updateSlider();
-                        });
-
-                        newPrevBtn.addEventListener('click', () => {
-                            const itemsToShow = getItemsToShow();
-                            if (currentIndex > 0) {
-                                currentIndex--;
-                            } else {
-                                currentIndex = totalItems - itemsToShow;
-                            }
-                            updateSlider();
-                        });
-
-                        window.addEventListener('resize', () => {
-                            const itemsToShow = getItemsToShow();
-                            if (currentIndex > totalItems - itemsToShow) {
-                                currentIndex = Math.max(0, totalItems - itemsToShow);
-                            }
-                            updateSlider();
-                        });
-                    }
+                    });
                 }
-
-                if (document.readyState === 'loading') {
-                    document.addEventListener('DOMContentLoaded', initApp);
-                } else {
-                    initApp();
-                }
-
-                window.addEventListener('load', initApp);
-            })();
+            }
+        });
     </script>
 </body>
-
 </html>

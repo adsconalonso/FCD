@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Maestro de Control Financiero | Taller Práctico — Diego Tobón</title>
+    <meta name="description" content="Aprende a organizar tus ingresos, construir un presupuesto funcional, empezar a ahorrar y controlar tu dinero con un sistema sencillo de siete clases.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="Diego Tobón">
+    <link rel="canonical" href="https://www.finanzascondiego.co/taller">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:site_name" content="Finanzas con Diego">
+    <meta property="og:url" content="https://www.finanzascondiego.co/taller">
+    <meta property="og:title" content="Sistema Maestro de Control Financiero | Taller Práctico — Diego Tobón">
+    <meta property="og:description" content="Aprende a organizar tus ingresos, construir un presupuesto funcional, empezar a ahorrar y controlar tu dinero con un sistema sencillo de siete clases.">
+    <meta property="og:image" content="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/6a5b9b80baf5f6da4074233a.png">
+    <meta property="og:image:alt" content="Sistema Maestro de Control Financiero">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sistema Maestro de Control Financiero | Taller Práctico — Diego Tobón">
+    <meta name="twitter:description" content="Aprende a organizar tus ingresos, construir un presupuesto funcional, empezar a ahorrar y controlar tu dinero con un sistema sencillo de siete clases.">
+    <meta name="twitter:image" content="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/6a5b9b80baf5f6da4074233a.png">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Course",
+          "@id": "https://www.finanzascondiego.co/taller#course",
+          "name": "Sistema Maestro de Control Financiero",
+          "description": "Taller intensivo de siete clases para organizar tus ingresos, construir un presupuesto funcional, empezar a ahorrar y controlar tu dinero con método práctico.",
+          "provider": {
+            "@type": "Organization",
+            "@id": "https://www.finanzascondiego.co/#organization",
+            "name": "Finanzas con Diego",
+            "url": "https://www.finanzascondiego.co/"
+          },
+          "instructor": {
+            "@type": "Person",
+            "name": "Diego Tobón",
+            "url": "https://www.finanzascondiego.co/sobremi"
+          },
+          "inLanguage": "es-CO"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.finanzascondiego.co/taller#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://www.finanzascondiego.co/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Taller Sistema Maestro",
+              "item": "https://www.finanzascondiego.co/taller"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- GSAP & ScrollTrigger Core -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                                        colors: {
+                        brand: {
+                            marca: '#0A0A0A',
+                            fondo: '#FFFFFF',
+                            blanco: '#FFFFFF',
+                            azul: '#286EDD',
+                            azulHover: '#1E5CBF',
+                            azulDark: '#164694',
+                            azulLight: '#EBF2FC',
+                            amarillo: '#FFCF1F',
+                            amarilloHover: '#E5B80B',
+                            amarilloDark: '#B88E00',
+                            amarilloLight: '#FEF9E7',
+                            senal: '#286EDD',
+                            acento: '#FFCF1F',
+                            mute: '#64748B',
+                            borde: '#E2E8F0'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Roboto', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Antigravity Design Variables & Easing */
+        :root {
+            --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+            --ease-elastic: cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        /* Glassmorphism Panels */
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+            box-shadow: 0 20px 45px -15px rgba(40, 110, 221, 0.08), 0 0 0 1px rgba(255, 255, 255, 0.8) inset;
+        }
+
+        .glass-panel-dark {
+            background: rgba(10, 10, 10, 0.82);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+        }
+
+        /* Antigravity Floating Loops */
+        .float-subtle {
+            animation: floatSubtle 4.2s ease-in-out infinite;
+            will-change: transform;
+        }
+
+        .float-delayed {
+            animation: floatSubtle 4.8s ease-in-out infinite;
+            animation-delay: 1.8s;
+            will-change: transform;
+        }
+
+        @keyframes floatSubtle {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+
+        /* 3D Perspective & Tilt */
+        .perspective-container {
+            perspective: 1200px;
+        }
+
+        .tilt-card {
+            transition: transform 0.4s var(--ease-out-expo), box-shadow 0.4s var(--ease-out-expo), border-color 0.3s ease;
+            transform-style: preserve-3d;
+            will-change: transform;
+        }
+
+        /* Ambient Radial Glow Orbs */
+        .glow-orb-blue {
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(40, 110, 221, 0.22) 0%, rgba(40, 110, 221, 0) 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            filter: blur(50px);
+        }
+
+        .glow-orb-yellow {
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255, 207, 31, 0.12) 0%, rgba(255, 207, 31, 0) 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            filter: blur(50px);
+        }
+
+        /* a11y accessibility */
+        @media (prefers-reduced-motion: reduce) {
+            .float-subtle, .float-delayed {
+                animation: none !important;
+            }
+            .tilt-card, .card-hover {
+                transition: none !important;
+                transform: none !important;
+            }
+        }
+        html { scroll-behavior: smooth; }
+        .btn-shadow { box-shadow: 0 4px 0 #164694; transition: all 0.2s ease; }
+        .btn-shadow:hover { transform: translateY(2px); box-shadow: 0 2px 0 #164694; }
+        .btn-shadow:active { transform: translateY(4px); box-shadow: 0 0 0 #164694; }
+        .btn-acento-shadow { box-shadow: 0 4px 0 #B88E00; transition: all 0.2s ease; }
+        .btn-acento-shadow:hover { transform: translateY(2px); box-shadow: 0 2px 0 #B88E00; }
+        .btn-acento-shadow:active { transform: translateY(4px); box-shadow: 0 0 0 #B88E00; }
+        .card-hover { transition: transform 0.35s var(--ease-out-expo), box-shadow 0.35s var(--ease-out-expo), border-color 0.3s ease; transform-style: preserve-3d; will-change: transform; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.04); }
+    </style>
+</head>
+<body class="bg-brand-fondo text-brand-marca antialiased font-sans">
+
+
+
+    <!-- HERO PRINCIPAL -->
+    <header class="bg-brand-marca text-brand-fondo pt-20 pb-24 px-4 overflow-hidden relative">
+        <div class="absolute inset-0 opacity-5" style="background-image: url('https://www.transparenttextures.com/patterns/cubes.png');"></div>
+        <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-b from-brand-senal/10 to-transparent"></div>
+        <div class="max-w-4xl mx-auto text-center relative z-10 flex flex-col items-center">
+            
+            <span class="inline-block bg-brand-acento/20 border border-brand-acento/40 text-brand-acento px-4 py-1.5 rounded-full text-xs font-bold mb-6 tracking-widest uppercase font-heading">
+                EMPIEZA POR AQUÍ · TALLER PRÁCTICO
+            </span>
+            
+            <h1 class="text-4xl md:text-5xl lg:text-[60px] font-extrabold leading-[1.1] mb-6 font-heading max-w-4xl">
+                Deja de preguntarte en qué se te fue <span class="text-brand-senal">la plata.</span>
+            </h1>
+            
+            <p class="text-lg md:text-xl text-gray-300 mb-4 leading-relaxed font-light max-w-2xl">
+                Aprende a <span class="text-brand-acento font-medium">organizar tus ingresos</span>, definir cuánto puedes gastar, separar tu ahorro y crear una rutina sencilla para mantener el control durante todo el mes.
+            </p>
+            
+            <p class="text-base text-gray-400 mb-10 leading-relaxed font-light max-w-2xl">
+                No necesitas una plantilla complicada ni pasar horas registrando cada movimiento. Necesitas un sistema básico que puedas entender, aplicar y sostener.
+            </p>
+            
+            <div class="inline-flex items-center gap-4 bg-white/5 border border-white/15 rounded-2xl px-8 py-5 mb-10 text-left backdrop-blur-sm">
+                <i class="fas fa-play-circle text-brand-acento text-3xl"></i>
+                <div>
+                    <div class="text-white font-black text-2xl font-heading">$67.000 COP</div>
+                    <div class="text-brand-senal font-medium text-sm">Siete clases prácticas · Pago único</div>
+                </div>
+            </div>
+            
+            <a href="#oferta" class="bg-brand-senal text-white font-black text-lg px-10 py-5 rounded-xl btn-shadow w-full sm:w-auto text-center hover:bg-blue-600 transition uppercase tracking-widest">
+                Quiero acceder al Taller
+            </a>
+            
+        </div>
+    </header>
+
+    <!-- EL PROBLEMA -->
+    <section class="py-20 bg-white border-b border-brand-borde relative">
+        <div class="max-w-4xl mx-auto px-4 relative z-10">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-brand-marca font-heading mb-6">
+                    Tener ingresos <span class="text-brand-senal">no significa</span> tener control
+                </h2>
+                <p class="text-brand-mute text-lg max-w-3xl mx-auto leading-relaxed">
+                    Muchos profesionales ganan bien, pero llegan a fin de mes sin saber en qué se gastaron la plata. La solución no siempre es ganar más, sino <strong class="text-brand-marca">gestionar mejor lo que ya tienes.</strong>
+                </p>
+            </div>
+            
+            <div class="bg-brand-fondo border border-brand-borde rounded-2xl p-8 mb-12 shadow-sm">
+                <p class="font-bold text-brand-marca text-lg mb-6 text-center">El problema no es cuánto ganas, sino que:</p>
+                <div class="grid gap-6 md:grid-cols-3">
+                    <div class="flex flex-col items-center text-center p-4">
+                        <div class="w-12 h-12 rounded-full bg-red-100 text-red-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fas fa-file-invoice-dollar"></i>
+                        </div>
+                        <p class="text-sm font-medium text-brand-marca">No tienes claro cuánto debes ni a quién.</p>
+                    </div>
+                    <div class="flex flex-col items-center text-center p-4 border-t md:border-t-0 md:border-l border-brand-borde">
+                        <div class="w-12 h-12 rounded-full bg-red-100 text-red-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <p class="text-sm font-medium text-brand-marca">Tus gastos fijos superan lo que realmente puedes pagar.</p>
+                    </div>
+                    <div class="flex flex-col items-center text-center p-4 border-t md:border-t-0 md:border-l border-brand-borde">
+                        <div class="w-12 h-12 rounded-full bg-red-100 text-red-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fas fa-piggy-bank"></i>
+                        </div>
+                        <p class="text-sm font-medium text-brand-marca">El ahorro siempre queda para "lo que sobre", y nunca sobra nada.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="#oferta" class="inline-block bg-brand-marca text-white font-bold text-base px-8 py-4 rounded-xl hover:bg-gray-800 transition uppercase tracking-wide btn-shadow" style="box-shadow: 0 4px 0 #000;">
+                    Quiero organizar mis finanzas
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- LO QUE NECESITAS INSTALAR -->
+    <section class="py-20 bg-brand-fondo border-b border-brand-borde">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/2">
+                    <span class="text-brand-senal font-bold tracking-widest text-sm uppercase mb-3 block font-heading">LA SOLUCIÓN</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-brand-marca font-heading mb-6">
+                        El control no es restringirte, es <span class="text-brand-acento bg-brand-marca px-2 rounded">dirigir tu dinero</span>
+                    </h2>
+                    <p class="text-brand-mute mb-8 leading-relaxed">
+                        Para dejar de improvisar, necesitas un sistema que te diga exactamente dónde estás parado y hacia dónde va tu plata.
+                    </p>
+                    <ul class="space-y-5 mb-10">
+                        <li class="flex items-start gap-4">
+                            <div class="mt-1 bg-brand-senal text-white rounded-full w-6 h-6 flex items-center justify-center flex-shrink-0 text-sm">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <p class="text-brand-marca"><strong class="font-bold">Cuál es tu verdadero punto de partida</strong> (tus números reales).</p>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="mt-1 bg-brand-senal text-white rounded-full w-6 h-6 flex items-center justify-center flex-shrink-0 text-sm">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <p class="text-brand-marca"><strong class="font-bold">Cómo estructurar un presupuesto</strong> que no sea un saludo a la bandera.</p>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="mt-1 bg-brand-senal text-white rounded-full w-6 h-6 flex items-center justify-center flex-shrink-0 text-sm">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <p class="text-brand-marca"><strong class="font-bold">De dónde sacar el dinero para empezar a ahorrar</strong> sin sentir que te estás privando de todo.</p>
+                        </li>
+                    </ul>
+                    <a href="#oferta" class="inline-block bg-brand-senal text-white font-bold text-base px-8 py-4 rounded-xl btn-shadow hover:bg-blue-600 transition uppercase tracking-wide">
+                        Acceder al taller ahora
+                    </a>
+                </div>
+                <div class="w-full md:w-1/2 relative">
+                    <div class="absolute inset-0 bg-brand-acento rounded-2xl transform translate-x-4 translate-y-4"></div>
+                    <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&q=80&w=800" alt="Control de Finanzas" class="relative z-10 rounded-2xl shadow-xl w-full h-auto object-cover border-4 border-white">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUÉ CAMBIA CUANDO LO APLICAS -->
+    <section class="py-20 bg-brand-marca text-white">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-brand-acento font-bold tracking-widest text-sm uppercase mb-3 block font-heading">RESULTADOS</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold font-heading mb-6">
+                    Pasas de la ansiedad a <span class="text-brand-senal">la claridad</span>
+                </h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <!-- Beneficio 1 -->
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition">
+                    <div class="mb-6">
+                        <span class="text-red-400 text-sm font-bold uppercase tracking-wider block mb-2"><i class="fas fa-times-circle mr-2"></i> Antes</span>
+                        <p class="text-gray-300">No sabes si llegas a fin de mes.</p>
+                    </div>
+                    <div class="h-px w-full bg-gradient-to-r from-transparent via-white/20 to-transparent mb-6"></div>
+                    <div>
+                        <span class="text-brand-senal text-sm font-bold uppercase tracking-wider block mb-2"><i class="fas fa-check-circle mr-2"></i> Después</span>
+                        <p class="font-medium text-white">Tienes claro cuánto entra, cuánto sale y cuánto puedes gastar.</p>
+                    </div>
+                </div>
+                
+                <!-- Beneficio 2 -->
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition relative transform md:-translate-y-4">
+                    <div class="absolute -top-3 right-8 bg-brand-acento text-brand-marca text-xs font-bold px-3 py-1 rounded-full">Tranquilidad</div>
+                    <div class="mb-6">
+                        <span class="text-red-400 text-sm font-bold uppercase tracking-wider block mb-2"><i class="fas fa-times-circle mr-2"></i> Antes</span>
+                        <p class="text-gray-300">Sientes culpa cada vez que compras algo.</p>
+                    </div>
+                    <div class="h-px w-full bg-gradient-to-r from-transparent via-white/20 to-transparent mb-6"></div>
+                    <div>
+                        <span class="text-brand-senal text-sm font-bold uppercase tracking-wider block mb-2"><i class="fas fa-check-circle mr-2"></i> Después</span>
+                        <p class="font-medium text-white">Gastas con tranquilidad porque ya apartaste lo de tus obligaciones y tu ahorro.</p>
+                    </div>
+                </div>
+                
+                <!-- Beneficio 3 -->
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition">
+                    <div class="mb-6">
+                        <span class="text-red-400 text-sm font-bold uppercase tracking-wider block mb-2"><i class="fas fa-times-circle mr-2"></i> Antes</span>
+                        <p class="text-gray-300">El ahorro es un mito.</p>
+                    </div>
+                    <div class="h-px w-full bg-gradient-to-r from-transparent via-white/20 to-transparent mb-6"></div>
+                    <div>
+                        <span class="text-brand-senal text-sm font-bold uppercase tracking-wider block mb-2"><i class="fas fa-check-circle mr-2"></i> Después</span>
+                        <p class="font-medium text-white">Tienes un rubro de ahorro definido y automático.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="#oferta" class="inline-block bg-brand-acento text-brand-marca font-bold text-base px-10 py-4 rounded-xl btn-acento-shadow hover:bg-yellow-500 transition uppercase tracking-wide">
+                    Quiero empezar hoy
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- UNA BASE, NO UNA PROMESA MÁGICA -->
+    <section class="py-20 bg-white border-b border-brand-borde">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-brand-marca font-heading mb-6">
+                    Hablemos claro
+                </h2>
+                <p class="text-brand-mute text-lg">Una base, no una promesa mágica.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <!-- Lo que SÍ es -->
+                <div class="bg-blue-50 border border-blue-200 rounded-2xl p-8">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="bg-brand-senal text-white w-10 h-10 rounded-full flex items-center justify-center">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-blue-900 font-heading">Lo que SÍ es</h3>
+                    </div>
+                    <p class="text-blue-800 leading-relaxed">
+                        Un taller directo y al grano. Te explico qué hacer y cómo hacerlo para que construyas tu primer presupuesto funcional y lo mantengas.
+                    </p>
+                </div>
+                
+                <!-- Lo que NO es -->
+                <div class="bg-red-50 border border-red-200 rounded-2xl p-8">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="bg-red-500 text-white w-10 h-10 rounded-full flex items-center justify-center">
+                            <i class="fas fa-times"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-red-900 font-heading">Lo que NO es</h3>
+                    </div>
+                    <p class="text-red-800 leading-relaxed">
+                        No es una asesoría personalizada ni una fórmula para salir de deudas en una semana. Es trabajo, disciplina y aplicar el método.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="#oferta" class="inline-block bg-brand-marca text-white font-bold text-base px-8 py-4 rounded-xl hover:bg-gray-800 transition uppercase tracking-wide btn-shadow" style="box-shadow: 0 4px 0 #000;">
+                    Estoy listo para aprender
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- LA RUTA DEL TALLER -->
+    <section class="py-20 bg-brand-fondo border-b border-brand-borde">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-brand-senal font-bold tracking-widest text-sm uppercase mb-3 block font-heading">TEMARIO</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-brand-marca font-heading mb-6">
+                    Lo que vas a aprender <span class="text-brand-acento bg-brand-marca px-2 rounded">paso a paso</span>
+                </h2>
+                <p class="text-brand-mute leading-relaxed max-w-2xl mx-auto">
+                    7 clases prácticas. Cero humo. Directo a la acción.
+                </p>
+            </div>
+            
+            <div class="space-y-4 mb-12">
+                <!-- Clase 1 -->
+                <div class="flex items-start gap-4 bg-white border border-brand-borde rounded-xl p-5 card-hover shadow-sm">
+                    <div class="bg-brand-marca text-white w-10 h-10 rounded-full flex items-center justify-center font-bold font-heading flex-shrink-0">1</div>
+                    <div class="flex-grow pt-2">
+                        <p class="text-brand-marca font-bold font-heading text-lg mb-1">El verdadero problema del desorden financiero.</p>
+                        <p class="text-sm text-brand-mute">Por qué los consejos típicos no te han funcionado.</p>
+                    </div>
+                </div>
+                <!-- Clase 2 -->
+                <div class="flex items-start gap-4 bg-white border border-brand-borde rounded-xl p-5 card-hover shadow-sm border-l-4 border-l-brand-senal">
+                    <div class="bg-brand-marca text-white w-10 h-10 rounded-full flex items-center justify-center font-bold font-heading flex-shrink-0">2</div>
+                    <div class="flex-grow pt-2">
+                        <p class="text-brand-marca font-bold font-heading text-lg mb-1">El punto de partida.</p>
+                        <p class="text-sm text-brand-mute">Cómo hacer un diagnóstico real sin asustarte con los números.</p>
+                    </div>
+                </div>
+                <!-- Clase 3 -->
+                <div class="flex items-start gap-4 bg-white border border-brand-borde rounded-xl p-5 card-hover shadow-sm">
+                    <div class="bg-brand-marca text-white w-10 h-10 rounded-full flex items-center justify-center font-bold font-heading flex-shrink-0">3</div>
+                    <div class="flex-grow pt-2">
+                        <p class="text-brand-marca font-bold font-heading text-lg mb-1">Reglas del juego.</p>
+                        <p class="text-sm text-brand-mute">Las condiciones mínimas para que el sistema funcione.</p>
+                    </div>
+                </div>
+                <!-- Clase 4 -->
+                <div class="flex items-start gap-4 bg-white border border-brand-borde rounded-xl p-5 card-hover shadow-sm border-l-4 border-l-brand-acento">
+                    <div class="bg-brand-marca text-white w-10 h-10 rounded-full flex items-center justify-center font-bold font-heading flex-shrink-0">4</div>
+                    <div class="flex-grow pt-2">
+                        <p class="text-brand-marca font-bold font-heading text-lg mb-1">El Presupuesto Base.</p>
+                        <p class="text-sm text-brand-mute">Construye tu primera estructura de control de ingresos y gastos.</p>
+                    </div>
+                </div>
+                <!-- Clase 5 -->
+                <div class="flex items-start gap-4 bg-white border border-brand-borde rounded-xl p-5 card-hover shadow-sm">
+                    <div class="bg-brand-marca text-white w-10 h-10 rounded-full flex items-center justify-center font-bold font-heading flex-shrink-0">5</div>
+                    <div class="flex-grow pt-2">
+                        <p class="text-brand-marca font-bold font-heading text-lg mb-1">Ahorro inteligente.</p>
+                        <p class="text-sm text-brand-mute">Cómo pagar primero a tu yo del futuro.</p>
+                    </div>
+                </div>
+                <!-- Clase 6 -->
+                <div class="flex items-start gap-4 bg-white border border-brand-borde rounded-xl p-5 card-hover shadow-sm border-l-4 border-l-brand-senal">
+                    <div class="bg-brand-marca text-white w-10 h-10 rounded-full flex items-center justify-center font-bold font-heading flex-shrink-0">6</div>
+                    <div class="flex-grow pt-2">
+                        <p class="text-brand-marca font-bold font-heading text-lg mb-1">Optimización de gastos.</p>
+                        <p class="text-sm text-brand-mute">Cómo recortar sin sentir que dejas de vivir.</p>
+                    </div>
+                </div>
+                <!-- Clase 7 -->
+                <div class="flex items-start gap-4 bg-white border border-brand-borde rounded-xl p-5 card-hover shadow-sm">
+                    <div class="bg-brand-marca text-white w-10 h-10 rounded-full flex items-center justify-center font-bold font-heading flex-shrink-0">7</div>
+                    <div class="flex-grow pt-2">
+                        <p class="text-brand-marca font-bold font-heading text-lg mb-1">La Rutina de Control.</p>
+                        <p class="text-sm text-brand-mute">Qué hacer diario, semanal y mensual para que el sistema no se caiga.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="#oferta" class="inline-block bg-brand-senal text-white font-bold text-base px-8 py-4 rounded-xl btn-shadow hover:bg-blue-600 transition uppercase tracking-wide">
+                    Quiero ver las clases
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESUMEN DE CONTENIDO -->
+    <section class="py-20 bg-white border-b border-brand-borde">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-brand-marca font-heading mb-10">
+                ¿Qué incluye?
+            </h2>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                <div class="bg-brand-fondo border border-brand-borde rounded-xl p-6 shadow-sm">
+                    <i class="fas fa-video text-brand-senal text-3xl mb-4"></i>
+                    <p class="font-bold text-brand-marca text-sm">Acceso inmediato a las 7 clases en video.</p>
+                </div>
+                <div class="bg-brand-fondo border border-brand-borde rounded-xl p-6 shadow-sm">
+                    <i class="fas fa-table text-brand-senal text-3xl mb-4"></i>
+                    <p class="font-bold text-brand-marca text-sm">Plantilla de Presupuesto Base (formato sencillo para aplicar de inmediato).</p>
+                </div>
+                <div class="bg-brand-fondo border border-brand-borde rounded-xl p-6 shadow-sm">
+                    <i class="fas fa-search-dollar text-brand-senal text-3xl mb-4"></i>
+                    <p class="font-bold text-brand-marca text-sm">Ejercicios de diagnóstico para encontrar tus fugas de dinero.</p>
+                </div>
+                <div class="bg-brand-fondo border border-brand-borde rounded-xl p-6 shadow-sm">
+                    <i class="fas fa-infinity text-brand-senal text-3xl mb-4"></i>
+                    <p class="font-bold text-brand-marca text-sm">Acceso para siempre (lo ves a tu ritmo y lo repites cuando quieras).</p>
+                </div>
+            </div>
+            
+            <a href="#oferta" class="inline-block bg-brand-marca text-white font-bold text-base px-8 py-4 rounded-xl hover:bg-gray-800 transition uppercase tracking-wide btn-shadow" style="box-shadow: 0 4px 0 #000;">
+                Comprar taller por $67.000 COP
+            </a>
+        </div>
+    </section>
+
+    <!-- PARA QUIÉN ES Y NO ES -->
+    <section class="py-20 bg-brand-marca text-white">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold font-heading mb-6">
+                    Revisa si este es <span class="text-brand-acento">tu punto de partida</span>
+                </h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <!-- ES PARA TI -->
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-8">
+                    <h3 class="text-xl font-bold text-brand-senal mb-6 font-heading border-b border-white/10 pb-4">Este taller ES para ti si:</h3>
+                    <ul class="space-y-4">
+                        <li class="flex gap-3">
+                            <i class="fas fa-check text-brand-senal mt-1"></i>
+                            <p class="text-gray-300">Ganas dinero pero sientes que desaparece.</p>
+                        </li>
+                        <li class="flex gap-3">
+                            <i class="fas fa-check text-brand-senal mt-1"></i>
+                            <p class="text-gray-300">Quieres empezar a ahorrar pero no sabes de dónde sacar la plata.</p>
+                        </li>
+                        <li class="flex gap-3">
+                            <i class="fas fa-check text-brand-senal mt-1"></i>
+                            <p class="text-gray-300">Estás dispuesto a sentarte, hacer números y aplicar un método.</p>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- NO ES PARA TI -->
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-8">
+                    <h3 class="text-xl font-bold text-red-400 mb-6 font-heading border-b border-white/10 pb-4">Este taller NO ES para ti si:</h3>
+                    <ul class="space-y-4">
+                        <li class="flex gap-3">
+                            <i class="fas fa-times text-red-400 mt-1"></i>
+                            <p class="text-gray-300">Ya tienes un sistema de control financiero avanzado que te funciona.</p>
+                        </li>
+                        <li class="flex gap-3">
+                            <i class="fas fa-times text-red-400 mt-1"></i>
+                            <p class="text-gray-300">Estás buscando que alguien haga el trabajo por ti.</p>
+                        </li>
+                        <li class="flex gap-3">
+                            <i class="fas fa-times text-red-400 mt-1"></i>
+                            <p class="text-gray-300">Buscas estrategias de inversión complejas (aquí estamos construyendo la base).</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="#oferta" class="inline-block bg-brand-acento text-brand-marca font-bold text-base px-10 py-4 rounded-xl btn-acento-shadow hover:bg-yellow-500 transition uppercase tracking-wide">
+                    Sí, esto es para mí
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- AUTORIDAD -->
+    <section class="py-20 bg-white border-b border-brand-borde">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12 mb-12">
+                <div class="w-full md:w-1/3">
+                    <img src="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/6a5b9b80baf5f6da4074233a.png" alt="Diego - Finanzas" class="rounded-2xl shadow-lg w-full object-cover">
+                </div>
+                <div class="w-full md:w-2/3">
+                    <span class="text-brand-senal font-bold tracking-widest text-sm uppercase mb-3 block font-heading">NO NACIÓ DE UNA TEORÍA</span>
+                    <h2 class="text-3xl font-extrabold text-brand-marca font-heading mb-6">El sistema que usé para salir del caos</h2>
+                    <p class="text-brand-mute mb-4 leading-relaxed">
+                        Soy Diego, y no siempre fui el más organizado con mi plata. Tuve que construir este sistema después de enfrentar una deuda gigante y darme cuenta de que ganar bien no servía de nada si no sabía administrarlo.
+                    </p>
+                    <p class="text-brand-mute mb-6 leading-relaxed">
+                        Este taller resume la base exacta de organización que enseño en mis asesorías y que me permitió retomar el control.
+                    </p>
+                    
+                    <div class="grid grid-cols-3 gap-4 border-t border-brand-borde pt-6">
+                        <div>
+                            <p class="text-2xl font-black text-brand-marca font-heading">+400</p>
+                            <p class="text-xs text-brand-mute uppercase tracking-wider">Asesorías</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-black text-brand-marca font-heading">+1.200</p>
+                            <p class="text-xs text-brand-mute uppercase tracking-wider">Estudiantes</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-black text-brand-marca font-heading">+216k</p>
+                            <p class="text-xs text-brand-mute uppercase tracking-wider">Comunidad</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="#oferta" class="inline-block bg-brand-senal text-white font-bold text-base px-8 py-4 rounded-xl btn-shadow hover:bg-blue-600 transition uppercase tracking-wide">
+                    Quiero aprender tu sistema
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS SLIDER -->
+    <section class="py-24 bg-brand-fondo border-t border-brand-borde overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="text-center mb-16">
+                <span class="text-brand-senal font-bold tracking-widest text-sm uppercase mb-3 block font-heading">EXPERIENCIAS REALES</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-brand-marca font-heading">
+                    Lo que dicen quienes han trabajado sus finanzas con Diego
+                </h2>
+                <p class="text-brand-mute mt-4 max-w-2xl mx-auto text-lg">
+                    Experiencias de personas que empezaron a entender mejor sus números, ordenar sus decisiones y construir una relación más consciente con su dinero.
+                </p>
+            </div>
+        </div>
+
+        <div class="relative w-full overflow-hidden flex flex-col gap-6 select-none group" id="testimonios">
+            <div class="absolute inset-y-0 left-0 w-16 md:w-32 bg-gradient-to-r from-brand-fondo to-transparent z-10 pointer-events-none"></div>
+            <div class="absolute inset-y-0 right-0 w-16 md:w-32 bg-gradient-to-l from-brand-fondo to-transparent z-10 pointer-events-none"></div>
+
+            <!-- Botones Slider -->
+            <button aria-label="Ver testimonio anterior" class="slider-btn-left absolute left-2 md:left-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 md:w-12 md:h-12 bg-white text-brand-marca rounded-full shadow-lg border border-slate-200 flex items-center justify-center hover:bg-slate-50 hover:scale-105 active:scale-95 transition-all cursor-pointer" onclick="scrollSlider(this, 'left')">
+                <i class="fas fa-chevron-left text-base md:text-lg"></i>
+            </button>
+            <button aria-label="Ver testimonio siguiente" class="slider-btn-right absolute right-2 md:right-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 md:w-12 md:h-12 bg-white text-brand-marca rounded-full shadow-lg border border-slate-200 flex items-center justify-center hover:bg-slate-50 hover:scale-105 active:scale-95 transition-all cursor-pointer" onclick="scrollSlider(this, 'right')">
+                <i class="fas fa-chevron-right text-base md:text-lg"></i>
+            </button>
+
+            <div class="slider-track flex gap-6 px-4 md:px-16 overflow-x-auto snap-x snap-mandatory scroll-smooth hide-scrollbar pb-8 pt-4">
+                <img src="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/6954497deadab24ce3f25c33.webp" alt="Testimonio 1" class="w-[280px] md:w-[350px] h-auto rounded-2xl shadow-lg border border-brand-borde object-cover shrink-0 snap-center">
+                <img src="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/6954497d2c710869dffb20cb.webp" alt="Testimonio 2" class="w-[280px] md:w-[350px] h-auto rounded-2xl shadow-lg border border-brand-borde object-cover shrink-0 snap-center">
+                <img src="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/6954497d035c3aa184eaadf4.webp" alt="Testimonio 3" class="w-[280px] md:w-[350px] h-auto rounded-2xl shadow-lg border border-brand-borde object-cover shrink-0 snap-center">
+                <img src="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/6954497d0e50f270e18dbb07.webp" alt="Testimonio 4" class="w-[280px] md:w-[350px] h-auto rounded-2xl shadow-lg border border-brand-borde object-cover shrink-0 snap-center">
+                <img src="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/6954497deadab257a0f25c35.webp" alt="Testimonio 5" class="w-[280px] md:w-[350px] h-auto rounded-2xl shadow-lg border border-brand-borde object-cover shrink-0 snap-center">
+                <img src="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/6954497d035c3aae6ceaadf8.webp" alt="Testimonio 6" class="w-[280px] md:w-[350px] h-auto rounded-2xl shadow-lg border border-brand-borde object-cover shrink-0 snap-center">
+                <img src="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/6954497d031d706fdfaf12b6.webp" alt="Testimonio 7" class="w-[280px] md:w-[350px] h-auto rounded-2xl shadow-lg border border-brand-borde object-cover shrink-0 snap-center">
+                <img src="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/6954497d9e7c1342491591f7.webp" alt="Testimonio 8" class="w-[280px] md:w-[350px] h-auto rounded-2xl shadow-lg border border-brand-borde object-cover shrink-0 snap-center">
+                <img src="https://assets.cdn.filesafe.space/gmqyL6r8fVPrn56nZ86W/media/6954497deadab250d7f25c32.webp" alt="Testimonio 9" class="w-[280px] md:w-[350px] h-auto rounded-2xl shadow-lg border border-brand-borde object-cover shrink-0 snap-center">
+            </div>
+        </div>
+        <div class="text-center mt-10 relative z-10">
+            <a href="#oferta" class="inline-flex items-center gap-2 bg-brand-acento text-brand-marca font-black text-base px-8 py-4 rounded-xl btn-shadow hover:brightness-110 transition uppercase tracking-wide">
+                Quiero transformar mis finanzas <i class="fas fa-arrow-right text-sm"></i>
+            </a>
+        </div>
+        <script>
+            function scrollSlider(btn, direction) {
+                const track = btn.parentElement.querySelector('.slider-track');
+                const scrollAmount = window.innerWidth < 768 ? 296 : 374;
+                if (direction === 'left') {
+                    track.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+                } else {
+                    track.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+                }
+            }
+        </script>
+        <style>
+        /* Antigravity Design Variables & Easing */
+        :root {
+            --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+            --ease-elastic: cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        /* Glassmorphism Panels */
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+            box-shadow: 0 20px 45px -15px rgba(40, 110, 221, 0.08), 0 0 0 1px rgba(255, 255, 255, 0.8) inset;
+        }
+
+        .glass-panel-dark {
+            background: rgba(10, 10, 10, 0.82);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+        }
+
+        /* Antigravity Floating Loops */
+        .float-subtle {
+            animation: floatSubtle 4.2s ease-in-out infinite;
+            will-change: transform;
+        }
+
+        .float-delayed {
+            animation: floatSubtle 4.8s ease-in-out infinite;
+            animation-delay: 1.8s;
+            will-change: transform;
+        }
+
+        @keyframes floatSubtle {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+
+        /* 3D Perspective & Tilt */
+        .perspective-container {
+            perspective: 1200px;
+        }
+
+        .tilt-card {
+            transition: transform 0.4s var(--ease-out-expo), box-shadow 0.4s var(--ease-out-expo), border-color 0.3s ease;
+            transform-style: preserve-3d;
+            will-change: transform;
+        }
+
+        /* Ambient Radial Glow Orbs */
+        .glow-orb-blue {
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(40, 110, 221, 0.22) 0%, rgba(40, 110, 221, 0) 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            filter: blur(50px);
+        }
+
+        .glow-orb-yellow {
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255, 207, 31, 0.12) 0%, rgba(255, 207, 31, 0) 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            filter: blur(50px);
+        }
+
+        /* a11y accessibility */
+        @media (prefers-reduced-motion: reduce) {
+            .float-subtle, .float-delayed {
+                animation: none !important;
+            }
+            .tilt-card, .card-hover {
+                transition: none !important;
+                transform: none !important;
+            }
+        }
+            .hide-scrollbar::-webkit-scrollbar { display: none; }
+            .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        </style>
+    </section>
+
+    <!-- OFERTA PRINCIPAL -->
+    <section id="oferta" class="py-24 bg-brand-fondo relative overflow-hidden">
+        <div class="absolute inset-0 bg-brand-marca opacity-5" style="background-image: url('https://www.transparenttextures.com/patterns/cubes.png');"></div>
+        <div class="max-w-2xl mx-auto px-4 relative z-10">
+            <div class="bg-white border-2 border-brand-marca rounded-3xl p-10 shadow-2xl text-center card-hover relative">
+                <div class="absolute -top-5 left-1/2 transform -translate-x-1/2 bg-brand-acento text-brand-marca font-bold px-6 py-2 rounded-full uppercase tracking-widest text-sm shadow-md">
+                    Empieza por aquí
+                </div>
+                
+                <h2 class="text-3xl font-extrabold text-brand-marca font-heading mt-4 mb-2">Sistema Maestro de Control Financiero</h2>
+                <p class="text-brand-mute mb-8 text-lg">El primer paso para dejar de improvisar con tu plata.</p>
+
+                <div class="text-center mb-8 bg-brand-fondo p-6 rounded-2xl border border-brand-borde">
+                    <div class="text-5xl font-black text-brand-marca font-heading mb-2">$67.000 <span class="text-xl text-brand-mute font-normal">COP</span></div>
+                    <ul class="text-left text-sm text-brand-mute space-y-2 max-w-xs mx-auto mt-6">
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-brand-senal"></i> Único pago</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-brand-senal"></i> Acceso inmediato y de por vida</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-brand-senal"></i> Plantilla de Presupuesto incluida</li>
+                    </ul>
+                </div>
+
+                <div class="flex flex-col gap-4 w-full">
+                    <a href="https://checkout.wompi.co/l/btPatC" target="_blank" rel="noopener noreferrer" class="block w-full py-5 text-center font-black text-white bg-brand-senal rounded-xl btn-shadow text-lg hover:bg-blue-600 transition uppercase tracking-wide">
+                        Comprar ahora y acceder al taller
+                    </a>
+                    <a href="https://wa.me/573217559449?text=Hola%20Diego%2C%20tengo%20dudas%20sobre%20el%20Taller%20Sistema%20Maestro." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 w-full py-4 text-center font-bold text-brand-marca bg-white border-2 border-brand-borde rounded-xl hover:bg-gray-50 transition tracking-wide">
+                        <i class="fab fa-whatsapp text-brand-senal text-xl"></i> ¿Tienes dudas? Escríbeme a WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-20 bg-white border-b border-brand-borde">
+        <div class="max-w-3xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-brand-marca font-heading mb-4">
+                    Preguntas Frecuentes
+                </h2>
+            </div>
+            
+            <div class="space-y-6 mb-12">
+                <!-- Q1 -->
+                <div class="bg-brand-fondo border border-brand-borde rounded-xl p-6">
+                    <h3 class="font-bold text-brand-marca text-lg mb-2">¿En qué formato está el taller?</h3>
+                    <p class="text-brand-mute">Es un taller pregrabado en video. Son 7 clases directas y al grano, diseñadas para que las veas y apliques de una vez.</p>
+                </div>
+                <!-- Q2 -->
+                <div class="bg-brand-fondo border border-brand-borde rounded-xl p-6">
+                    <h3 class="font-bold text-brand-marca text-lg mb-2">¿Es lo mismo que el curso De Cero a tu Primera Inversión?</h3>
+                    <p class="text-brand-mute">No. Este taller es el nivel más básico, enfocado exclusivamente en organizar tu presupuesto mes a mes. De Cero a tu Primera Inversión es un programa completo y avanzado que abarca deudas complejas y estrategias más profundas.</p>
+                </div>
+                <!-- Q3 -->
+                <div class="bg-brand-fondo border border-brand-borde rounded-xl p-6">
+                    <h3 class="font-bold text-brand-marca text-lg mb-2">¿Cuánto tiempo tengo para verlo?</h3>
+                    <p class="text-brand-mute">El acceso es de por vida. Puedes repetirlo cuantas veces necesites.</p>
+                </div>
+                <!-- Q4 -->
+                <div class="bg-brand-fondo border border-brand-borde rounded-xl p-6">
+                    <h3 class="font-bold text-brand-marca text-lg mb-2">¿Si no sé nada de finanzas me sirve?</h3>
+                    <p class="text-brand-mute">Absolutamente. Está diseñado con lenguaje sencillo, sin términos complejos, ideal para quienes van a hacer su primer presupuesto.</p>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="#oferta" class="inline-block bg-brand-marca text-white font-bold text-base px-8 py-4 rounded-xl hover:bg-gray-800 transition uppercase tracking-wide btn-shadow" style="box-shadow: 0 4px 0 #000;">
+                    Acceder al taller
+                </a>
+                <p class="mt-4 text-sm text-brand-mute">¿Tienes otra duda? <a href="https://wa.me/573217559449?text=Hola%20Diego%2C%20tengo%20dudas%20sobre%20el%20Taller%20Sistema%20Maestro." target="_blank" rel="noopener noreferrer" class="text-brand-senal underline font-medium">Escríbeme a WhatsApp</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="py-24 bg-brand-marca text-white text-center relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10" style="background-image: url('https://www.transparenttextures.com/patterns/cubes.png');"></div>
+        <div class="max-w-3xl mx-auto px-4 relative z-10">
+            <h2 class="text-3xl md:text-5xl font-extrabold font-heading mb-6 leading-tight">
+                No necesitas ganar más plata para empezar a organizarte.
+            </h2>
+            <p class="text-xl text-brand-acento font-medium mb-10">
+                El control empieza con lo que tienes hoy.
+            </p>
+            <a href="#oferta" class="inline-block bg-brand-senal text-white font-black text-lg px-10 py-5 rounded-xl btn-shadow hover:bg-blue-600 transition uppercase tracking-widest shadow-lg">
+                Quiero acceder al taller por $67.000 COP
+            </a>
+        </div>
+    </section>
+
+
+    <!-- Antigravity Motion & Spatial Engine -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (typeof gsap !== 'undefined') {
+                gsap.registerPlugin(ScrollTrigger);
+
+                const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+                if (!prefersReducedMotion) {
+                    // 1. Hero Cinematic Entrance
+                    const heroHeader = document.querySelector("header");
+                    if (heroHeader) {
+                        const heroTl = gsap.timeline({ defaults: { ease: "power3.out" } });
+                        const badge = heroHeader.querySelector("span.inline-block");
+                        const h1 = heroHeader.querySelector("h1");
+                        const ps = heroHeader.querySelectorAll("p");
+                        const btns = heroHeader.querySelectorAll("a, button");
+                        const img = heroHeader.querySelector("img");
+
+                        if (badge) heroTl.from(badge, { y: 22, opacity: 0, duration: 0.65, delay: 0.15 });
+                        if (h1) heroTl.from(h1, { y: 32, opacity: 0, duration: 0.85 }, "-=0.45");
+                        if (ps && ps.length > 0) heroTl.from(ps, { y: 22, opacity: 0, duration: 0.65, stagger: 0.1 }, "-=0.55");
+                        if (btns && btns.length > 0) heroTl.from(btns, { y: 20, opacity: 0, duration: 0.55, stagger: 0.08 }, "-=0.35");
+                        if (img) {
+                            heroTl.from(img, { scale: 0.94, opacity: 0, y: 30, duration: 1.0, ease: "power2.out" }, "-=0.75");
+                            
+                            // Parallax on Hero Image
+                            gsap.to(img, {
+                                yPercent: 7,
+                                ease: "none",
+                                scrollTrigger: {
+                                    trigger: heroHeader,
+                                    start: "top top",
+                                    end: "bottom top",
+                                    scrub: 1.2
+                                }
+                            });
+                        }
+                    }
+
+                    // 2. Staggered Sections Revelation
+                    const sections = document.querySelectorAll("section");
+                    sections.forEach(sec => {
+                        const headings = sec.querySelectorAll("h2, h3, .section-header");
+                        const cards = sec.querySelectorAll(".card-hover, .tilt-card, .glass-panel, .glass-panel-dark");
+
+                        if (headings.length > 0) {
+                            gsap.from(headings, {
+                                scrollTrigger: {
+                                    trigger: sec,
+                                    start: "top 82%",
+                                    toggleActions: "play none none none"
+                                },
+                                y: 28,
+                                opacity: 0,
+                                duration: 0.8,
+                                stagger: 0.1,
+                                ease: "power3.out"
+                            });
+                        }
+
+                        if (cards.length > 0) {
+                            gsap.from(cards, {
+                                scrollTrigger: {
+                                    trigger: cards[0],
+                                    start: "top 85%",
+                                    toggleActions: "play none none none"
+                                },
+                                y: 34,
+                                opacity: 0,
+                                duration: 0.75,
+                                stagger: 0.1,
+                                ease: "power2.out"
+                            });
+                        }
+                    });
+
+                    // 3. Interactive 3D Card Tilt for Desktop
+                    if (window.matchMedia("(min-width: 1024px)").matches) {
+                        const tiltElements = document.querySelectorAll(".card-hover, .tilt-card");
+                        tiltElements.forEach(card => {
+                            const xTo = gsap.quickTo(card, "rotateY", { duration: 0.35, ease: "power2.out" });
+                            const yTo = gsap.quickTo(card, "rotateX", { duration: 0.35, ease: "power2.out" });
+
+                            card.addEventListener("mousemove", (e) => {
+                                const rect = card.getBoundingClientRect();
+                                const x = e.clientX - rect.left - rect.width / 2;
+                                const y = e.clientY - rect.top - rect.height / 2;
+                                
+                                const rotX = -(y / (rect.height / 2)) * 4.5;
+                                const rotY = (x / (rect.width / 2)) * 4.5;
+                                
+                                yTo(rotX);
+                                xTo(rotY);
+                            });
+
+                            card.addEventListener("mouseleave", () => {
+                                yTo(0);
+                                xTo(0);
+                            });
+                        });
+                    }
+                }
+            }
+        });
+    </script>
+
+</body>
+</html>

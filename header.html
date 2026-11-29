@@ -1,0 +1,280 @@
+<!-- ==============================================================
+     MÓDULO HEADER GLOBAL — FINANZAS CON DIEGO
+     Diseñado para HighLevel (GHL) como Sección/Bloque Global.
+     NOTA SEO: Este módulo NO contiene etiquetas <title> ni <meta>
+     para evitar que sobreescriba los metadatos de las páginas.
+============================================================== -->
+
+<style>
+    /* Estilos del Botón CTA en Header */
+    .btn-header-cta {
+        background-color: #FFCF1F;
+        color: #0A0A0A;
+        font-weight: 800;
+        transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+        box-shadow: 0 2px 8px rgba(255, 207, 31, 0.25);
+    }
+    .btn-header-cta:hover {
+        background-color: #FFD84D;
+        transform: translateY(-1px);
+        box-shadow: 0 4px 14px rgba(255, 207, 31, 0.35);
+    }
+    .btn-header-cta:active {
+        transform: scale(0.97);
+    }
+    .btn-header-cta:focus-visible {
+        outline: 2px solid #FFCF1F;
+        outline-offset: 2px;
+    }
+
+    /* Reglas CSS autónomas para el menú móvil */
+    #mobile-menu {
+        transition: opacity 0.22s cubic-bezier(0.16, 1, 0.3, 1), transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+        transform-origin: top center;
+    }
+    #mobile-menu.hidden {
+        display: none !important;
+        opacity: 0;
+        transform: translateY(-6px);
+        pointer-events: none;
+    }
+    #mobile-menu:not(.hidden) {
+        display: block !important;
+        opacity: 1;
+        transform: translateY(0);
+        pointer-events: auto;
+        animation: fcdMenuSlideDown 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    @keyframes fcdMenuSlideDown {
+        from {
+            opacity: 0;
+            transform: translateY(-8px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @media (min-width: 768px) {
+        #mobile-menu, #mobile-menu-backdrop, #mobile-menu-btn {
+            display: none !important;
+        }
+    }
+    @media (max-width: 767px) {
+        #desktop-menu-links {
+            display: none !important;
+        }
+        #mobile-menu-btn {
+            display: inline-flex !important;
+        }
+    }
+</style>
+
+<!-- NAVBAR PRINCIPAL -->
+<nav id="main-header-nav" class="sticky top-0 z-50 bg-[#09090B]/95 backdrop-blur-md border-b border-white/10 w-full transition-all duration-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+            
+            <!-- Logo Oficial de Marca -->
+            <div class="flex-shrink-0">
+                <a href="https://www.finanzascondiego.co/" class="text-white font-extrabold text-xl sm:text-2xl font-heading tracking-tight hover:opacity-95 transition-opacity flex items-center gap-2">
+                    <span>FINANZAS CON DIEGO</span>
+                </a>
+            </div>
+
+            <!-- Menú de Navegación Escritorio -->
+            <div class="hidden md:block">
+                <div class="ml-10 flex items-center space-x-8" id="desktop-menu-links">
+                    <a href="https://www.finanzascondiego.co/" class="nav-link text-slate-300 hover:text-white px-1 py-1 text-sm font-medium transition-colors border-b-2 border-transparent">Inicio</a>
+                    <a href="https://www.finanzascondiego.co/sobremi" class="nav-link text-slate-300 hover:text-white px-1 py-1 text-sm font-medium transition-colors border-b-2 border-transparent">Mi historia</a>
+                    <a href="https://www.finanzascondiego.co/curso" class="nav-link text-slate-300 hover:text-white px-1 py-1 text-sm font-medium transition-colors border-b-2 border-transparent">Curso</a>
+                    
+                    <!-- Botón CTA Asesoría -->
+                    <a href="https://www.finanzascondiego.co/asesorias" class="nav-link btn-header-cta px-5 py-2.5 rounded-xl text-sm uppercase tracking-wide inline-flex items-center gap-2">
+                        <span>Quiero agendar mi asesoría</span>
+                        <i class="fas fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Botón Hamburguesa Móvil (SVGs nativos instantáneos) -->
+            <div class="md:hidden flex items-center">
+                <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" class="text-slate-200 hover:text-white focus:outline-none p-2.5 rounded-xl hover:bg-white/10 active:scale-95 transition-all cursor-pointer flex items-center justify-center border border-white/10 bg-white/5" onclick="if(event){event.stopImmediatePropagation();event.stopPropagation();} window.toggleFcdMobileMenu(undefined, event);">
+                    <!-- Icono Hamburguesa (Cerrado) -->
+                    <svg id="mobile-menu-svg-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                    <!-- Icono Cerrar (Abierto) -->
+                    <svg id="mobile-menu-svg-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Menú Desplegable Móvil (Compatible con update_nav.py) -->
+    <div id="mobile-menu" class="md:hidden hidden bg-[#09090B] border-t border-white/10 px-4 pt-3 pb-6 space-y-2 shadow-2xl max-h-[calc(100vh-5rem)] overflow-y-auto">
+        <a href="https://www.finanzascondiego.co/" class="nav-link text-slate-300 hover:text-white flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium hover:bg-white/5 active:bg-white/10 transition-colors">
+            <span>Inicio</span>
+            <i class="fas fa-chevron-right text-xs text-slate-500"></i>
+        </a>
+        <a href="https://www.finanzascondiego.co/sobremi" class="nav-link text-slate-300 hover:text-white flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium hover:bg-white/5 active:bg-white/10 transition-colors">
+            <span>Mi historia</span>
+            <i class="fas fa-chevron-right text-xs text-slate-500"></i>
+        </a>
+        <a href="https://www.finanzascondiego.co/curso" class="nav-link text-slate-300 hover:text-white flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium hover:bg-white/5 active:bg-white/10 transition-colors">
+            <span>Curso</span>
+            <i class="fas fa-chevron-right text-xs text-slate-500"></i>
+        </a>
+        
+        <div class="pt-3 border-t border-white/10">
+            <a href="https://www.finanzascondiego.co/asesorias" class="nav-link btn-header-cta block text-center px-5 py-3.5 rounded-xl text-base uppercase tracking-wide">
+                Quiero agendar mi asesoría
+            </a>
+        </div>
+    </div>
+</nav>
+
+<!-- Backdrop Overlay para Móvil -->
+<div id="mobile-menu-backdrop" class="fixed inset-0 top-20 bg-black/60 backdrop-blur-sm z-40 hidden md:hidden transition-opacity duration-300" onclick="window.toggleFcdMobileMenu(true)"></div>
+
+<script>
+    (function() {
+        // Control global de alternancia a prueba de fallos
+        window.toggleFcdMobileMenu = function(forceClose, event) {
+            if (event && typeof event.stopImmediatePropagation === 'function') {
+                event.stopImmediatePropagation();
+                event.stopPropagation();
+            }
+            const menu = document.getElementById('mobile-menu');
+            const btn = document.getElementById('mobile-menu-btn');
+            const backdrop = document.getElementById('mobile-menu-backdrop');
+            const svgOpen = document.getElementById('mobile-menu-svg-open');
+            const svgClose = document.getElementById('mobile-menu-svg-close');
+            
+            if (!menu) return;
+
+            const isCurrentlyOpen = !menu.classList.contains('hidden') && menu.style.display !== 'none';
+            const shouldOpen = forceClose === undefined ? !isCurrentlyOpen : !forceClose;
+
+            if (shouldOpen) {
+                menu.classList.remove('hidden');
+                menu.style.display = 'block';
+                if (backdrop) {
+                    backdrop.classList.remove('hidden');
+                    backdrop.style.display = 'block';
+                }
+                if (btn) {
+                    btn.setAttribute('aria-expanded', 'true');
+                    btn.setAttribute('aria-label', 'Cerrar menú');
+                }
+                if (svgOpen) svgOpen.classList.add('hidden');
+                if (svgClose) svgClose.classList.remove('hidden');
+            } else {
+                menu.classList.add('hidden');
+                menu.style.display = 'none';
+                if (backdrop) {
+                    backdrop.classList.add('hidden');
+                    backdrop.style.display = 'none';
+                }
+                if (btn) {
+                    btn.setAttribute('aria-expanded', 'false');
+                    btn.setAttribute('aria-label', 'Abrir menú');
+                }
+                if (svgOpen) svgOpen.classList.remove('hidden');
+                if (svgClose) svgClose.classList.add('hidden');
+            }
+        };
+
+        function initHeaderNav() {
+            // Blindaje del botón contra listeners externos o residuales
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            if (menuBtn) {
+                menuBtn.onclick = function(e) {
+                    if (e) {
+                        e.stopImmediatePropagation();
+                        e.stopPropagation();
+                    }
+                    window.toggleFcdMobileMenu(undefined, e);
+                };
+            }
+
+            // Cerrar menú al hacer clic en enlaces del drawer o fuera del navbar
+            document.addEventListener('click', function(e) {
+                const menu = document.getElementById('mobile-menu');
+                if (!menu || menu.classList.contains('hidden')) return;
+
+                if (e.target.closest('#mobile-menu a')) {
+                    window.toggleFcdMobileMenu(true);
+                    return;
+                }
+
+                if (!e.target.closest('#mobile-menu') && !e.target.closest('#mobile-menu-btn')) {
+                    window.toggleFcdMobileMenu(true);
+                }
+            });
+
+            // Cerrar con tecla Escape
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    window.toggleFcdMobileMenu(true);
+                }
+            });
+
+            // Cerrar si la pantalla se redimensiona a escritorio
+            window.addEventListener('resize', function() {
+                if (window.innerWidth >= 768) {
+                    window.toggleFcdMobileMenu(true);
+                }
+            });
+
+            // Detector de enlace activo
+            const currentPath = window.location.pathname.replace(/\/$/, "");
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            navLinks.forEach(link => {
+                const linkHref = link.getAttribute('href');
+                if (!linkHref) return;
+                
+                let linkPath = "";
+                try {
+                    const url = new URL(linkHref, window.location.origin);
+                    linkPath = url.pathname.replace(/\/$/, "");
+                } catch (e) {
+                    linkPath = linkHref.split('#')[0];
+                }
+                
+                const isMatch = (targetPath, current) => {
+                    if ((current === "" || current === "/" || current.endsWith("/index.html") || current.endsWith("/header.html")) && (targetPath === "" || targetPath === "/" || targetPath.endsWith("/inicio"))) return true;
+                    if (current !== "" && targetPath.endsWith(current)) return true;
+                    return false;
+                };
+                
+                if (isMatch(linkPath, currentPath)) {
+                    if (link.classList.contains('btn-header-cta')) {
+                        link.style.boxShadow = "0 0 0 3px rgba(255, 207, 31, 0.4)";
+                    } else {
+                        link.classList.remove('text-slate-300', 'border-transparent');
+                        link.classList.add('text-white', 'font-bold');
+                        if (link.closest('#mobile-menu')) {
+                            link.classList.add('bg-white/10', 'text-white');
+                        } else {
+                            link.classList.add('border-brand-azul');
+                        }
+                    }
+                }
+            });
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initHeaderNav);
+        } else {
+            initHeaderNav();
+        }
+    })();
+</script>
